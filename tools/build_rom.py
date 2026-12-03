@@ -351,6 +351,15 @@ def main():
     except ImportError:
         print("NOTE: tools/pack_dialogues.py not yet created; built with static UI/ASM only.")
 
+    import desc_viewer
+    dv_info = desc_viewer.patch_desc_viewer(prg)
+    print(
+        f"Installed Press-SELECT desc viewer: "
+        f"1F={dv_info['bank_1f_bytes']}B, 2B={dv_info['bank_2b_bytes']}B, "
+        f"2D={dv_info['bank_2d_bytes']}B, 0E={dv_info['bank_0e_bytes']}B "
+        f"({dv_info['bpe_tokens']} BPE tokens)"
+    )
+
     OUT_ROM.write_bytes(header + bytes(prg))
     print(f"Built {OUT_ROM} ({len(header) + len(prg)} bytes) successfully!")
 

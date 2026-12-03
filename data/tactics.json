@@ -3,330 +3,440 @@
     "id": "0x00",
     "addr": "$8BE1",
     "en": "LianHuo",
-    "vi": "Liên Hỏa"
+    "vi": "Liên Hỏa",
+    "desc_header": "Liên Hỏa     Mưu:0",
+    "desc": "Gây sát thương lửa\nnhẹ lên 1 địch."
   },
   {
     "id": "0x01",
     "addr": "$8BE1",
     "en": "LianHuo",
-    "vi": "Liên Hỏa"
+    "vi": "Liên Hỏa",
+    "desc_header": "Liên Hỏa     Mưu:2",
+    "desc": "Gây sát thương lửa\nnhẹ lên 1 địch."
   },
   {
     "id": "0x02",
     "addr": "$8BE9",
     "en": "YeHuo",
-    "vi": "Hỏa Ngục"
+    "vi": "Hỏa Ngục",
+    "desc_header": "Hỏa Ngục     Mưu:4",
+    "desc": "Gây sát thương lửa\nvừa lên 1 địch."
   },
   {
     "id": "0x03",
     "addr": "$8BEF",
     "en": "YanRe",
-    "vi": "Viêm Hỏa"
+    "vi": "Viêm Hỏa",
+    "desc_header": "Viêm Hỏa     Mưu:6",
+    "desc": "Thiêu đốt mạnh mẽ\n1 quân địch."
   },
   {
     "id": "0x04",
     "addr": "$8BF5",
     "en": "DaRe",
-    "vi": "ĐạiNhiệt"
+    "vi": "ĐạiNhiệt",
+    "desc_header": "Đại Nhiệt    Mưu:6",
+    "desc": "Lửa lớn thiêu rụi\n1 quân địch."
   },
   {
     "id": "0x05",
     "addr": "$8BFA",
     "en": "HouShen",
-    "vi": "Hỏa Thần"
+    "vi": "Hỏa Thần",
+    "desc_header": "Hỏa Thần     Mưu:8",
+    "desc": "Biển lửa thiêu rụi\ntoàn bộ quân địch."
   },
   {
     "id": "0x06",
     "addr": "$8C02",
     "en": "ShuiTu",
-    "vi": "Thủy Đồ"
+    "vi": "Thủy Đồ",
+    "desc_header": "Thủy Đồ      Mưu:3",
+    "desc": "Gần sông: đánh\nnước nhẹ 1 địch."
   },
   {
     "id": "0x07",
     "addr": "$8C09",
     "en": "ShuiXing",
-    "vi": "ThủyTinh"
+    "vi": "ThủyTinh",
+    "desc_header": "Thủy Tinh    Mưu:5",
+    "desc": "Gần sông: đánh\nnước vừa 1 địch."
   },
   {
     "id": "0x08",
     "addr": "$8C12",
     "en": "ShuiLei",
-    "vi": "Thủy Lôi"
+    "vi": "Thủy Lôi",
+    "desc_header": "Thủy Lôi     Mưu:6",
+    "desc": "Gần sông: nước lớn\nđánh 1 quân địch."
   },
   {
     "id": "0x09",
     "addr": "$8C1A",
     "en": "HongShui",
-    "vi": "HồngThủy"
+    "vi": "HồngThủy",
+    "desc_header": "Hồng Thủy    Mưu:8",
+    "desc": "Gần sông: lũ lớn\ncuốn 1 quân địch."
   },
   {
     "id": "0x0A",
     "addr": "$8C23",
     "en": "ShuiLong",
-    "vi": "ThủyLong"
+    "vi": "ThủyLong",
+    "desc_header": "Thủy Long   Mưu:10",
+    "desc": "Gọi rồng nước đánh\ntoàn bộ quân địch."
   },
   {
     "id": "0x0B",
     "addr": "$8C2C",
     "en": "LuoMu",
-    "vi": "Lạc Mộc"
+    "vi": "Lạc Mộc",
+    "desc_header": "Lạc Mộc      Mưu:4",
+    "desc": "Ném gỗ đá đánh nhẹ\n1 quân địch."
   },
   {
     "id": "0x0C",
     "addr": "$8C32",
     "en": "LiuMu",
-    "vi": "Lưu Mộc"
+    "vi": "Lưu Mộc",
+    "desc_header": "Lưu Mộc      Mưu:4",
+    "desc": "Lao gỗ đá đánh vừa\n1 quân địch."
   },
   {
     "id": "0x0D",
     "addr": "$8C38",
     "en": "LuoShi",
-    "vi": "LạcThạch"
+    "vi": "LạcThạch",
+    "desc_header": "Lạc Thạch    Mưu:6",
+    "desc": "Đá rơi gây sát th.\nmạnh lên 1 địch."
   },
   {
     "id": "0x0E",
     "addr": "$8C3F",
     "en": "TouShi",
-    "vi": "ĐầuThạch"
+    "vi": "ĐầuThạch",
+    "desc_header": "Đầu Thạch    Mưu:8",
+    "desc": "Ném đá tảng gây\nsát thương lớn."
   },
   {
     "id": "0x0F",
     "addr": "$8C46",
     "en": "JiShi",
-    "vi": "TậpThạch"
+    "vi": "TậpThạch",
+    "desc_header": "Tập Thạch   Mưu:10",
+    "desc": "Mưa đá giáng xuống\ntoàn bộ quân địch."
   },
   {
     "id": "0x10",
     "addr": "$8C4C",
     "en": "ChiXin",
-    "vi": "Xích Tâm"
+    "vi": "Xích Tâm",
+    "desc_header": "Xích Tâm     Mưu:2",
+    "desc": "Hồi một ít quân số\ncho 1 tướng ta."
   },
   {
     "id": "0x11",
     "addr": "$8C53",
     "en": "TongXian",
-    "vi": "ĐồngTiên"
+    "vi": "ĐồngTiên",
+    "desc_header": "Đồng Tiên    Mưu:4",
+    "desc": "Hồi lượng quân vừa\ncho 1 tướng ta."
   },
   {
     "id": "0x12",
     "addr": "$8C5C",
     "en": "YinXian",
-    "vi": "NgânTiên"
+    "vi": "NgânTiên",
+    "desc_header": "Ngân Tiên    Mưu:6",
+    "desc": "Hồi nhiều quân số\ncho 1 tướng ta."
   },
   {
     "id": "0x13",
     "addr": "$8C64",
     "en": "WanFu",
-    "vi": "HoànPhục"
+    "vi": "HoànPhục",
+    "desc_header": "Hoàn Phục    Mưu:8",
+    "desc": "Hồi phục quân số\nlớn cho cả đội."
   },
   {
     "id": "0x14",
     "addr": "$8C6A",
     "en": "JinXian",
-    "vi": "Kim Tiên"
+    "vi": "Kim Tiên",
+    "desc_header": "Kim Tiên     Mưu:4",
+    "desc": "Hồi đầy toàn bộ\nquân cho 1 tướng."
   },
   {
     "id": "0x15",
     "addr": "$8C72",
     "en": "SanKai",
-    "vi": "Tản Khai"
+    "vi": "Tản Khai",
+    "desc_header": "Tản Khai     Mưu:0",
+    "desc": "Trận hình cơ bản\ncân bằng chỉ số."
   },
   {
     "id": "0x16",
     "addr": "$8C79",
     "en": "HeYi",
-    "vi": "Hạc Dực"
+    "vi": "Hạc Dực",
+    "desc_header": "Hạc Dực      Mưu:8",
+    "desc": "Tăng Công nhưng\ngiảm Thủ hàng sau."
   },
   {
     "id": "0x17",
     "addr": "$8C7E",
     "en": "BaiMa",
-    "vi": "Bạch Mã"
+    "vi": "Bạch Mã",
+    "desc_header": "Bạch Mã      Mưu:8",
+    "desc": "Tăng Nhanh và tỉ\nlệ đánh 2 lần."
   },
   {
     "id": "0x18",
     "addr": "$8C84",
     "en": "HengFang",
-    "vi": "H.Phương"
+    "vi": "H.Phương",
+    "desc_header": "H.Phương    Mưu:12",
+    "desc": "Tăng Công cho giữa\nvà Thủ hàng đầu."
   },
   {
     "id": "0x19",
     "addr": "$8C8D",
     "en": "YuLin",
-    "vi": "Ngư Lân"
+    "vi": "Ngư Lân",
+    "desc_header": "Ngư Lân      Mưu:8",
+    "desc": "Giảm sát thương kế\nsách từ quân địch."
   },
   {
     "id": "0x1A",
     "addr": "$8C93",
     "en": "FengJian",
-    "vi": "PhongThỉ"
+    "vi": "PhongThỉ",
+    "desc_header": "Phong Thỉ   Mưu:16",
+    "desc": "Mũi nhọn tăng Công\nđánh mạnh giữa."
   },
   {
     "id": "0x1B",
     "addr": "$8C9C",
     "en": "YiWen",
-    "vi": "Đồng Tâm"
+    "vi": "Đồng Tâm",
+    "desc_header": "Đồng Tâm    Mưu:16",
+    "desc": "Cân bằng Công Thủ\ncho cả đội hình."
   },
   {
     "id": "0x1C",
     "addr": "$8CA2",
     "en": "BeiShui",
-    "vi": "Bối Thủy"
+    "vi": "Bối Thủy",
+    "desc_header": "Bối Thủy    Mưu:24",
+    "desc": "Tăng Công cực mạnh\nnhưng giảm Thủ."
   },
   {
     "id": "0x1D",
     "addr": "$8CAA",
     "en": "JingMo",
-    "vi": "Vô Hình"
+    "vi": "Vô Hình",
+    "desc_header": "Vô Hình     Mưu:32",
+    "desc": "Giấu quân tránh né\nđòn đánh vật lý."
   },
   {
     "id": "0x1E",
     "addr": "$8CB1",
     "en": "BaGua",
-    "vi": "Bát Quái"
+    "vi": "Bát Quái",
+    "desc_header": "Bát Quái    Mưu:48",
+    "desc": "Trận pháp tối cao\nphản và né mạnh."
   },
   {
     "id": "0x1F",
     "addr": "$8CB7",
     "en": "CeJian",
-    "vi": "SáchGiảm"
+    "vi": "SáchGiảm",
+    "desc_header": "Sách Giảm    Mưu:8",
+    "desc": "Giảm nửa sát th.\nmưu kế toàn đội."
   },
   {
     "id": "0x20",
     "addr": "$8CBE",
     "en": "JiMian",
-    "vi": "ChặnĐánh"
+    "vi": "ChặnĐánh",
+    "desc_header": "Chặn Đánh   Mưu:12",
+    "desc": "Cấm 1 địch đánh\nvật lý trong trận."
   },
   {
     "id": "0x21",
     "addr": "$8CC5",
     "en": "CeMian",
-    "vi": "KhángKế"
+    "vi": "KhángKế",
+    "desc_header": "Kháng Kế    Mưu:16",
+    "desc": "Kháng mọi mưu kế\ncho 1 tướng ta."
   },
   {
     "id": "0x22",
     "addr": "$8CCC",
     "en": "JieCe",
-    "vi": "GiảiSách"
+    "vi": "GiảiSách",
+    "desc_header": "Giải Sách    Mưu:8",
+    "desc": "Hóa giải hiệu ứng\nmưu kế lên đội ta."
   },
   {
     "id": "0x23",
     "addr": "$8CD2",
     "en": "AnSha",
-    "vi": "ThíchSát"
+    "vi": "ThíchSát",
+    "desc_header": "Thích Sát   Mưu:16",
+    "desc": "Ám sát tiêu diệt\nngay 1 quân địch."
   },
   {
     "id": "0x24",
     "addr": "$8CD8",
     "en": "YiXin",
-    "vi": "Nghi Tâm"
+    "vi": "Nghi Tâm",
+    "desc_header": "Nghi Tâm     Mưu:6",
+    "desc": "Làm 1 địch rối\nloạn mất lượt."
   },
   {
     "id": "0x25",
     "addr": "$8CDE",
     "en": "LiJian",
-    "vi": "Ly Gián"
+    "vi": "Ly Gián",
+    "desc_header": "Ly Gián      Mưu:8",
+    "desc": "Khiến 1 địch tự\nđánh vào phe mình."
   },
   {
     "id": "0x26",
     "addr": "$8CE5",
     "en": "LiFan",
-    "vi": "Ly Phản"
+    "vi": "Ly Phản",
+    "desc_header": "Ly Phản     Mưu:16",
+    "desc": "Lừa nhiều địch tự\nđánh lẫn nhau."
   },
   {
     "id": "0x27",
     "addr": "$8CEB",
     "en": "FuSha",
-    "vi": "PhượcSát"
+    "vi": "PhượcSát",
+    "desc_header": "Phược Sát   Mưu:12",
+    "desc": "Trói chân 1 quân\nđịch bất động."
   },
   {
     "id": "0x28",
     "addr": "$8CF1",
     "en": "BeiJi",
-    "vi": "Bội Kích"
+    "vi": "Bội Kích",
+    "desc_header": "Bội Kích     Mưu:8",
+    "desc": "Nhân đôi sức đánh\ncho 1 tướng ta."
   },
   {
     "id": "0x29",
     "addr": "$8CF7",
     "en": "ChaoMa",
-    "vi": "Trào Mạ"
+    "vi": "Trào Mạ",
+    "desc_header": "Trào Mạ      Mưu:4",
+    "desc": "Khiêu khích phá vỡ\nphòng ngự địch."
   },
   {
     "id": "0x2A",
     "addr": "$8CFE",
     "en": "WeiTui",
-    "vi": "NgụyThối"
+    "vi": "NgụyThối",
+    "desc_header": "Ngụy Thối    Mưu:8",
+    "desc": "Giả rút lui nhử\nđịch vào bẫy."
   },
   {
     "id": "0x2B",
     "addr": "$8D05",
     "en": "XueLu",
-    "vi": "Huyết Lộ"
+    "vi": "Huyết Lộ",
+    "desc_header": "Huyết Lộ     Mưu:8",
+    "desc": "Đảm bảo rút lui an\ntoàn khỏi trận."
   },
   {
     "id": "0x2C",
     "addr": "$8D0B",
     "en": "XingLuan",
-    "vi": "TỉnhLoạn"
+    "vi": "TỉnhLoạn",
+    "desc_header": "Tỉnh Loạn    Mưu:4",
+    "desc": "Giúp 1 tướng ta\nhết rối loạn."
   },
   {
     "id": "0x2D",
     "addr": "$8D14",
     "en": "ChiFu",
-    "vi": "XíchPhúc"
+    "vi": "XíchPhúc",
+    "desc_header": "Xích Phúc   Mưu:20",
+    "desc": "Tăng khả năng hồi\nvà né cho đội ta."
   },
   {
     "id": "0x2E",
     "addr": "$8D1A",
     "en": "CeFan",
-    "vi": "SáchPhản"
+    "vi": "SáchPhản",
+    "desc_header": "Sách Phản    Mưu:8",
+    "desc": "Phản lại mưu kế\ncủa địch tung ra."
   },
   {
     "id": "0x2F",
     "addr": "$8D20",
     "en": "XianJing",
-    "vi": "Hãm Tỉnh"
+    "vi": "Hãm Tỉnh",
+    "desc_header": "Hãm Tỉnh    Mưu:12",
+    "desc": "Đặt bẫy gây thương\ntích cho địch."
   },
   {
     "id": "0x30",
     "addr": "$8D29",
     "en": "JieZhen",
-    "vi": "GiảiTrận"
+    "vi": "GiảiTrận",
+    "desc_header": "Giải Trận   Mưu:16",
+    "desc": "Phá giải trận hình\nđang bày của địch."
   },
   {
     "id": "0x31",
     "addr": "$8D31",
     "en": "ShaDu",
-    "vi": "Sát Độc"
+    "vi": "Sát Độc",
+    "desc_header": "Sát Độc      Mưu:4",
+    "desc": "Ngoài map: bảo vệ\nđội khỏi đầm độc."
   },
   {
     "id": "0x32",
     "addr": "$8D37",
     "en": "YanDun",
-    "vi": "Yên Độn"
+    "vi": "Yên Độn",
+    "desc_header": "Yên Độn      Mưu:8",
+    "desc": "Ngoài map: tránh\ngặp địch tạm thời."
   },
   {
     "id": "0x33",
     "addr": "$8D3E",
     "en": "SuoDi",
-    "vi": "Súc Địa"
+    "vi": "Súc Địa",
+    "desc_header": "Súc Địa      Mưu:8",
+    "desc": "Ngoài map: bay về\nthành đã từng đến."
   },
   {
     "id": "0x34",
     "addr": "$8D44",
     "en": "ZhaoGui",
-    "vi": "ChiêuHồn"
+    "vi": "ChiêuHồn",
+    "desc_header": "Chiêu Hồn   Mưu:32",
+    "desc": "Hồi sinh 1 tướng\nta bị hạ gục."
   },
   {
     "id": "0x35",
     "addr": "$8D4C",
     "en": "GuiHuan",
-    "vi": "Quy Hoàn"
+    "vi": "Quy Hoàn",
+    "desc_header": "Quy Hoàn     Mưu:0",
+    "desc": "Rời khỏi trạng\nthái đấu hiện tại."
   },
   {
     "id": "0x36",
     "addr": "$8D4C",
     "en": "GuiHuan",
-    "vi": "Quy Hoàn"
+    "vi": "Quy Hoàn",
+    "desc_header": "Quy Hoàn     Mưu:0",
+    "desc": "Rời khỏi trạng\nthái đấu hiện tại."
   }
 ]
