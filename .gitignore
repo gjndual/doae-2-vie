@@ -1,0 +1,6 @@
+*.nes
+*.cdl
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp

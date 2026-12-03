@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "addr": "$9306",
+    "en": "Play Game",
+    "vi": "Tiếp tục"
+  },
+  {
+    "id": 1,
+    "addr": "$9310",
+    "en": "New History",
+    "vi": "Chơi mới"
+  },
+  {
+    "id": 2,
+    "addr": "$931C",
+    "en": "Del Game",
+    "vi": "Xóa lưu"
+  },
+  {
+    "id": 3,
+    "addr": "$9325",
+    "en": "Copy Game",
+    "vi": "Nhân bản"
+  }
+]

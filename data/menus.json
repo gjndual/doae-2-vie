@@ -1,0 +1,458 @@
+[
+  {
+    "id": 0,
+    "addr": "$BF20",
+    "hdr_hex": "fa000e",
+    "raw_hex": "fa000e6d0c0c123e3c3c303d330c0c0c6efa23303b3afa123734323afa153e413c3043383e3dfa16343d3441303bfa1843343c42fa23303243383242ff",
+    "en": "<6D><0C><0C>Command<0C><0C><0C><6E><FA>Talk<FA>Check<FA>Formation<FA>General<FA>Items<FA>Tactics",
+    "vi_raw_hex": "fa000e6d0c0c1c4f3d370a3b4f3d370c6efa1d55380a323744484f3dfa1a384d3c0a434130fa115a0a4341463dfa1237690a436c603d36fa2546430a3f37393cfa1c6c440a3b6c6632ff"
+  },
+  {
+    "id": 1,
+    "addr": "$87EC",
+    "hdr_hex": "02f914",
+    "raw_hex": "02f914fbfbfbfbfbff",
+    "en": "<FB><FB><FB><FB><FB>",
+    "vi_raw_hex": "02f914fbfbfbfbfbff"
+  },
+  {
+    "id": 2,
+    "addr": "$87E1",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa283442fa1d3eff",
+    "en": "<FA>Yes<FA>No",
+    "vi_raw_hex": "020308fa1255fa1a37593d36ff"
+  },
+  {
+    "id": 3,
+    "addr": "$89BE",
+    "hdr_hex": "faf810",
+    "raw_hex": "faf810faf8a785fbff",
+    "en": "<FA><F8><A7><85><FB>",
+    "vi_raw_hex": "faf810faf8a785fbff"
+  },
+  {
+    "id": 4,
+    "addr": "$BEA0",
+    "hdr_hex": "01000e",
+    "raw_hex": "01000efa1e41333441fa22434130433436384243ff",
+    "en": "<FA>Order<FA>Strategist",
+    "vi_raw_hex": "01000efa234146430a437cfa20442e3d0a426cff"
+  },
+  {
+    "id": 5,
+    "addr": "$89D7",
+    "hdr_hex": "fcff10",
+    "raw_hex": "fcff10faf8a785fbff",
+    "en": "<FA><F8><A7><85><FB>",
+    "vi_raw_hex": "fcff10faf8a785fbff"
+  },
+  {
+    "id": 6,
+    "addr": "$89E0",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa244234fa1f304242fa144044383ffa13413e3fff",
+    "en": "<FA>Use<FA>Pass<FA>Equip<FA>Drop",
+    "vi_raw_hex": "020308fa13673d36fa123744484d3dfa2341303d361154fa1156ff"
+  },
+  {
+    "id": 7,
+    "addr": "$89F9",
+    "hdr_hex": "fa000c",
+    "raw_hex": "fa000cfaf8b888fbff",
+    "en": "<FA><F8><B8><88><FB>",
+    "vi_raw_hex": "fa000cfaf8b888fbff"
+  },
+  {
+    "id": 8,
+    "addr": "$8A02",
+    "hdr_hex": "03f914",
+    "raw_hex": "03f914faf8c58df8c58dfaf8c58df8c58dfbff",
+    "en": "<FA><F8><C5><8D><F8><C5><8D><FA><F8><C5><8D><F8><C5><8D><FB>",
+    "vi_raw_hex": "03f914faf8c58df8c58dfaf8c58df8c58dfbff"
+  },
+  {
+    "id": 9,
+    "addr": "$8A15",
+    "hdr_hex": "faf910",
+    "raw_hex": "faf910faf8a785fbff",
+    "en": "<FA><F8><A7><85><FB>",
+    "vi_raw_hex": "faf910faf8a785fbff"
+  },
+  {
+    "id": 10,
+    "addr": "$8A1E",
+    "hdr_hex": "fef908",
+    "raw_hex": "fef9080afbf8fdc6feff",
+    "en": " <FB><F8><FD><C6><FE>",
+    "vi_raw_hex": "fef9080afbf8fdc6feff"
+  },
+  {
+    "id": 11,
+    "addr": "$8A27",
+    "hdr_hex": "fff908",
+    "raw_hex": "fff9080afbf809c0fe01f9070afbf88987fefafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": " <FB><F8>9<C0><FE>1<F9>7 <FB><F8><89><87><FE><FA><FD>E <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "fff9080afbf809c0fe01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  },
+  {
+    "id": 12,
+    "addr": "$8A30",
+    "hdr_hex": "01f907",
+    "raw_hex": "01f9070afbf88987fefafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": " <FB><F8><89><87><FE><FA><FD>E <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  },
+  {
+    "id": 13,
+    "addr": "$8A39",
+    "hdr_hex": "fafd14",
+    "raw_hex": "fafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": " <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "fafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  },
+  {
+    "id": 14,
+    "addr": "$8A84",
+    "hdr_hex": "03fa16",
+    "raw_hex": "03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
+  },
+  {
+    "id": 15,
+    "addr": "$8A9D",
+    "hdr_hex": "fb010c",
+    "raw_hex": "fb010c6d1b3445343b6400010c0c6efa0af8b593fa0af8c293ff",
+    "en": "<6D>Level:01<0C><0C><6E><FA> <F8><B5><93><FA> <F8><C2><93>",
+    "vi_raw_hex": "fb010c6d122f3f640a0a00010c0c6efa0af8b593fa0af8c293ff"
+  },
+  {
+    "id": 16,
+    "addr": "$8AB7",
+    "hdr_hex": "fff816",
+    "raw_hex": "fff816fbf8fb93fbff",
+    "en": "<FB><F8><FB><93><FB>",
+    "vi_raw_hex": "fff816fbf8fb93fbff"
+  },
+  {
+    "id": 17,
+    "addr": "$8AC0",
+    "hdr_hex": "fdfc08",
+    "raw_hex": "fdfc080afaf809c0fe0104080afbf804c0fa0a0af8cf93fb0a0a0af8dc93fbfe02fd10fa15383637430a1067793e4443fa68696a6b320a21343f3e4143fa1843343c0a0a21443dff",
+    "en": " <FA><F8>9<C0><FE>148 <FB><F8>4<C0><FA>  <F8><CF><93><FB>   <F8><DC><93><FB><FE>2<FD>A<FA>Fight All_out<FA>Tacticsc Report<FA>Item  Run",
+    "vi_raw_hex": "fdfc080afaf809c0fe0104080afbf804c0fa0a0af8cf93fb0a0a0af8dc93fbfe02fd10fa0f193d370a0a174b43227632fa1c6c441a4b0a11193e12193efa0f5b0a0a0a0a12372a48ff"
+  },
+  {
+    "id": 18,
+    "addr": "$8AC9",
+    "hdr_hex": "010408",
+    "raw_hex": "0104080afbf804c0fa0a0af8cf93fb0a0a0af8dc93fbfe02fd10fa15383637430a1067793e4443fa68696a6b320a21343f3e4143fa1843343c0a0a21443dff",
+    "en": " <FB><F8>4<C0><FA>  <F8><CF><93><FB>   <F8><DC><93><FB><FE>2<FD>A<FA>Fight All_out<FA>Tacticsc Report<FA>Item  Run",
+    "vi_raw_hex": "0104080afbf804c0fa0a0af8cf93fb0a0a0af8dc93fbfe02fd10fa0f193d370a0a174b43227632fa1c6c441a4b0a11193e12193efa0f5b0a0a0a0a12372a48ff"
+  },
+  {
+    "id": 19,
+    "addr": "$8AE0",
+    "hdr_hex": "02fd10",
+    "raw_hex": "02fd10fa15383637430a1067793e4443fa68696a6b320a21343f3e4143fa1843343c0a0a21443dff",
+    "en": "<FA>Fight All_out<FA>Tacticsc Report<FA>Item  Run",
+    "vi_raw_hex": "02fd10fa0f193d370a0a174b43227632fa1c6c441a4b0a11193e12193efa0f5b0a0a0a0a12372a48ff"
+  },
+  {
+    "id": 20,
+    "addr": "$8B08",
+    "hdr_hex": "02fd10",
+    "raw_hex": "02fd10fa15383637430a133435343d33fa68696a6b320a21343f3e4143fa1843343cff",
+    "en": "<FA>Fight Defend<FA>Tacticsc Report<FA>Item",
+    "vi_raw_hex": "02fd10fa0f193d370a0a125a233769fa1c6c441a4b0a11193e12193efa0f5bff"
+  },
+  {
+    "id": 21,
+    "addr": "$87F5",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd14fbfbfbfbfbff",
+    "en": "<FB><FB><FB><FB><FB>",
+    "vi_raw_hex": "02fd14fbfbfbfbfbff"
+  },
+  {
+    "id": 22,
+    "addr": "$8B2B",
+    "hdr_hex": "02fc16",
+    "raw_hex": "02fc16faf8b888f8b888faf8b888f8b888faf8b888f8b888ff",
+    "en": "<FA><F8><B8><88><F8><B8><88><FA><F8><B8><88><F8><B8><88><FA><F8><B8><88><F8><B8><88>",
+    "vi_raw_hex": "02fc16faf8b888f8b888faf8b888f8b888faf8b888f8b888ff"
+  },
+  {
+    "id": 23,
+    "addr": "$8B44",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  },
+  {
+    "id": 24,
+    "addr": "$8B74",
+    "hdr_hex": "00020a",
+    "raw_hex": "00020afaf8b48fff",
+    "en": "<FA><F8><B4><8F>",
+    "vi_raw_hex": "00020afaf8b48fff"
+  },
+  {
+    "id": 25,
+    "addr": "$8B7C",
+    "hdr_hex": "ff0308",
+    "raw_hex": "ff0308fa114448fa223467ff",
+    "en": "<FA>Buy<FA>Sell",
+    "vi_raw_hex": "ff0308fa1c4430fa11193dff"
+  },
+  {
+    "id": 26,
+    "addr": "$8B89",
+    "hdr_hex": "faf912",
+    "raw_hex": "faf912faf8da17fbff",
+    "en": "<FA><F8><DA>H<FB>",
+    "vi_raw_hex": "faf912faf8da17fbff"
+  },
+  {
+    "id": 27,
+    "addr": "$8B92",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa22433043fa103333fa1b34304534ff",
+    "en": "<FA>Stat<FA>Add<FA>Leave",
+    "vi_raw_hex": "020308fa1263225afa23374a3cfa216138ff"
+  },
+  {
+    "id": 28,
+    "addr": "$8BA5",
+    "hdr_hex": "faff10",
+    "raw_hex": "faff10faf80490fbff",
+    "en": "<FA><F8>4<90><FB>",
+    "vi_raw_hex": "faff10faf80490fbff"
+  },
+  {
+    "id": 29,
+    "addr": "$8BAE",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa22304534fa123067ff",
+    "en": "<FA>Save<FA>Call",
+    "vi_raw_hex": "020308fa1b6c44fa165838ff"
+  },
+  {
+    "id": 30,
+    "addr": "$8BBB",
+    "hdr_hex": "02fb14",
+    "raw_hex": "02fb140afbfbfbfbfbff",
+    "en": " <FB><FB><FB><FB><FB>",
+    "vi_raw_hex": "02fb140afbfbfbfbfbff"
+  },
+  {
+    "id": 31,
+    "addr": "$8BBB",
+    "hdr_hex": "02fb14",
+    "raw_hex": "02fb140afbfbfbfbfbff",
+    "en": " <FB><FB><FB><FB><FB>",
+    "vi_raw_hex": "02fb140afbfbfbfbfbff"
+  },
+  {
+    "id": 32,
+    "addr": "$8BC5",
+    "hdr_hex": "02fb14",
+    "raw_hex": "02fb14fbfbfbfbfbff",
+    "en": "<FB><FB><FB><FB><FB>",
+    "vi_raw_hex": "02fb14fbfbfbfbfbff"
+  },
+  {
+    "id": 33,
+    "addr": "$8BCE",
+    "hdr_hex": "ff020a",
+    "raw_hex": "ff020afa123e3d45344143fa15413434ff",
+    "en": "<FA>Convert<FA>Free",
+    "vi_raw_hex": "ff020afa0f5c38fa234126ff"
+  },
+  {
+    "id": 34,
+    "addr": "$8BDF",
+    "hdr_hex": "02f80a",
+    "raw_hex": "02f80afa0af8b48ffa0af8bd8fff",
+    "en": "<FA> <F8><B4><8F><FA> <F8><BD><8F>",
+    "vi_raw_hex": "02f80afa0af8b48ffa0af8bd8fff"
+  },
+  {
+    "id": 35,
+    "addr": "$8BED",
+    "hdr_hex": "02ff08",
+    "raw_hex": "02ff08fa283442fa1d3eff",
+    "en": "<FA>Yes<FA>No",
+    "vi_raw_hex": "02ff08fa1255fa1a37593d36ff"
+  },
+  {
+    "id": 36,
+    "addr": "$8BF8",
+    "hdr_hex": "020308",
+    "raw_hex": "020308fa1b34304534fa163443ff",
+    "en": "<FA>Leave<FA>Get",
+    "vi_raw_hex": "020308fa0f4d0a3b2a38fa1b2f48ff"
+  },
+  {
+    "id": 37,
+    "addr": "$8C06",
+    "hdr_hex": "02ff08",
+    "raw_hex": "02ff08fa283442fa1d3eff",
+    "en": "<FA>Yes<FA>No",
+    "vi_raw_hex": "02ff08fa1255fa1a37593d36ff"
+  },
+  {
+    "id": 38,
+    "addr": "$8C11",
+    "hdr_hex": "fcfb18",
+    "raw_hex": "fcfb180a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0afb100a110a120a130a140a150a160a170a180a0afb190a1a0a1b0a1c0a1d0a1e0a1f0a200a210a0afb220a230a240a250a260a270a280a290a0a0a113032fb300a310a320a330a340a350a360a370a380a223f32fb390a3a0a3b0a3c0a3d0a3e0a3f0a400a410a143d33fb420a430a440a450a460a470a480a49fb000a010a020a030a040a050a060a07fb080a090a5e0a640a5f0a600a610a62fb630a790a7a0a7b0a7c0a2a0a2b0a0efb0f0a6c0a660a650a670a0a0a0afefbfc10faf81e12fbff",
+    "en": "                        <FB>A B C D E F G H I  <FB>J K L M N O P Q R  <FB>S T U V W X Y Z   Bac<FB>a b c d e f g h i Spc<FB>j k l m n o p q r End<FB>s t u v w x y z<FB>0 1 2 3 4 5 6 7<FB>8 9 ; : ia \" ' ,<FB>. _ ! ? / <2A> <2B> <0E><FB><0F> <6C> il li ll    <FE><FB><FC>A<FA><F8>OC<FB>",
+    "vi_raw_hex": "fcfb180a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0afb100a110a120a130a140a150a160a170a180a0afb190a1a0a1b0a1c0a1d0a1e0a1f0a200a210a0afb220a230a240a250a260a270a280a290a0a0a275530fb300a310a320a330a340a350a360a370a380a234136fb390a3a0a3b0a3c0a3d0a3e0a3f0a400a410a273e36fb420a430a440a450a460a470a480a49fb000a010a020a030a040a050a060a07fb080a090a5e0a640a5f0a600a610a62fb630a790a7a0a7b0a7c0a2a0a2b0a0efb0f0a6c0a660a650a670a0a0a0afefbfc10faf81e12fbff"
+  },
+  {
+    "id": 39,
+    "addr": "$8CE5",
+    "hdr_hex": "fbfc10",
+    "raw_hex": "fbfc10faf81e12fbff",
+    "en": "<FA><F8>OC<FB>",
+    "vi_raw_hex": "fbfc10faf81e12fbff"
+  },
+  {
+    "id": 40,
+    "addr": "$8CEE",
+    "hdr_hex": "fbfd0d",
+    "raw_hex": "fbfd0dfaf85512fbff",
+    "en": "<FA><F8><55>C<FB>",
+    "vi_raw_hex": "fbfd0dfaf85512fbff"
+  },
+  {
+    "id": 41,
+    "addr": "$8CF7",
+    "hdr_hex": "ff0307",
+    "raw_hex": "ff0307fa15304243fa1c3433fa223b3e46ff",
+    "en": "<FA>Fast<FA>Med<FA>Slow",
+    "vi_raw_hex": "ff0307fa1d37303d37fa257730fa1237463cff"
+  },
+  {
+    "id": 42,
+    "addr": "$8D09",
+    "hdr_hex": "ffff06",
+    "raw_hex": "ffff06fa283442fa1d3eff",
+    "en": "<FA>Yes<FA>No",
+    "vi_raw_hex": "ffff06fa1255fa1a37593d36ff"
+  },
+  {
+    "id": 43,
+    "addr": "$8D14",
+    "hdr_hex": "fbff09",
+    "raw_hex": "fbff09faf8b512fbff",
+    "en": "<FA><F8><B5>C<FB>",
+    "vi_raw_hex": "fbff09faf8b512fbff"
+  },
+  {
+    "id": 44,
+    "addr": "$8D1D",
+    "hdr_hex": "feff09",
+    "raw_hex": "feff09faf8e112fbff",
+    "en": "<FA><F8><E1>C<FB>",
+    "vi_raw_hex": "feff09faf8e112fbff"
+  },
+  {
+    "id": 45,
+    "addr": "$8D26",
+    "hdr_hex": "faff10",
+    "raw_hex": "faff10faf8a785fbff",
+    "en": "<FA><F8><A7><85><FB>",
+    "vi_raw_hex": "faff10faf8a785fbff"
+  },
+  {
+    "id": 46,
+    "addr": "$8D2F",
+    "hdr_hex": "010406",
+    "raw_hex": "010406fb10631f63fbf8128dfb10631263fbf81c8dff",
+    "en": "<FB>A.P.<FB><F8>C<8D><FB>A.C.<FB><F8>M<8D>",
+    "vi_raw_hex": "010406fb12593d36fbf8438dfb2337690afbf84d8dff"
+  },
+  {
+    "id": 47,
+    "addr": "$8D45",
+    "hdr_hex": "fa010c",
+    "raw_hex": "fa010cfaf88f1cfbff",
+    "en": "<FA><F8><8F>M<FB>",
+    "vi_raw_hex": "fa010cfaf88f1cfbff"
+  },
+  {
+    "id": 48,
+    "addr": "$BEE0",
+    "hdr_hex": "01020a",
+    "raw_hex": "01020afa22443f3f3e4143fa1041413048ff",
+    "en": "<FA>Support<FA>Array",
+    "vi_raw_hex": "01020afa175d0a434166fa115a0a4341463dff"
+  },
+  {
+    "id": 49,
+    "addr": "$8D5D",
+    "hdr_hex": "faf90c",
+    "raw_hex": "faf90cfaf8dc28faf8dc28faf8dc28faf8dc28faf8dc28fbff",
+    "en": "<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FB>",
+    "vi_raw_hex": "faf90cfaf8dc28faf8dc28faf8dc28faf8dc28faf8dc28fbff"
+  },
+  {
+    "id": 50,
+    "addr": "$8D76",
+    "hdr_hex": "faf90c",
+    "raw_hex": "faf90cfaf8dc28faf8dc28faf8dc28faf8dc28faf8dc28faf8dc28faf8dc28fbff",
+    "en": "<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FA><F8><DC>Y<FB>",
+    "vi_raw_hex": "faf90cfaf8dc28faf8dc28faf8dc28faf8dc28faf8dc28faf8dc28faf8dc28fbff"
+  },
+  {
+    "id": 51,
+    "addr": "$8D97",
+    "hdr_hex": "fbfa16",
+    "raw_hex": "fbfa16faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "fbfa16faf8dc28f8dc28faf8dc28f8dc28ff"
+  },
+  {
+    "id": 52,
+    "addr": "$8DA9",
+    "hdr_hex": "fefa16",
+    "raw_hex": "fefa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "fefa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
+  },
+  {
+    "id": 53,
+    "addr": "$8DD0",
+    "hdr_hex": "fbfa16",
+    "raw_hex": "fbfa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "fbfa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
+  },
+  {
+    "id": 54,
+    "addr": "$8E1A",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28fa10414130480a0a0a0a223f34325f7fff",
+    "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA>Array    Specially",
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59fa2341463d0a0a0a0a0a0f2d3211384f43ff"
+  },
+  {
+    "id": 55,
+    "addr": "$8E53",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  },
+  {
+    "id": 56,
+    "addr": "$8E53",
+    "hdr_hex": "02fd14",
+    "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
+    "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+  }
+]

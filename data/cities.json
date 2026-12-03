@@ -1,0 +1,194 @@
+[
+  {
+    "id": 0,
+    "prg": "0x50467",
+    "en": "Xuzhou",
+    "vi": "Từ Châu"
+  },
+  {
+    "id": 1,
+    "prg": "0x5046F",
+    "en": "Jizhou",
+    "vi": "Ký Châu"
+  },
+  {
+    "id": 2,
+    "prg": "0x50477",
+    "en": "Qingzhou",
+    "vi": "Th.Châu"
+  },
+  {
+    "id": 3,
+    "prg": "0x5047F",
+    "en": "Yanzhou",
+    "vi": "D.Châu"
+  },
+  {
+    "id": 4,
+    "prg": "0x50487",
+    "en": "Luoyang",
+    "vi": "LạcDương"
+  },
+  {
+    "id": 5,
+    "prg": "0x5048F",
+    "en": "Jingzhou",
+    "vi": "KinhChâu"
+  },
+  {
+    "id": 6,
+    "prg": "0x50497",
+    "en": "Xinye",
+    "vi": "Tân Dã"
+  },
+  {
+    "id": 7,
+    "prg": "0x5049F",
+    "en": "Xiakou",
+    "vi": "Hạ Khẩu"
+  },
+  {
+    "id": 8,
+    "prg": "0x504A7",
+    "en": "Xiangyang",
+    "vi": "T.Dương"
+  },
+  {
+    "id": 9,
+    "prg": "0x504AF",
+    "en": "Chaisang",
+    "vi": "Sài Tang"
+  },
+  {
+    "id": 10,
+    "prg": "0x504B7",
+    "en": "Yiling",
+    "vi": "Di Lăng"
+  },
+  {
+    "id": 11,
+    "prg": "0x504BF",
+    "en": "Nanjun",
+    "vi": "Nam Quận"
+  },
+  {
+    "id": 12,
+    "prg": "0x504C7",
+    "en": "Han",
+    "vi": "ThànhHàn"
+  },
+  {
+    "id": 13,
+    "prg": "0x504CF",
+    "en": "Lingling",
+    "vi": "LinhLăng"
+  },
+  {
+    "id": 14,
+    "prg": "0x504D7",
+    "en": "Guiyang",
+    "vi": "QuếDương"
+  },
+  {
+    "id": 15,
+    "prg": "0x504DF",
+    "en": "Wuling",
+    "vi": "Vũ Lăng"
+  },
+  {
+    "id": 16,
+    "prg": "0x504E7",
+    "en": "Changsha",
+    "vi": "TrườngSa"
+  },
+  {
+    "id": 17,
+    "prg": "0x504EF",
+    "en": "Hanzhong",
+    "vi": "HánTrung"
+  },
+  {
+    "id": 18,
+    "prg": "0x504F7",
+    "en": "Nan'an",
+    "vi": "Nam An"
+  },
+  {
+    "id": 19,
+    "prg": "0x504FF",
+    "en": "Anding",
+    "vi": "An Định"
+  },
+  {
+    "id": 20,
+    "prg": "0x50507",
+    "en": "Tianshui",
+    "vi": "Th.Thủy"
+  },
+  {
+    "id": 21,
+    "prg": "0x5050F",
+    "en": "Chencang",
+    "vi": "T.Thương"
+  },
+  {
+    "id": 22,
+    "prg": "0x50517",
+    "en": "Luo",
+    "vi": "ThànhLạc"
+  },
+  {
+    "id": 23,
+    "prg": "0x5051F",
+    "en": "Chang'an",
+    "vi": "TrườngAn"
+  },
+  {
+    "id": 24,
+    "prg": "0x50537",
+    "en": "Xiangyang",
+    "vi": "T.Dương"
+  },
+  {
+    "id": 25,
+    "prg": "0x5053F",
+    "en": "Fushui",
+    "vi": "Phù Thủy"
+  },
+  {
+    "id": 26,
+    "prg": "0x50547",
+    "en": "Hanzhong",
+    "vi": "HánTrung"
+  },
+  {
+    "id": 27,
+    "prg": "0x5054F",
+    "en": "Ba",
+    "vi": "Ba Quận"
+  },
+  {
+    "id": 28,
+    "prg": "0x50557",
+    "en": "Jianning",
+    "vi": "KiếnNinh"
+  },
+  {
+    "id": 29,
+    "prg": "0x5055F",
+    "en": "Yinping",
+    "vi": "Âm Bình"
+  },
+  {
+    "id": 30,
+    "prg": "0x50567",
+    "en": "Longyou",
+    "vi": "Lũng Tây"
+  },
+  {
+    "id": 31,
+    "prg": "0x5056F",
+    "en": "Chengdu",
+    "vi": "Thành Đô"
+  }
+]

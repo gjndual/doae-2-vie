@@ -1,0 +1,332 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$8BE1",
+    "en": "LianHuo",
+    "vi": "Liên Hỏa"
+  },
+  {
+    "id": "0x01",
+    "addr": "$8BE1",
+    "en": "LianHuo",
+    "vi": "Liên Hỏa"
+  },
+  {
+    "id": "0x02",
+    "addr": "$8BE9",
+    "en": "YeHuo",
+    "vi": "Hỏa Ngục"
+  },
+  {
+    "id": "0x03",
+    "addr": "$8BEF",
+    "en": "YanRe",
+    "vi": "Viêm Hỏa"
+  },
+  {
+    "id": "0x04",
+    "addr": "$8BF5",
+    "en": "DaRe",
+    "vi": "ĐạiNhiệt"
+  },
+  {
+    "id": "0x05",
+    "addr": "$8BFA",
+    "en": "HouShen",
+    "vi": "Hỏa Thần"
+  },
+  {
+    "id": "0x06",
+    "addr": "$8C02",
+    "en": "ShuiTu",
+    "vi": "Thủy Đồ"
+  },
+  {
+    "id": "0x07",
+    "addr": "$8C09",
+    "en": "ShuiXing",
+    "vi": "ThủyTinh"
+  },
+  {
+    "id": "0x08",
+    "addr": "$8C12",
+    "en": "ShuiLei",
+    "vi": "Thủy Lôi"
+  },
+  {
+    "id": "0x09",
+    "addr": "$8C1A",
+    "en": "HongShui",
+    "vi": "HồngThủy"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$8C23",
+    "en": "ShuiLong",
+    "vi": "ThủyLong"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$8C2C",
+    "en": "LuoMu",
+    "vi": "Lạc Mộc"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$8C32",
+    "en": "LiuMu",
+    "vi": "Lưu Mộc"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$8C38",
+    "en": "LuoShi",
+    "vi": "LạcThạch"
+  },
+  {
+    "id": "0x0E",
+    "addr": "$8C3F",
+    "en": "TouShi",
+    "vi": "ĐầuThạch"
+  },
+  {
+    "id": "0x0F",
+    "addr": "$8C46",
+    "en": "JiShi",
+    "vi": "TậpThạch"
+  },
+  {
+    "id": "0x10",
+    "addr": "$8C4C",
+    "en": "ChiXin",
+    "vi": "Xích Tâm"
+  },
+  {
+    "id": "0x11",
+    "addr": "$8C53",
+    "en": "TongXian",
+    "vi": "ĐồngTiên"
+  },
+  {
+    "id": "0x12",
+    "addr": "$8C5C",
+    "en": "YinXian",
+    "vi": "NgânTiên"
+  },
+  {
+    "id": "0x13",
+    "addr": "$8C64",
+    "en": "WanFu",
+    "vi": "HoànPhục"
+  },
+  {
+    "id": "0x14",
+    "addr": "$8C6A",
+    "en": "JinXian",
+    "vi": "Kim Tiên"
+  },
+  {
+    "id": "0x15",
+    "addr": "$8C72",
+    "en": "SanKai",
+    "vi": "Tản Khai"
+  },
+  {
+    "id": "0x16",
+    "addr": "$8C79",
+    "en": "HeYi",
+    "vi": "Hạc Dực"
+  },
+  {
+    "id": "0x17",
+    "addr": "$8C7E",
+    "en": "BaiMa",
+    "vi": "Bạch Mã"
+  },
+  {
+    "id": "0x18",
+    "addr": "$8C84",
+    "en": "HengFang",
+    "vi": "H.Phương"
+  },
+  {
+    "id": "0x19",
+    "addr": "$8C8D",
+    "en": "YuLin",
+    "vi": "Ngư Lân"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$8C93",
+    "en": "FengJian",
+    "vi": "PhongThỉ"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$8C9C",
+    "en": "YiWen",
+    "vi": "Đồng Tâm"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$8CA2",
+    "en": "BeiShui",
+    "vi": "Bối Thủy"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$8CAA",
+    "en": "JingMo",
+    "vi": "Vô Hình"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$8CB1",
+    "en": "BaGua",
+    "vi": "Bát Quái"
+  },
+  {
+    "id": "0x1F",
+    "addr": "$8CB7",
+    "en": "CeJian",
+    "vi": "SáchGiảm"
+  },
+  {
+    "id": "0x20",
+    "addr": "$8CBE",
+    "en": "JiMian",
+    "vi": "ChặnĐánh"
+  },
+  {
+    "id": "0x21",
+    "addr": "$8CC5",
+    "en": "CeMian",
+    "vi": "KhángKế"
+  },
+  {
+    "id": "0x22",
+    "addr": "$8CCC",
+    "en": "JieCe",
+    "vi": "GiảiSách"
+  },
+  {
+    "id": "0x23",
+    "addr": "$8CD2",
+    "en": "AnSha",
+    "vi": "ThíchSát"
+  },
+  {
+    "id": "0x24",
+    "addr": "$8CD8",
+    "en": "YiXin",
+    "vi": "Nghi Tâm"
+  },
+  {
+    "id": "0x25",
+    "addr": "$8CDE",
+    "en": "LiJian",
+    "vi": "Ly Gián"
+  },
+  {
+    "id": "0x26",
+    "addr": "$8CE5",
+    "en": "LiFan",
+    "vi": "Ly Phản"
+  },
+  {
+    "id": "0x27",
+    "addr": "$8CEB",
+    "en": "FuSha",
+    "vi": "PhượcSát"
+  },
+  {
+    "id": "0x28",
+    "addr": "$8CF1",
+    "en": "BeiJi",
+    "vi": "Bội Kích"
+  },
+  {
+    "id": "0x29",
+    "addr": "$8CF7",
+    "en": "ChaoMa",
+    "vi": "Trào Mạ"
+  },
+  {
+    "id": "0x2A",
+    "addr": "$8CFE",
+    "en": "WeiTui",
+    "vi": "NgụyThối"
+  },
+  {
+    "id": "0x2B",
+    "addr": "$8D05",
+    "en": "XueLu",
+    "vi": "Huyết Lộ"
+  },
+  {
+    "id": "0x2C",
+    "addr": "$8D0B",
+    "en": "XingLuan",
+    "vi": "TỉnhLoạn"
+  },
+  {
+    "id": "0x2D",
+    "addr": "$8D14",
+    "en": "ChiFu",
+    "vi": "XíchPhúc"
+  },
+  {
+    "id": "0x2E",
+    "addr": "$8D1A",
+    "en": "CeFan",
+    "vi": "SáchPhản"
+  },
+  {
+    "id": "0x2F",
+    "addr": "$8D20",
+    "en": "XianJing",
+    "vi": "Hãm Tỉnh"
+  },
+  {
+    "id": "0x30",
+    "addr": "$8D29",
+    "en": "JieZhen",
+    "vi": "GiảiTrận"
+  },
+  {
+    "id": "0x31",
+    "addr": "$8D31",
+    "en": "ShaDu",
+    "vi": "Sát Độc"
+  },
+  {
+    "id": "0x32",
+    "addr": "$8D37",
+    "en": "YanDun",
+    "vi": "Yên Độn"
+  },
+  {
+    "id": "0x33",
+    "addr": "$8D3E",
+    "en": "SuoDi",
+    "vi": "Súc Địa"
+  },
+  {
+    "id": "0x34",
+    "addr": "$8D44",
+    "en": "ZhaoGui",
+    "vi": "ChiêuHồn"
+  },
+  {
+    "id": "0x35",
+    "addr": "$8D4C",
+    "en": "GuiHuan",
+    "vi": "Quy Hoàn"
+  },
+  {
+    "id": "0x36",
+    "addr": "$8D4C",
+    "en": "GuiHuan",
+    "vi": "Quy Hoàn"
+  }
+]

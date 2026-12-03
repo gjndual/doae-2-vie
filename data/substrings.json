@@ -1,0 +1,5130 @@
+{
+  "0xED": [
+    {
+      "id": 0,
+      "addr": "$AC00",
+      "text": " the "
+    },
+    {
+      "id": 1,
+      "addr": "$AC06",
+      "text": " has "
+    },
+    {
+      "id": 2,
+      "addr": "$AC0C",
+      "text": "the"
+    },
+    {
+      "id": 3,
+      "addr": "$AC10",
+      "text": "has"
+    },
+    {
+      "id": 4,
+      "addr": "$AC14",
+      "text": "ynasty"
+    },
+    {
+      "id": 5,
+      "addr": "$AC1B",
+      "text": " power"
+    },
+    {
+      "id": 6,
+      "addr": "$AC22",
+      "text": "less"
+    },
+    {
+      "id": 7,
+      "addr": "$AC27",
+      "text": "return"
+    },
+    {
+      "id": 8,
+      "addr": "$AC2E",
+      "text": " here "
+    },
+    {
+      "id": 9,
+      "addr": "$AC35",
+      "text": "here"
+    },
+    {
+      "id": 10,
+      "addr": "$AC3A",
+      "text": "eat"
+    },
+    {
+      "id": 11,
+      "addr": "$AC3E",
+      "text": "hank "
+    },
+    {
+      "id": 12,
+      "addr": "$AC44",
+      "text": "hank"
+    },
+    {
+      "id": 13,
+      "addr": "$AC49",
+      "text": "Zhang Jue"
+    },
+    {
+      "id": 14,
+      "addr": "$AC53",
+      "text": "Dong Zhuo"
+    },
+    {
+      "id": 15,
+      "addr": "$AC5D",
+      "text": "Yuan Shao"
+    },
+    {
+      "id": 16,
+      "addr": "$AC67",
+      "text": "Zhang Xuan"
+    },
+    {
+      "id": 17,
+      "addr": "$AC72",
+      "text": "to "
+    },
+    {
+      "id": 18,
+      "addr": "$AC76",
+      "text": "ear"
+    },
+    {
+      "id": 19,
+      "addr": "$AC7A",
+      "text": "ing"
+    },
+    {
+      "id": 20,
+      "addr": "$AC7E",
+      "text": "ing "
+    },
+    {
+      "id": 21,
+      "addr": "$AC83",
+      "text": "ith"
+    },
+    {
+      "id": 22,
+      "addr": "$AC87",
+      "text": " with "
+    },
+    {
+      "id": 23,
+      "addr": "$AC8E",
+      "text": "is "
+    },
+    {
+      "id": 24,
+      "addr": "$AC92",
+      "text": " is "
+    },
+    {
+      "id": 25,
+      "addr": "$AC97",
+      "text": " to "
+    },
+    {
+      "id": 26,
+      "addr": "$AC9C",
+      "text": " a "
+    },
+    {
+      "id": 27,
+      "addr": "$ACA0",
+      "text": "was"
+    },
+    {
+      "id": 28,
+      "addr": "$ACA4",
+      "text": " was "
+    },
+    {
+      "id": 29,
+      "addr": "$ACAA",
+      "text": " was"
+    },
+    {
+      "id": 30,
+      "addr": "$ACAF",
+      "text": "was "
+    },
+    {
+      "id": 31,
+      "addr": "$ACB4",
+      "text": "cau"
+    },
+    {
+      "id": 32,
+      "addr": "$ACB8",
+      "text": "But "
+    },
+    {
+      "id": 33,
+      "addr": "$ACBD",
+      "text": "ted"
+    },
+    {
+      "id": 34,
+      "addr": "$ACC1",
+      "text": "ted "
+    },
+    {
+      "id": 35,
+      "addr": "$ACC6",
+      "text": " and "
+    },
+    {
+      "id": 36,
+      "addr": "$ACCC",
+      "text": "and"
+    },
+    {
+      "id": 37,
+      "addr": "$ACD0",
+      "text": "power"
+    },
+    {
+      "id": 38,
+      "addr": "$ACD6",
+      "text": " items"
+    },
+    {
+      "id": 39,
+      "addr": "$ACDD",
+      "text": " item"
+    },
+    {
+      "id": 40,
+      "addr": "$ACE3",
+      "text": "found"
+    },
+    {
+      "id": 41,
+      "addr": "$ACE9",
+      "text": "tactician"
+    },
+    {
+      "id": 42,
+      "addr": "$ACF3",
+      "text": "used"
+    },
+    {
+      "id": 43,
+      "addr": "$ACF8",
+      "text": " che"
+    },
+    {
+      "id": 44,
+      "addr": "$ACFD",
+      "text": " are "
+    },
+    {
+      "id": 45,
+      "addr": "$AD03",
+      "text": " are"
+    },
+    {
+      "id": 46,
+      "addr": "$AD08",
+      "text": "are"
+    },
+    {
+      "id": 47,
+      "addr": "$AD0C",
+      "text": " army "
+    },
+    {
+      "id": 48,
+      "addr": "$AD13",
+      "text": " army"
+    },
+    {
+      "id": 49,
+      "addr": "$AD19",
+      "text": "army"
+    },
+    {
+      "id": 50,
+      "addr": "$AD1E",
+      "text": "restore"
+    },
+    {
+      "id": 51,
+      "addr": "$AD26",
+      "text": "com"
+    },
+    {
+      "id": 52,
+      "addr": "$AD2A",
+      "text": " while "
+    },
+    {
+      "id": 53,
+      "addr": "$AD31",
+      "text": " while"
+    },
+    {
+      "id": 54,
+      "addr": "$AD37",
+      "text": "while"
+    },
+    {
+      "id": 55,
+      "addr": "$AD3C",
+      "text": " there"
+    },
+    {
+      "id": 56,
+      "addr": "$AD43",
+      "text": "there"
+    },
+    {
+      "id": 57,
+      "addr": "$AD49",
+      "text": "here"
+    },
+    {
+      "id": 58,
+      "addr": "$AD4E",
+      "text": "nventory"
+    },
+    {
+      "id": 59,
+      "addr": "$AD57",
+      "text": "othing"
+    },
+    {
+      "id": 60,
+      "addr": "$AD5E",
+      "text": "nother"
+    },
+    {
+      "id": 61,
+      "addr": "$AD65",
+      "text": "can't"
+    },
+    {
+      "id": 62,
+      "addr": "$AD6B",
+      "text": "can"
+    },
+    {
+      "id": 63,
+      "addr": "$AD6F",
+      "text": " can't "
+    },
+    {
+      "id": 64,
+      "addr": "$AD77",
+      "text": "reas"
+    },
+    {
+      "id": 65,
+      "addr": "$AD7C",
+      "text": "ure"
+    },
+    {
+      "id": 66,
+      "addr": "$AD80",
+      "text": "full"
+    },
+    {
+      "id": 67,
+      "addr": "$AD84",
+      "text": "drop"
+    },
+    {
+      "id": 68,
+      "addr": "$AD89",
+      "text": "rop"
+    },
+    {
+      "id": 69,
+      "addr": "$AD8D",
+      "text": "some"
+    },
+    {
+      "id": 70,
+      "addr": "$AD92",
+      "text": "something"
+    },
+    {
+      "id": 71,
+      "addr": "$AD9C",
+      "text": "cannot"
+    },
+    {
+      "id": 72,
+      "addr": "$ADA3",
+      "text": "long"
+    },
+    {
+      "id": 73,
+      "addr": "$ADA8",
+      "text": "injured"
+    },
+    {
+      "id": 74,
+      "addr": "$ADB0",
+      "text": "emperor"
+    },
+    {
+      "id": 75,
+      "addr": "$ADB8",
+      "text": "Emperor"
+    },
+    {
+      "id": 76,
+      "addr": "$ADC0",
+      "text": "come"
+    },
+    {
+      "id": 77,
+      "addr": "$ADC5",
+      "text": "Cao"
+    },
+    {
+      "id": 78,
+      "addr": "$ADC9",
+      "text": "Welcome"
+    },
+    {
+      "id": 79,
+      "addr": "$ADD1",
+      "text": "over"
+    },
+    {
+      "id": 80,
+      "addr": "$ADD6",
+      "text": "happened"
+    },
+    {
+      "id": 81,
+      "addr": "$ADDF",
+      "text": "hat"
+    },
+    {
+      "id": 82,
+      "addr": "$ADE3",
+      "text": "carry"
+    },
+    {
+      "id": 83,
+      "addr": "$ADE9",
+      "text": "any"
+    },
+    {
+      "id": 84,
+      "addr": "$ADED",
+      "text": "nything"
+    },
+    {
+      "id": 85,
+      "addr": "$ADF5",
+      "text": "more"
+    },
+    {
+      "id": 86,
+      "addr": "$ADFA",
+      "text": "gave"
+    },
+    {
+      "id": 87,
+      "addr": "$ADFF",
+      "text": " his "
+    },
+    {
+      "id": 88,
+      "addr": "$AE05",
+      "text": " his"
+    },
+    {
+      "id": 89,
+      "addr": "$AE0A",
+      "text": "his"
+    },
+    {
+      "id": 90,
+      "addr": "$AE0E",
+      "text": "took"
+    },
+    {
+      "id": 91,
+      "addr": "$AE13",
+      "text": "from"
+    },
+    {
+      "id": 92,
+      "addr": "$AE18",
+      "text": " then "
+    },
+    {
+      "id": 93,
+      "addr": "$AE1F",
+      "text": "then"
+    },
+    {
+      "id": 94,
+      "addr": "$AE24",
+      "text": "ed "
+    },
+    {
+      "id": 95,
+      "addr": "$AE28",
+      "text": " it"
+    },
+    {
+      "id": 96,
+      "addr": "$AE2C",
+      "text": "it "
+    },
+    {
+      "id": 97,
+      "addr": "$AE30",
+      "text": "equip"
+    },
+    {
+      "id": 98,
+      "addr": "$AE36",
+      "text": "remove"
+    },
+    {
+      "id": 99,
+      "addr": "$AE3D",
+      "text": " that "
+    },
+    {
+      "id": 100,
+      "addr": "$AE44",
+      "text": " that"
+    },
+    {
+      "id": 101,
+      "addr": "$AE4A",
+      "text": "that"
+    },
+    {
+      "id": 102,
+      "addr": "$AE4F",
+      "text": "must"
+    },
+    {
+      "id": 103,
+      "addr": "$AE54",
+      "text": "keep"
+    },
+    {
+      "id": 104,
+      "addr": "$AE59",
+      "text": "threw"
+    },
+    {
+      "id": 105,
+      "addr": "$AE5F",
+      "text": "away"
+    },
+    {
+      "id": 106,
+      "addr": "$AE64",
+      "text": "will"
+    },
+    {
+      "id": 107,
+      "addr": "$AE68",
+      "text": " you "
+    },
+    {
+      "id": 108,
+      "addr": "$AE6E",
+      "text": " you"
+    },
+    {
+      "id": 109,
+      "addr": "$AE73",
+      "text": "you"
+    },
+    {
+      "id": 110,
+      "addr": "$AE77",
+      "text": "fight"
+    },
+    {
+      "id": 111,
+      "addr": "$AE7D",
+      "text": "move"
+    },
+    {
+      "id": 112,
+      "addr": "$AE82",
+      "text": "been"
+    },
+    {
+      "id": 113,
+      "addr": "$AE87",
+      "text": "defeated"
+    },
+    {
+      "id": 114,
+      "addr": "$AE90",
+      "text": "recover"
+    },
+    {
+      "id": 115,
+      "addr": "$AE98",
+      "text": "has worn off"
+    },
+    {
+      "id": 116,
+      "addr": "$AEA5",
+      "text": "troops"
+    },
+    {
+      "id": 117,
+      "addr": "$AEAC",
+      "text": "increase"
+    },
+    {
+      "id": 118,
+      "addr": "$AEB5",
+      "text": " let "
+    },
+    {
+      "id": 119,
+      "addr": "$AEBB",
+      "text": "let"
+    },
+    {
+      "id": 120,
+      "addr": "$AEBF",
+      "text": "ely"
+    },
+    {
+      "id": 121,
+      "addr": "$AEC3",
+      "text": "enemy"
+    },
+    {
+      "id": 122,
+      "addr": "$AEC9",
+      "text": "Enemy"
+    },
+    {
+      "id": 123,
+      "addr": "$AECF",
+      "text": " can "
+    },
+    {
+      "id": 124,
+      "addr": "$AED5",
+      "text": " got "
+    },
+    {
+      "id": 125,
+      "addr": "$AEDB",
+      "text": "got"
+    },
+    {
+      "id": 126,
+      "addr": "$AEDF",
+      "text": "retreat"
+    },
+    {
+      "id": 127,
+      "addr": "$AEE7",
+      "text": "ght"
+    },
+    {
+      "id": 128,
+      "addr": "$AEEB",
+      "text": "app"
+    },
+    {
+      "id": 129,
+      "addr": "$AEEF",
+      "text": "roa"
+    },
+    {
+      "id": 130,
+      "addr": "$AEF3",
+      "text": "den"
+    },
+    {
+      "id": 131,
+      "addr": "$AEF7",
+      "text": "attack"
+    },
+    {
+      "id": 132,
+      "addr": "$AEFE",
+      "text": "miss"
+    },
+    {
+      "id": 133,
+      "addr": "$AF03",
+      "text": "sco"
+    },
+    {
+      "id": 134,
+      "addr": "$AF07",
+      "text": "res"
+    },
+    {
+      "id": 135,
+      "addr": "$AF0B",
+      "text": "tic"
+    },
+    {
+      "id": 136,
+      "addr": "$AF0F",
+      "text": "defend"
+    },
+    {
+      "id": 137,
+      "addr": "$AF16",
+      "text": "hit"
+    },
+    {
+      "id": 138,
+      "addr": "$AF1A",
+      "text": "bad"
+    },
+    {
+      "id": 139,
+      "addr": "$AF1E",
+      "text": "lost"
+    },
+    {
+      "id": 140,
+      "addr": "$AF23",
+      "text": "gold"
+    },
+    {
+      "id": 141,
+      "addr": "$AF28",
+      "text": "damage"
+    },
+    {
+      "id": 142,
+      "addr": "$AF2F",
+      "text": "tactic"
+    },
+    {
+      "id": 143,
+      "addr": "$AF36",
+      "text": "don't"
+    },
+    {
+      "id": 144,
+      "addr": "$AF3C",
+      "text": "know"
+    },
+    {
+      "id": 145,
+      "addr": "$AF41",
+      "text": "special"
+    },
+    {
+      "id": 146,
+      "addr": "$AF49",
+      "text": "ial"
+    },
+    {
+      "id": 147,
+      "addr": "$AF4D",
+      "text": "use"
+    },
+    {
+      "id": 148,
+      "addr": "$AF51",
+      "text": " use"
+    },
+    {
+      "id": 149,
+      "addr": "$AF56",
+      "text": " use "
+    },
+    {
+      "id": 150,
+      "addr": "$AF5C",
+      "text": "ave"
+    },
+    {
+      "id": 151,
+      "addr": "$AF60",
+      "text": "command"
+    },
+    {
+      "id": 152,
+      "addr": "$AF68",
+      "text": "will"
+    },
+    {
+      "id": 153,
+      "addr": "$AF6C",
+      "text": "not"
+    },
+    {
+      "id": 154,
+      "addr": "$AF70",
+      "text": " not"
+    },
+    {
+      "id": 155,
+      "addr": "$AF75",
+      "text": " not "
+    },
+    {
+      "id": 156,
+      "addr": "$AF7B",
+      "text": "work"
+    },
+    {
+      "id": 157,
+      "addr": "$AF80",
+      "text": "hoose"
+    },
+    {
+      "id": 158,
+      "addr": "$AF86",
+      "text": "does"
+    },
+    {
+      "id": 159,
+      "addr": "$AF8B",
+      "text": "ces"
+    },
+    {
+      "id": 160,
+      "addr": "$AF8F",
+      "text": "ful"
+    },
+    {
+      "id": 161,
+      "addr": "$AF93",
+      "text": "uccess"
+    },
+    {
+      "id": 162,
+      "addr": "$AF9A",
+      "text": "ion"
+    },
+    {
+      "id": 163,
+      "addr": "$AF9E",
+      "text": "have"
+    },
+    {
+      "id": 164,
+      "addr": "$AFA3",
+      "text": "ich"
+    },
+    {
+      "id": 165,
+      "addr": "$AFA7",
+      "text": "which"
+    },
+    {
+      "id": 166,
+      "addr": "$AFAD",
+      "text": "in "
+    },
+    {
+      "id": 167,
+      "addr": "$AFB1",
+      "text": " in"
+    },
+    {
+      "id": 168,
+      "addr": "$AFB5",
+      "text": " in "
+    },
+    {
+      "id": 169,
+      "addr": "$AFBA",
+      "text": " to "
+    },
+    {
+      "id": 170,
+      "addr": "$AFBF",
+      "text": "eneral"
+    },
+    {
+      "id": 171,
+      "addr": "$AFC6",
+      "text": "serve"
+    },
+    {
+      "id": 172,
+      "addr": "$AFCC",
+      "text": "irst"
+    },
+    {
+      "id": 173,
+      "addr": "$AFD1",
+      "text": "line"
+    },
+    {
+      "id": 174,
+      "addr": "$AFD5",
+      "text": "defence"
+    },
+    {
+      "id": 175,
+      "addr": "$AFDD",
+      "text": "of "
+    },
+    {
+      "id": 176,
+      "addr": "$AFE1",
+      "text": " of"
+    },
+    {
+      "id": 177,
+      "addr": "$AFE5",
+      "text": " of "
+    },
+    {
+      "id": 178,
+      "addr": "$AFEA",
+      "text": "our"
+    },
+    {
+      "id": 179,
+      "addr": "$AFEE",
+      "text": "pos"
+    },
+    {
+      "id": 180,
+      "addr": "$AFF2",
+      "text": "effect"
+    },
+    {
+      "id": 181,
+      "addr": "$AFF9",
+      "text": "EXP"
+    },
+    {
+      "id": 182,
+      "addr": "$AFFD",
+      "text": "You"
+    },
+    {
+      "id": 183,
+      "addr": "$B001",
+      "text": "short"
+    },
+    {
+      "id": 184,
+      "addr": "$B007",
+      "text": "leave"
+    },
+    {
+      "id": 185,
+      "addr": "$B00D",
+      "text": "again"
+    },
+    {
+      "id": 186,
+      "addr": "$B013",
+      "text": "lord"
+    },
+    {
+      "id": 187,
+      "addr": "$B018",
+      "text": "ses"
+    },
+    {
+      "id": 188,
+      "addr": "$B01C",
+      "text": "sion"
+    },
+    {
+      "id": 189,
+      "addr": "$B021",
+      "text": "tion"
+    },
+    {
+      "id": 190,
+      "addr": "$B026",
+      "text": "my "
+    },
+    {
+      "id": 191,
+      "addr": "$B02A",
+      "text": " my"
+    },
+    {
+      "id": 192,
+      "addr": "$B02E",
+      "text": " my "
+    },
+    {
+      "id": 193,
+      "addr": "$B033",
+      "text": "guard"
+    },
+    {
+      "id": 194,
+      "addr": "$B039",
+      "text": "Sir"
+    },
+    {
+      "id": 195,
+      "addr": "$B03D",
+      "text": "sir"
+    },
+    {
+      "id": 196,
+      "addr": "$B041",
+      "text": "enter"
+    },
+    {
+      "id": 197,
+      "addr": "$B047",
+      "text": "Yes"
+    },
+    {
+      "id": 198,
+      "addr": "$B04B",
+      "text": "yes"
+    },
+    {
+      "id": 199,
+      "addr": "$B04F",
+      "text": "fee"
+    },
+    {
+      "id": 200,
+      "addr": "$B053",
+      "text": "for"
+    },
+    {
+      "id": 201,
+      "addr": "$B057",
+      "text": " for "
+    },
+    {
+      "id": 202,
+      "addr": "$B05D",
+      "text": "The"
+    },
+    {
+      "id": 203,
+      "addr": "$B061",
+      "text": "Will"
+    },
+    {
+      "id": 204,
+      "addr": "$B065",
+      "text": "train"
+    },
+    {
+      "id": 205,
+      "addr": "$B06B",
+      "text": "ret"
+    },
+    {
+      "id": 206,
+      "addr": "$B06F",
+      "text": "vault"
+    },
+    {
+      "id": 207,
+      "addr": "$B075",
+      "text": " but "
+    },
+    {
+      "id": 208,
+      "addr": "$B07B",
+      "text": "but"
+    },
+    {
+      "id": 209,
+      "addr": "$B07F",
+      "text": "sorry"
+    },
+    {
+      "id": 210,
+      "addr": "$B085",
+      "text": "orry"
+    },
+    {
+      "id": 211,
+      "addr": "$B08A",
+      "text": "deposit"
+    },
+    {
+      "id": 212,
+      "addr": "$B092",
+      "text": "need"
+    },
+    {
+      "id": 213,
+      "addr": "$B097",
+      "text": "wish"
+    },
+    {
+      "id": 214,
+      "addr": "$B09C",
+      "text": "else"
+    },
+    {
+      "id": 215,
+      "addr": "$B0A1",
+      "text": "pick"
+    },
+    {
+      "id": 216,
+      "addr": "$B0A6",
+      "text": "history"
+    },
+    {
+      "id": 217,
+      "addr": "$B0AE",
+      "text": "Copy"
+    },
+    {
+      "id": 218,
+      "addr": "$B0B3",
+      "text": "copy"
+    },
+    {
+      "id": 219,
+      "addr": "$B0B8",
+      "text": "Are"
+    },
+    {
+      "id": 220,
+      "addr": "$B0BC",
+      "text": "finish"
+    },
+    {
+      "id": 221,
+      "addr": "$B0C3",
+      "text": "ntil"
+    },
+    {
+      "id": 222,
+      "addr": "$B0C7",
+      "text": "outside"
+    },
+    {
+      "id": 223,
+      "addr": "$B0CF",
+      "text": "city"
+    },
+    {
+      "id": 224,
+      "addr": "$B0D4",
+      "text": "done"
+    },
+    {
+      "id": 225,
+      "addr": "$B0D9",
+      "text": "Lord"
+    },
+    {
+      "id": 226,
+      "addr": "$B0DE",
+      "text": "before"
+    },
+    {
+      "id": 227,
+      "addr": "$B0E5",
+      "text": "off"
+    },
+    {
+      "id": 228,
+      "addr": "$B0E9",
+      "text": "njoy"
+    },
+    {
+      "id": 229,
+      "addr": "$B0EE",
+      "text": "continue"
+    },
+    {
+      "id": 230,
+      "addr": "$B0F7",
+      "text": "historical"
+    },
+    {
+      "id": 231,
+      "addr": "$B102",
+      "text": "quest"
+    },
+    {
+      "id": 232,
+      "addr": "$B108",
+      "text": "make"
+    },
+    {
+      "id": 233,
+      "addr": "$B10D",
+      "text": "record"
+    },
+    {
+      "id": 234,
+      "addr": "$B114",
+      "text": "trip"
+    },
+    {
+      "id": 235,
+      "addr": "$B119",
+      "text": "reach"
+    },
+    {
+      "id": 236,
+      "addr": "$B11F",
+      "text": "level"
+    },
+    {
+      "id": 237,
+      "addr": "$B125",
+      "text": "accept"
+    },
+    {
+      "id": 238,
+      "addr": "$B12C",
+      "text": "item"
+    },
+    {
+      "id": 239,
+      "addr": "$B131",
+      "text": "shop"
+    },
+    {
+      "id": 240,
+      "addr": "$B136",
+      "text": "joined"
+    },
+    {
+      "id": 241,
+      "addr": "$B13D",
+      "text": "left"
+    },
+    {
+      "id": 242,
+      "addr": "$B142",
+      "text": "want"
+    },
+    {
+      "id": 243,
+      "addr": "$B147",
+      "text": "tions"
+    },
+    {
+      "id": 244,
+      "addr": "$B14D",
+      "text": "sions"
+    },
+    {
+      "id": 245,
+      "addr": "$B153",
+      "text": "Who"
+    },
+    {
+      "id": 246,
+      "addr": "$B157",
+      "text": "who"
+    },
+    {
+      "id": 247,
+      "addr": "$B15B",
+      "text": "register"
+    },
+    {
+      "id": 248,
+      "addr": "$B164",
+      "text": "Nobody"
+    },
+    {
+      "id": 249,
+      "addr": "$B16B",
+      "text": "I'll"
+    },
+    {
+      "id": 250,
+      "addr": "$B16F",
+      "text": "sell"
+    },
+    {
+      "id": 251,
+      "addr": "$B173",
+      "text": "buy"
+    },
+    {
+      "id": 252,
+      "addr": "$B177",
+      "text": "give"
+    },
+    {
+      "id": 253,
+      "addr": "$B17C",
+      "text": "like"
+    },
+    {
+      "id": 254,
+      "addr": "$B180",
+      "text": "weapon"
+    },
+    {
+      "id": 255,
+      "addr": "$B187",
+      "text": "armor"
+    }
+  ],
+  "0xEC": [
+    {
+      "id": 0,
+      "addr": "$B18D",
+      "text": "back"
+    },
+    {
+      "id": 1,
+      "addr": "$B192",
+      "text": "essenger"
+    },
+    {
+      "id": 2,
+      "addr": "$B19B",
+      "text": "shall"
+    },
+    {
+      "id": 3,
+      "addr": "$B1A0",
+      "text": "tomorrow"
+    },
+    {
+      "id": 4,
+      "addr": "$B1A9",
+      "text": "Hmmm"
+    },
+    {
+      "id": 5,
+      "addr": "$B1AE",
+      "text": "were"
+    },
+    {
+      "id": 6,
+      "addr": "$B1B3",
+      "text": "split"
+    },
+    {
+      "id": 7,
+      "addr": "$B1B8",
+      "text": "cross"
+    },
+    {
+      "id": 8,
+      "addr": "$B1BE",
+      "text": "escape"
+    },
+    {
+      "id": 9,
+      "addr": "$B1C5",
+      "text": "think"
+    },
+    {
+      "id": 10,
+      "addr": "$B1CB",
+      "text": "take"
+    },
+    {
+      "id": 11,
+      "addr": "$B1D0",
+      "text": "after"
+    },
+    {
+      "id": 12,
+      "addr": "$B1D6",
+      "text": "head"
+    },
+    {
+      "id": 13,
+      "addr": "$B1DB",
+      "text": "brother"
+    },
+    {
+      "id": 14,
+      "addr": "$B1E3",
+      "text": "surround"
+    },
+    {
+      "id": 15,
+      "addr": "$B1EC",
+      "text": "him"
+    },
+    {
+      "id": 16,
+      "addr": "$B1F0",
+      "text": "repare"
+    },
+    {
+      "id": 17,
+      "addr": "$B1F7",
+      "text": "con"
+    },
+    {
+      "id": 18,
+      "addr": "$B1FB",
+      "text": "Castle"
+    },
+    {
+      "id": 19,
+      "addr": "$B202",
+      "text": "castle"
+    },
+    {
+      "id": 20,
+      "addr": "$B209",
+      "text": "may"
+    },
+    {
+      "id": 21,
+      "addr": "$B20D",
+      "text": "Jizhou"
+    },
+    {
+      "id": 22,
+      "addr": "$B214",
+      "text": "please"
+    },
+    {
+      "id": 23,
+      "addr": "$B21B",
+      "text": "Please"
+    },
+    {
+      "id": 24,
+      "addr": "$B222",
+      "text": " be "
+    },
+    {
+      "id": 25,
+      "addr": "$B227",
+      "text": "ould"
+    },
+    {
+      "id": 26,
+      "addr": "$B22C",
+      "text": "Zheng Xuan"
+    },
+    {
+      "id": 27,
+      "addr": "$B237",
+      "text": "letter"
+    },
+    {
+      "id": 28,
+      "addr": "$B23E",
+      "text": "ter"
+    },
+    {
+      "id": 29,
+      "addr": "$B242",
+      "text": "better"
+    },
+    {
+      "id": 30,
+      "addr": "$B249",
+      "text": "Han"
+    },
+    {
+      "id": 31,
+      "addr": "$B24D",
+      "text": "throne"
+    },
+    {
+      "id": 32,
+      "addr": "$B254",
+      "text": "China"
+    },
+    {
+      "id": 33,
+      "addr": "$B25A",
+      "text": "Jingzhou"
+    },
+    {
+      "id": 34,
+      "addr": "$B263",
+      "text": "Xinye"
+    },
+    {
+      "id": 35,
+      "addr": "$B269",
+      "text": "Liu Biao"
+    },
+    {
+      "id": 36,
+      "addr": "$B272",
+      "text": "Liu Zong"
+    },
+    {
+      "id": 37,
+      "addr": "$B27B",
+      "text": "Sima Hui"
+    },
+    {
+      "id": 38,
+      "addr": "$B284",
+      "text": "village"
+    },
+    {
+      "id": 39,
+      "addr": "$B28B",
+      "text": "north"
+    },
+    {
+      "id": 40,
+      "addr": "$B291",
+      "text": "south"
+    },
+    {
+      "id": 41,
+      "addr": "$B297",
+      "text": "east"
+    },
+    {
+      "id": 42,
+      "addr": "$B29C",
+      "text": "west"
+    },
+    {
+      "id": 43,
+      "addr": "$B2A1",
+      "text": " I "
+    },
+    {
+      "id": 44,
+      "addr": "$B2A5",
+      "text": "now"
+    },
+    {
+      "id": 45,
+      "addr": "$B2A9",
+      "text": "Sleeping Dragon"
+    },
+    {
+      "id": 46,
+      "addr": "$B2B9",
+      "text": "stop"
+    },
+    {
+      "id": 47,
+      "addr": "$B2BE",
+      "text": "est"
+    },
+    {
+      "id": 48,
+      "addr": "$B2C2",
+      "text": " on"
+    },
+    {
+      "id": 49,
+      "addr": "$B2C6",
+      "text": "too"
+    },
+    {
+      "id": 50,
+      "addr": "$B2CA",
+      "text": "help"
+    },
+    {
+      "id": 51,
+      "addr": "$B2CF",
+      "text": "llow"
+    },
+    {
+      "id": 52,
+      "addr": "$B2D3",
+      "text": " We"
+    },
+    {
+      "id": 53,
+      "addr": "$B2D7",
+      "text": "oldier"
+    },
+    {
+      "id": 54,
+      "addr": "$B2DE",
+      "text": "enemies"
+    },
+    {
+      "id": 55,
+      "addr": "$B2E6",
+      "text": "famous"
+    },
+    {
+      "id": 56,
+      "addr": "$B2ED",
+      "text": "per"
+    },
+    {
+      "id": 57,
+      "addr": "$B2F1",
+      "text": "papers"
+    },
+    {
+      "id": 58,
+      "addr": "$B2F8",
+      "text": "men"
+    },
+    {
+      "id": 59,
+      "addr": "$B2FC",
+      "text": "out"
+    },
+    {
+      "id": 60,
+      "addr": "$B300",
+      "text": "about"
+    },
+    {
+      "id": 61,
+      "addr": "$B306",
+      "text": "Hu Ban"
+    },
+    {
+      "id": 62,
+      "addr": "$B30D",
+      "text": "Guan"
+    },
+    {
+      "id": 63,
+      "addr": "$B312",
+      "text": " we"
+    },
+    {
+      "id": 64,
+      "addr": "$B316",
+      "text": "Dong Chen"
+    },
+    {
+      "id": 65,
+      "addr": "$B320",
+      "text": "die"
+    },
+    {
+      "id": 66,
+      "addr": "$B324",
+      "text": "Young Phoenix"
+    },
+    {
+      "id": 67,
+      "addr": "$B332",
+      "text": "isn't"
+    },
+    {
+      "id": 68,
+      "addr": "$B338",
+      "text": "much"
+    },
+    {
+      "id": 69,
+      "addr": "$B33D",
+      "text": "honor"
+    },
+    {
+      "id": 70,
+      "addr": "$B343",
+      "text": "see"
+    },
+    {
+      "id": 71,
+      "addr": "$B347",
+      "text": "time"
+    },
+    {
+      "id": 72,
+      "addr": "$B34C",
+      "text": "loyalists"
+    },
+    {
+      "id": 73,
+      "addr": "$B355",
+      "text": "Jun"
+    },
+    {
+      "id": 74,
+      "addr": "$B359",
+      "text": "side"
+    },
+    {
+      "id": 75,
+      "addr": "$B35E",
+      "text": "attack"
+    },
+    {
+      "id": 76,
+      "addr": "$B365",
+      "text": "word"
+    },
+    {
+      "id": 77,
+      "addr": "$B36A",
+      "text": " is"
+    },
+    {
+      "id": 78,
+      "addr": "$B36E",
+      "text": "grant"
+    },
+    {
+      "id": 79,
+      "addr": "$B374",
+      "text": "Longzhong"
+    },
+    {
+      "id": 80,
+      "addr": "$B37E",
+      "text": "bandits"
+    },
+    {
+      "id": 81,
+      "addr": "$B386",
+      "text": "fiefdom"
+    },
+    {
+      "id": 82,
+      "addr": "$B38E",
+      "text": "warrior"
+    },
+    {
+      "id": 83,
+      "addr": "$B396",
+      "text": "join"
+    },
+    {
+      "id": 84,
+      "addr": "$B39B",
+      "text": "accompany"
+    },
+    {
+      "id": 85,
+      "addr": "$B3A5",
+      "text": "mountain"
+    },
+    {
+      "id": 86,
+      "addr": "$B3AE",
+      "text": "bridge"
+    },
+    {
+      "id": 87,
+      "addr": "$B3B5",
+      "text": "surrender"
+    },
+    {
+      "id": 88,
+      "addr": "$B3BF",
+      "text": "Guiyang"
+    },
+    {
+      "id": 89,
+      "addr": "$B3C7",
+      "text": "Changsha"
+    },
+    {
+      "id": 90,
+      "addr": "$B3D0",
+      "text": "Wuling"
+    },
+    {
+      "id": 91,
+      "addr": "$B3D6",
+      "text": "mbush"
+    },
+    {
+      "id": 92,
+      "addr": "$B3DC",
+      "text": "problem"
+    },
+    {
+      "id": 93,
+      "addr": "$B3E4",
+      "text": "worrie"
+    },
+    {
+      "id": 94,
+      "addr": "$B3EB",
+      "text": "Xiangyang"
+    },
+    {
+      "id": 95,
+      "addr": "$B3F5",
+      "text": "Xiakou"
+    },
+    {
+      "id": 96,
+      "addr": "$B3FC",
+      "text": "through"
+    },
+    {
+      "id": 97,
+      "addr": "$B404",
+      "text": "Nanjun"
+    },
+    {
+      "id": 98,
+      "addr": "$B40B",
+      "text": "trap"
+    },
+    {
+      "id": 99,
+      "addr": "$B410",
+      "text": "capital"
+    },
+    {
+      "id": 100,
+      "addr": "$B418",
+      "text": "torch"
+    },
+    {
+      "id": 101,
+      "addr": "$B41E",
+      "text": "clever"
+    },
+    {
+      "id": 102,
+      "addr": "$B425",
+      "text": "battle"
+    },
+    {
+      "id": 103,
+      "addr": "$B42C",
+      "text": "never"
+    },
+    {
+      "id": 104,
+      "addr": "$B432",
+      "text": "Tally Order"
+    },
+    {
+      "id": 105,
+      "addr": "$B43D",
+      "text": "Lingling"
+    },
+    {
+      "id": 106,
+      "addr": "$B445",
+      "text": "Xiameng"
+    },
+    {
+      "id": 107,
+      "addr": "$B44D",
+      "text": "grateful"
+    },
+    {
+      "id": 108,
+      "addr": "$B456",
+      "text": "Li Qi"
+    },
+    {
+      "id": 109,
+      "addr": "$B45C",
+      "text": "close"
+    },
+    {
+      "id": 110,
+      "addr": "$B462",
+      "text": "Jing's Tomb"
+    },
+    {
+      "id": 111,
+      "addr": "$B46E",
+      "text": "gate"
+    },
+    {
+      "id": 112,
+      "addr": "$B473",
+      "text": "Citadel"
+    },
+    {
+      "id": 113,
+      "addr": "$B47B",
+      "text": "Zhang Fe"
+    },
+    {
+      "id": 114,
+      "addr": "$B484",
+      "text": "sound"
+    },
+    {
+      "id": 115,
+      "addr": "$B48A",
+      "text": "When"
+    },
+    {
+      "id": 116,
+      "addr": "$B48F",
+      "text": "when"
+    },
+    {
+      "id": 117,
+      "addr": "$B494",
+      "text": "ready"
+    },
+    {
+      "id": 118,
+      "addr": "$B49A",
+      "text": "task"
+    },
+    {
+      "id": 119,
+      "addr": "$B49F",
+      "text": "face"
+    },
+    {
+      "id": 120,
+      "addr": "$B4A4",
+      "text": "recruit"
+    },
+    {
+      "id": 121,
+      "addr": "$B4AC",
+      "text": "fate"
+    },
+    {
+      "id": 122,
+      "addr": "$B4B1",
+      "text": "Ma Teng"
+    },
+    {
+      "id": 123,
+      "addr": "$B4B9",
+      "text": "Xiaming"
+    },
+    {
+      "id": 124,
+      "addr": "$B4C1",
+      "text": "didn't"
+    },
+    {
+      "id": 125,
+      "addr": "$B4C8",
+      "text": "Fushui"
+    },
+    {
+      "id": 126,
+      "addr": "$B4CF",
+      "text": "Hanzhong"
+    },
+    {
+      "id": 127,
+      "addr": "$B4D8",
+      "text": "Yinping"
+    },
+    {
+      "id": 128,
+      "addr": "$B4E0",
+      "text": "Mianzhu"
+    },
+    {
+      "id": 129,
+      "addr": "$B4E8",
+      "text": "Longyou"
+    },
+    {
+      "id": 130,
+      "addr": "$B4F0",
+      "text": "Luoxian"
+    },
+    {
+      "id": 131,
+      "addr": "$B4F8",
+      "text": "fall"
+    },
+    {
+      "id": 132,
+      "addr": "$B4FC",
+      "text": "Jianning"
+    },
+    {
+      "id": 133,
+      "addr": "$B505",
+      "text": "order"
+    },
+    {
+      "id": 134,
+      "addr": "$B50B",
+      "text": "kill"
+    },
+    {
+      "id": 135,
+      "addr": "$B50F",
+      "text": "ally"
+    },
+    {
+      "id": 136,
+      "addr": "$B513",
+      "text": "entrance"
+    },
+    {
+      "id": 137,
+      "addr": "$B51C",
+      "text": "Blood Seal"
+    },
+    {
+      "id": 138,
+      "addr": "$B527",
+      "text": "people"
+    },
+    {
+      "id": 139,
+      "addr": "$B52E",
+      "text": "lies"
+    },
+    {
+      "id": 140,
+      "addr": "$B532",
+      "text": "Yangping"
+    },
+    {
+      "id": 141,
+      "addr": "$B53B",
+      "text": "settle"
+    },
+    {
+      "id": 142,
+      "addr": "$B542",
+      "text": "remain"
+    },
+    {
+      "id": 143,
+      "addr": "$B549",
+      "text": "really"
+    },
+    {
+      "id": 144,
+      "addr": "$B54F",
+      "text": "Chengdu"
+    },
+    {
+      "id": 145,
+      "addr": "$B557",
+      "text": "toward"
+    },
+    {
+      "id": 146,
+      "addr": "$B55E",
+      "text": "fled"
+    },
+    {
+      "id": 147,
+      "addr": "$B563",
+      "text": "believe"
+    },
+    {
+      "id": 148,
+      "addr": "$B56A",
+      "text": "next"
+    },
+    {
+      "id": 149,
+      "addr": "$B56F",
+      "text": "traitor"
+    },
+    {
+      "id": 150,
+      "addr": "$B577",
+      "text": "under"
+    },
+    {
+      "id": 151,
+      "addr": "$B57D",
+      "text": "lock"
+    },
+    {
+      "id": 152,
+      "addr": "$B582",
+      "text": "open"
+    },
+    {
+      "id": 153,
+      "addr": "$B587",
+      "text": "arrive"
+    },
+    {
+      "id": 154,
+      "addr": "$B58E",
+      "text": "ship"
+    },
+    {
+      "id": 155,
+      "addr": "$B593",
+      "text": "lose"
+    },
+    {
+      "id": 156,
+      "addr": "$B598",
+      "text": "justice"
+    },
+    {
+      "id": 157,
+      "addr": "$B5A0",
+      "text": "pursue"
+    },
+    {
+      "id": 158,
+      "addr": "$B5A7",
+      "text": "strong"
+    },
+    {
+      "id": 159,
+      "addr": "$B5AE",
+      "text": "Retreat"
+    },
+    {
+      "id": 160,
+      "addr": "$B5B6",
+      "text": "flames"
+    },
+    {
+      "id": 161,
+      "addr": "$B5BD",
+      "text": "fire"
+    },
+    {
+      "id": 162,
+      "addr": "$B5C2",
+      "text": "However"
+    },
+    {
+      "id": 163,
+      "addr": "$B5CA",
+      "text": "soon"
+    },
+    {
+      "id": 164,
+      "addr": "$B5CF",
+      "text": "Jiang manor"
+    },
+    {
+      "id": 165,
+      "addr": "$B5DB",
+      "text": "hell"
+    },
+    {
+      "id": 166,
+      "addr": "$B5DF",
+      "text": "Shu"
+    },
+    {
+      "id": 167,
+      "addr": "$B5E3",
+      "text": "Well"
+    },
+    {
+      "id": 168,
+      "addr": "$B5E7",
+      "text": "well"
+    },
+    {
+      "id": 169,
+      "addr": "$B5EB",
+      "text": "upstairs"
+    },
+    {
+      "id": 170,
+      "addr": "$B5F4",
+      "text": "true"
+    },
+    {
+      "id": 171,
+      "addr": "$B5F9",
+      "text": "peace"
+    },
+    {
+      "id": 172,
+      "addr": "$B5FF",
+      "text": "Youyuu Bow"
+    },
+    {
+      "id": 173,
+      "addr": "$B60A",
+      "text": "Ling Cao"
+    },
+    {
+      "id": 174,
+      "addr": "$B613",
+      "text": "gratitude"
+    },
+    {
+      "id": 175,
+      "addr": "$B61D",
+      "text": "attend"
+    },
+    {
+      "id": 176,
+      "addr": "$B624",
+      "text": "plan"
+    },
+    {
+      "id": 177,
+      "addr": "$B629",
+      "text": "dispatch"
+    },
+    {
+      "id": 178,
+      "addr": "$B632",
+      "text": "Good luck"
+    },
+    {
+      "id": 179,
+      "addr": "$B63C",
+      "text": "Tianshui"
+    },
+    {
+      "id": 180,
+      "addr": "$B645",
+      "text": "Anding"
+    },
+    {
+      "id": 181,
+      "addr": "$B64C",
+      "text": "Nan'an"
+    },
+    {
+      "id": 182,
+      "addr": "$B653",
+      "text": "lives"
+    },
+    {
+      "id": 183,
+      "addr": "$B658",
+      "text": "capt"
+    },
+    {
+      "id": 184,
+      "addr": "$B65D",
+      "text": "octor"
+    },
+    {
+      "id": 185,
+      "addr": "$B663",
+      "text": "Hua Tao"
+    },
+    {
+      "id": 186,
+      "addr": "$B66B",
+      "text": "medicine"
+    },
+    {
+      "id": 187,
+      "addr": "$B674",
+      "text": "behalf"
+    },
+    {
+      "id": 188,
+      "addr": "$B67B",
+      "text": "Lady Jiang"
+    },
+    {
+      "id": 189,
+      "addr": "$B686",
+      "text": "said"
+    },
+    {
+      "id": 190,
+      "addr": "$B68B",
+      "text": "Chencang"
+    },
+    {
+      "id": 191,
+      "addr": "$B694",
+      "text": "Beidi"
+    },
+    {
+      "id": 192,
+      "addr": "$B69A",
+      "text": "ticket"
+    },
+    {
+      "id": 193,
+      "addr": "$B6A1",
+      "text": "Beiyuan"
+    },
+    {
+      "id": 194,
+      "addr": "$B6A9",
+      "text": "Luoyang"
+    },
+    {
+      "id": 195,
+      "addr": "$B6B1",
+      "text": "Shangfang"
+    },
+    {
+      "id": 196,
+      "addr": "$B6BB",
+      "text": "immediately"
+    },
+    {
+      "id": 197,
+      "addr": "$B6C7",
+      "text": "reconsider"
+    },
+    {
+      "id": 198,
+      "addr": "$B6D2",
+      "text": "Wuzhangyuan"
+    },
+    {
+      "id": 199,
+      "addr": "$B6DE",
+      "text": "rebel"
+    },
+    {
+      "id": 200,
+      "addr": "$B6E4",
+      "text": "Cui Zhouping"
+    },
+    {
+      "id": 201,
+      "addr": "$B6F1",
+      "text": "tea"
+    },
+    {
+      "id": 202,
+      "addr": "$B6F5",
+      "text": "Thunder"
+    },
+    {
+      "id": 203,
+      "addr": "$B6FD",
+      "text": "citadel"
+    },
+    {
+      "id": 204,
+      "addr": "$B705",
+      "text": "behind"
+    },
+    {
+      "id": 205,
+      "addr": "$B70C",
+      "text": "country"
+    },
+    {
+      "id": 206,
+      "addr": "$B714",
+      "text": "oath"
+    },
+    {
+      "id": 207,
+      "addr": "$B719",
+      "text": "Hurrah"
+    },
+    {
+      "id": 208,
+      "addr": "$B720",
+      "text": "Be careful!"
+    },
+    {
+      "id": 209,
+      "addr": "$B72C",
+      "text": "difficult"
+    },
+    {
+      "id": 210,
+      "addr": "$B736",
+      "text": "progress"
+    },
+    {
+      "id": 211,
+      "addr": "$B73F",
+      "text": "impede"
+    },
+    {
+      "id": 212,
+      "addr": "$B746",
+      "text": "river"
+    },
+    {
+      "id": 213,
+      "addr": "$B74C",
+      "text": "hope"
+    },
+    {
+      "id": 214,
+      "addr": "$B751",
+      "text": "Help<2C>!"
+    },
+    {
+      "id": 215,
+      "addr": "$B758",
+      "text": "scared"
+    },
+    {
+      "id": 216,
+      "addr": "$B75F",
+      "text": "Strike down"
+    },
+    {
+      "id": 217,
+      "addr": "$B76B",
+      "text": "Hurry up"
+    },
+    {
+      "id": 218,
+      "addr": "$B774",
+      "text": "Nanding"
+    },
+    {
+      "id": 219,
+      "addr": "$B77C",
+      "text": "settling"
+    },
+    {
+      "id": 220,
+      "addr": "$B784",
+      "text": "Something"
+    },
+    {
+      "id": 221,
+      "addr": "$B78E",
+      "text": "danger"
+    },
+    {
+      "id": 222,
+      "addr": "$B795",
+      "text": "punished"
+    },
+    {
+      "id": 223,
+      "addr": "$B79E",
+      "text": "I totally agree"
+    },
+    {
+      "id": 224,
+      "addr": "$B7AD",
+      "text": "pray tell"
+    },
+    {
+      "id": 225,
+      "addr": "$B7B6",
+      "text": "precedence"
+    },
+    {
+      "id": 226,
+      "addr": "$B7C1",
+      "text": "troubled"
+    },
+    {
+      "id": 227,
+      "addr": "$B7CA",
+      "text": "rightful"
+    },
+    {
+      "id": 228,
+      "addr": "$B7D3",
+      "text": "bloodline"
+    },
+    {
+      "id": 229,
+      "addr": "$B7DC",
+      "text": "monarchs"
+    },
+    {
+      "id": 230,
+      "addr": "$B7E5",
+      "text": "chastise"
+    },
+    {
+      "id": 231,
+      "addr": "$B7EE",
+      "text": "<2C><2C><2C><2C>"
+    },
+    {
+      "id": 232,
+      "addr": "$B7F3",
+      "text": "I guess we"
+    },
+    {
+      "id": 233,
+      "addr": "$B7FE",
+      "text": "heinous deeds!"
+    },
+    {
+      "id": 234,
+      "addr": "$B80D",
+      "text": "assumed"
+    },
+    {
+      "id": 235,
+      "addr": "$B815",
+      "text": "concerns"
+    },
+    {
+      "id": 236,
+      "addr": "$B81E",
+      "text": "Someone"
+    },
+    {
+      "id": 237,
+      "addr": "$B826",
+      "text": "Understood"
+    },
+    {
+      "id": 238,
+      "addr": "$B831",
+      "text": "Let me replace"
+    },
+    {
+      "id": 239,
+      "addr": "$B840",
+      "text": "father"
+    },
+    {
+      "id": 240,
+      "addr": "$B847",
+      "text": "went"
+    },
+    {
+      "id": 241,
+      "addr": "$B84C",
+      "text": "campaign"
+    },
+    {
+      "id": 242,
+      "addr": "$B855",
+      "text": "Protect Wei at"
+    },
+    {
+      "id": 243,
+      "addr": "$B864",
+      "text": "all costs!"
+    },
+    {
+      "id": 244,
+      "addr": "$B86E",
+      "text": "upstarts"
+    },
+    {
+      "id": 245,
+      "addr": "$B877",
+      "text": "Tainshui"
+    },
+    {
+      "id": 246,
+      "addr": "$B880",
+      "text": "capable"
+    },
+    {
+      "id": 247,
+      "addr": "$B888",
+      "text": "brute"
+    },
+    {
+      "id": 248,
+      "addr": "$B88E",
+      "text": "very"
+    },
+    {
+      "id": 249,
+      "addr": "$B893",
+      "text": "good"
+    },
+    {
+      "id": 250,
+      "addr": "$B898",
+      "text": "Lady"
+    },
+    {
+      "id": 251,
+      "addr": "$B89D",
+      "text": "Jiang"
+    },
+    {
+      "id": 252,
+      "addr": "$B8A3",
+      "text": "service"
+    },
+    {
+      "id": 253,
+      "addr": "$B8AB",
+      "text": "a placebo!"
+    },
+    {
+      "id": 254,
+      "addr": "$B8B6",
+      "text": "a patient at"
+    },
+    {
+      "id": 255,
+      "addr": "$B8C3",
+      "text": "Surrender!"
+    }
+  ],
+  "0xEB": [
+    {
+      "id": 0,
+      "addr": "$B8CE",
+      "text": "inventory"
+    },
+    {
+      "id": 1,
+      "addr": "$B8D8",
+      "text": "Yellow Scarves"
+    },
+    {
+      "id": 2,
+      "addr": "$B8E6",
+      "text": "Peach Orchard"
+    },
+    {
+      "id": 3,
+      "addr": "$B8F4",
+      "text": "challenge"
+    },
+    {
+      "id": 4,
+      "addr": "$B8FD",
+      "text": "descendant"
+    },
+    {
+      "id": 5,
+      "addr": "$B908",
+      "text": "separate"
+    },
+    {
+      "id": 6,
+      "addr": "$B911",
+      "text": "suffer"
+    },
+    {
+      "id": 7,
+      "addr": "$B918",
+      "text": "warlords"
+    },
+    {
+      "id": 8,
+      "addr": "$B921",
+      "text": "Loyalists"
+    },
+    {
+      "id": 9,
+      "addr": "$B92A",
+      "text": "finally"
+    },
+    {
+      "id": 10,
+      "addr": "$B931",
+      "text": "slain"
+    },
+    {
+      "id": 11,
+      "addr": "$B937",
+      "text": "weakened"
+    },
+    {
+      "id": 12,
+      "addr": "$B940",
+      "text": "allies"
+    },
+    {
+      "id": 13,
+      "addr": "$B946",
+      "text": "decreased"
+    },
+    {
+      "id": 14,
+      "addr": "$B950",
+      "text": "smoke"
+    },
+    {
+      "id": 15,
+      "addr": "$B956",
+      "text": "sanctuary"
+    },
+    {
+      "id": 16,
+      "addr": "$B960",
+      "text": "Ingrate"
+    },
+    {
+      "id": 17,
+      "addr": "$B968",
+      "text": "Xuzhou"
+    },
+    {
+      "id": 18,
+      "addr": "$B96F",
+      "text": "motives"
+    },
+    {
+      "id": 19,
+      "addr": "$B977",
+      "text": "secretly"
+    },
+    {
+      "id": 20,
+      "addr": "$B980",
+      "text": "signed"
+    },
+    {
+      "id": 21,
+      "addr": "$B987",
+      "text": "spies"
+    },
+    {
+      "id": 22,
+      "addr": "$B98D",
+      "text": "patient"
+    },
+    {
+      "id": 23,
+      "addr": "$B995",
+      "text": "seal"
+    },
+    {
+      "id": 24,
+      "addr": "$B99A",
+      "text": "however"
+    },
+    {
+      "id": 25,
+      "addr": "$B9A2",
+      "text": "revenge"
+    },
+    {
+      "id": 26,
+      "addr": "$B9AA",
+      "text": "swore"
+    },
+    {
+      "id": 27,
+      "addr": "$B9B0",
+      "text": "charge"
+    },
+    {
+      "id": 28,
+      "addr": "$B9B7",
+      "text": "asylum"
+    },
+    {
+      "id": 29,
+      "addr": "$B9BE",
+      "text": "adopt"
+    },
+    {
+      "id": 30,
+      "addr": "$B9C4",
+      "text": "consolidate"
+    },
+    {
+      "id": 31,
+      "addr": "$B9CF",
+      "text": "alone"
+    },
+    {
+      "id": 32,
+      "addr": "$B9D5",
+      "text": "dead"
+    },
+    {
+      "id": 33,
+      "addr": "$B9DA",
+      "text": "blood"
+    },
+    {
+      "id": 34,
+      "addr": "$B9E0",
+      "text": "killed"
+    },
+    {
+      "id": 35,
+      "addr": "$B9E6",
+      "text": "Attack"
+    },
+    {
+      "id": 36,
+      "addr": "$B9ED",
+      "text": "strength"
+    },
+    {
+      "id": 37,
+      "addr": "$B9F6",
+      "text": "wives"
+    },
+    {
+      "id": 38,
+      "addr": "$B9FC",
+      "text": "complicates"
+    },
+    {
+      "id": 39,
+      "addr": "$BA07",
+      "text": "business"
+    },
+    {
+      "id": 40,
+      "addr": "$BA10",
+      "text": "pay"
+    },
+    {
+      "id": 41,
+      "addr": "$BA14",
+      "text": "Zhenguo"
+    },
+    {
+      "id": 42,
+      "addr": "$BA1C",
+      "text": "awaits"
+    },
+    {
+      "id": 43,
+      "addr": "$BA23",
+      "text": "quickly"
+    },
+    {
+      "id": 44,
+      "addr": "$BA2B",
+      "text": "murdered"
+    },
+    {
+      "id": 45,
+      "addr": "$BA34",
+      "text": "passage"
+    },
+    {
+      "id": 46,
+      "addr": "$BA3C",
+      "text": "safe"
+    },
+    {
+      "id": 47,
+      "addr": "$BA41",
+      "text": "pass"
+    },
+    {
+      "id": 48,
+      "addr": "$BA46",
+      "text": "ponders"
+    },
+    {
+      "id": 49,
+      "addr": "$BA4E",
+      "text": "betrayed"
+    },
+    {
+      "id": 50,
+      "addr": "$BA57",
+      "text": "own lust"
+    },
+    {
+      "id": 51,
+      "addr": "$BA60",
+      "text": "empire"
+    },
+    {
+      "id": 52,
+      "addr": "$BA67",
+      "text": "Recently, he"
+    },
+    {
+      "id": 53,
+      "addr": "$BA74",
+      "text": "slaughtered "
+    },
+    {
+      "id": 54,
+      "addr": "$BA81",
+      "text": "Regroup at"
+    },
+    {
+      "id": 55,
+      "addr": "$BA8C",
+      "text": "incompetent!"
+    },
+    {
+      "id": 56,
+      "addr": "$BA99",
+      "text": "it! Summon a"
+    },
+    {
+      "id": 57,
+      "addr": "$BAA6",
+      "text": "an urgent"
+    },
+    {
+      "id": 58,
+      "addr": "$BAB0",
+      "text": "message to"
+    },
+    {
+      "id": 59,
+      "addr": "$BABB",
+      "text": "Guard:"
+    },
+    {
+      "id": 60,
+      "addr": "$BAC2",
+      "text": "pre_arranged."
+    },
+    {
+      "id": 61,
+      "addr": "$BAD0",
+      "text": "Let us drink a"
+    },
+    {
+      "id": 62,
+      "addr": "$BADF",
+      "text": "show me how a"
+    },
+    {
+      "id": 63,
+      "addr": "$BAED",
+      "text": "hospitality"
+    },
+    {
+      "id": 64,
+      "addr": "$BAF8",
+      "text": "a decent man!"
+    },
+    {
+      "id": 65,
+      "addr": "$BB06",
+      "text": "diversion"
+    },
+    {
+      "id": 66,
+      "addr": "$BB10",
+      "text": "Flames engulf"
+    },
+    {
+      "id": 67,
+      "addr": "$BB1E",
+      "text": "I'm humbled."
+    },
+    {
+      "id": 68,
+      "addr": "$BB2B",
+      "text": "Let me explain"
+    },
+    {
+      "id": 69,
+      "addr": "$BB3A",
+      "text": "fidelity"
+    },
+    {
+      "id": 70,
+      "addr": "$BB42",
+      "text": "nephew"
+    },
+    {
+      "id": 71,
+      "addr": "$BB49",
+      "text": "quell"
+    },
+    {
+      "id": 72,
+      "addr": "$BB4E",
+      "text": "Resistance to"
+    },
+    {
+      "id": 73,
+      "addr": "$BB5C",
+      "text": "humble abilities"
+    },
+    {
+      "id": 74,
+      "addr": "$BB6C",
+      "text": "Remember"
+    },
+    {
+      "id": 75,
+      "addr": "$BB75",
+      "text": "still occupied."
+    },
+    {
+      "id": 76,
+      "addr": "$BB84",
+      "text": "     ed."
+    },
+    {
+      "id": 77,
+      "addr": "$BB8D",
+      "text": "     <50>"
+    },
+    {
+      "id": 78,
+      "addr": "$B910",
+      "text": ""
+    },
+    {
+      "id": 79,
+      "addr": "$B914",
+      "text": "fer"
+    },
+    {
+      "id": 80,
+      "addr": "$B918",
+      "text": "warlords"
+    },
+    {
+      "id": 81,
+      "addr": "$B91C",
+      "text": "ords"
+    },
+    {
+      "id": 82,
+      "addr": "$B920",
+      "text": ""
+    },
+    {
+      "id": 83,
+      "addr": "$B924",
+      "text": "alists"
+    },
+    {
+      "id": 84,
+      "addr": "$B928",
+      "text": "s"
+    },
+    {
+      "id": 85,
+      "addr": "$B92C",
+      "text": "nally"
+    },
+    {
+      "id": 86,
+      "addr": "$B930",
+      "text": ""
+    },
+    {
+      "id": 87,
+      "addr": "$B934",
+      "text": "in"
+    },
+    {
+      "id": 88,
+      "addr": "$B938",
+      "text": "eakened"
+    },
+    {
+      "id": 89,
+      "addr": "$B93C",
+      "text": "ned"
+    },
+    {
+      "id": 90,
+      "addr": "$B940",
+      "text": "allies"
+    },
+    {
+      "id": 91,
+      "addr": "$B944",
+      "text": "s"
+    },
+    {
+      "id": 92,
+      "addr": "$B948",
+      "text": "creased"
+    },
+    {
+      "id": 93,
+      "addr": "$B94C",
+      "text": "sed"
+    },
+    {
+      "id": 94,
+      "addr": "$B950",
+      "text": "smoke"
+    },
+    {
+      "id": 95,
+      "addr": "$B954",
+      "text": "e"
+    },
+    {
+      "id": 96,
+      "addr": "$B958",
+      "text": "nctuary"
+    },
+    {
+      "id": 97,
+      "addr": "$B95C",
+      "text": "ary"
+    },
+    {
+      "id": 98,
+      "addr": "$B960",
+      "text": "Ingrate"
+    },
+    {
+      "id": 99,
+      "addr": "$B964",
+      "text": "ate"
+    },
+    {
+      "id": 100,
+      "addr": "$B968",
+      "text": "Xuzhou"
+    },
+    {
+      "id": 101,
+      "addr": "$B96C",
+      "text": "ou"
+    },
+    {
+      "id": 102,
+      "addr": "$B970",
+      "text": "otives"
+    },
+    {
+      "id": 103,
+      "addr": "$B974",
+      "text": "es"
+    },
+    {
+      "id": 104,
+      "addr": "$B978",
+      "text": "ecretly"
+    },
+    {
+      "id": 105,
+      "addr": "$B97C",
+      "text": "tly"
+    },
+    {
+      "id": 106,
+      "addr": "$B980",
+      "text": "signed"
+    },
+    {
+      "id": 107,
+      "addr": "$B984",
+      "text": "ed"
+    },
+    {
+      "id": 108,
+      "addr": "$B988",
+      "text": "pies"
+    },
+    {
+      "id": 109,
+      "addr": "$B98C",
+      "text": ""
+    },
+    {
+      "id": 110,
+      "addr": "$B990",
+      "text": "ient"
+    },
+    {
+      "id": 111,
+      "addr": "$B994",
+      "text": ""
+    },
+    {
+      "id": 112,
+      "addr": "$B998",
+      "text": "l"
+    },
+    {
+      "id": 113,
+      "addr": "$B99C",
+      "text": "wever"
+    },
+    {
+      "id": 114,
+      "addr": "$B9A0",
+      "text": "r"
+    },
+    {
+      "id": 115,
+      "addr": "$B9A4",
+      "text": "venge"
+    },
+    {
+      "id": 116,
+      "addr": "$B9A8",
+      "text": "e"
+    },
+    {
+      "id": 117,
+      "addr": "$B9AC",
+      "text": "ore"
+    },
+    {
+      "id": 118,
+      "addr": "$B9B0",
+      "text": "charge"
+    },
+    {
+      "id": 119,
+      "addr": "$B9B4",
+      "text": "ge"
+    },
+    {
+      "id": 120,
+      "addr": "$B9B8",
+      "text": "sylum"
+    },
+    {
+      "id": 121,
+      "addr": "$B9BC",
+      "text": "m"
+    },
+    {
+      "id": 122,
+      "addr": "$B9C0",
+      "text": "opt"
+    },
+    {
+      "id": 123,
+      "addr": "$B9C4",
+      "text": "consolidate"
+    },
+    {
+      "id": 124,
+      "addr": "$B9C8",
+      "text": "olidate"
+    },
+    {
+      "id": 125,
+      "addr": "$B9CC",
+      "text": "te"
+    },
+    {
+      "id": 126,
+      "addr": "$B9D0",
+      "text": "lone"
+    },
+    {
+      "id": 127,
+      "addr": "$B9D4",
+      "text": ""
+    },
+    {
+      "id": 128,
+      "addr": "$B9D8",
+      "text": "d"
+    },
+    {
+      "id": 129,
+      "addr": "$B9DC",
+      "text": "ood"
+    },
+    {
+      "id": 130,
+      "addr": "$B9E0",
+      "text": "killed"
+    },
+    {
+      "id": 131,
+      "addr": "$B9E4",
+      "text": "d"
+    },
+    {
+      "id": 132,
+      "addr": "$B9E8",
+      "text": "tack"
+    },
+    {
+      "id": 133,
+      "addr": "$B9EC",
+      "text": ""
+    },
+    {
+      "id": 134,
+      "addr": "$B9F0",
+      "text": "ength"
+    },
+    {
+      "id": 135,
+      "addr": "$B9F4",
+      "text": "h"
+    },
+    {
+      "id": 136,
+      "addr": "$B9F8",
+      "text": "ves"
+    },
+    {
+      "id": 137,
+      "addr": "$B9FC",
+      "text": "complicates"
+    },
+    {
+      "id": 138,
+      "addr": "$BA00",
+      "text": "licates"
+    },
+    {
+      "id": 139,
+      "addr": "$BA04",
+      "text": "es"
+    },
+    {
+      "id": 140,
+      "addr": "$BA08",
+      "text": "usiness"
+    },
+    {
+      "id": 141,
+      "addr": "$BA0C",
+      "text": "ess"
+    },
+    {
+      "id": 142,
+      "addr": "$BA10",
+      "text": "pay"
+    },
+    {
+      "id": 143,
+      "addr": "$BA14",
+      "text": "Zhenguo"
+    },
+    {
+      "id": 144,
+      "addr": "$BA18",
+      "text": "guo"
+    },
+    {
+      "id": 145,
+      "addr": "$BA1C",
+      "text": "awaits"
+    },
+    {
+      "id": 146,
+      "addr": "$BA20",
+      "text": "ts"
+    },
+    {
+      "id": 147,
+      "addr": "$BA24",
+      "text": "uickly"
+    },
+    {
+      "id": 148,
+      "addr": "$BA28",
+      "text": "ly"
+    },
+    {
+      "id": 149,
+      "addr": "$BA2C",
+      "text": "urdered"
+    },
+    {
+      "id": 150,
+      "addr": "$BA30",
+      "text": "red"
+    },
+    {
+      "id": 151,
+      "addr": "$BA34",
+      "text": "passage"
+    },
+    {
+      "id": 152,
+      "addr": "$BA38",
+      "text": "age"
+    },
+    {
+      "id": 153,
+      "addr": "$BA3C",
+      "text": "safe"
+    },
+    {
+      "id": 154,
+      "addr": "$BA40",
+      "text": ""
+    },
+    {
+      "id": 155,
+      "addr": "$BA44",
+      "text": "s"
+    },
+    {
+      "id": 156,
+      "addr": "$BA48",
+      "text": "nders"
+    },
+    {
+      "id": 157,
+      "addr": "$BA4C",
+      "text": "s"
+    },
+    {
+      "id": 158,
+      "addr": "$BA50",
+      "text": "trayed"
+    },
+    {
+      "id": 159,
+      "addr": "$BA54",
+      "text": "ed"
+    },
+    {
+      "id": 160,
+      "addr": "$BA58",
+      "text": "wn lust"
+    },
+    {
+      "id": 161,
+      "addr": "$BA5C",
+      "text": "ust"
+    },
+    {
+      "id": 162,
+      "addr": "$BA60",
+      "text": "empire"
+    },
+    {
+      "id": 163,
+      "addr": "$BA64",
+      "text": "re"
+    },
+    {
+      "id": 164,
+      "addr": "$BA68",
+      "text": "ecently, he"
+    },
+    {
+      "id": 165,
+      "addr": "$BA6C",
+      "text": "tly, he"
+    },
+    {
+      "id": 166,
+      "addr": "$BA70",
+      "text": " he"
+    },
+    {
+      "id": 167,
+      "addr": "$BA74",
+      "text": "slaughtered "
+    },
+    {
+      "id": 168,
+      "addr": "$BA78",
+      "text": "ghtered "
+    },
+    {
+      "id": 169,
+      "addr": "$BA7C",
+      "text": "red "
+    },
+    {
+      "id": 170,
+      "addr": "$BA80",
+      "text": ""
+    },
+    {
+      "id": 171,
+      "addr": "$BA84",
+      "text": "roup at"
+    },
+    {
+      "id": 172,
+      "addr": "$BA88",
+      "text": " at"
+    },
+    {
+      "id": 173,
+      "addr": "$BA8C",
+      "text": "incompetent!"
+    },
+    {
+      "id": 174,
+      "addr": "$BA90",
+      "text": "mpetent!"
+    },
+    {
+      "id": 175,
+      "addr": "$BA94",
+      "text": "ent!"
+    },
+    {
+      "id": 176,
+      "addr": "$BA98",
+      "text": ""
+    },
+    {
+      "id": 177,
+      "addr": "$BA9C",
+      "text": " Summon a"
+    },
+    {
+      "id": 178,
+      "addr": "$BAA0",
+      "text": "mon a"
+    },
+    {
+      "id": 179,
+      "addr": "$BAA4",
+      "text": "a"
+    },
+    {
+      "id": 180,
+      "addr": "$BAA8",
+      "text": " urgent"
+    },
+    {
+      "id": 181,
+      "addr": "$BAAC",
+      "text": "ent"
+    },
+    {
+      "id": 182,
+      "addr": "$BAB0",
+      "text": "message to"
+    },
+    {
+      "id": 183,
+      "addr": "$BAB4",
+      "text": "age to"
+    },
+    {
+      "id": 184,
+      "addr": "$BAB8",
+      "text": "to"
+    },
+    {
+      "id": 185,
+      "addr": "$BABC",
+      "text": "uard:"
+    },
+    {
+      "id": 186,
+      "addr": "$BAC0",
+      "text": ":"
+    },
+    {
+      "id": 187,
+      "addr": "$BAC4",
+      "text": "e_arranged."
+    },
+    {
+      "id": 188,
+      "addr": "$BAC8",
+      "text": "ranged."
+    },
+    {
+      "id": 189,
+      "addr": "$BACC",
+      "text": "ed."
+    },
+    {
+      "id": 190,
+      "addr": "$BAD0",
+      "text": "Let us drink a"
+    },
+    {
+      "id": 191,
+      "addr": "$BAD4",
+      "text": "us drink a"
+    },
+    {
+      "id": 192,
+      "addr": "$BAD8",
+      "text": "rink a"
+    },
+    {
+      "id": 193,
+      "addr": "$BADC",
+      "text": " a"
+    },
+    {
+      "id": 194,
+      "addr": "$BAE0",
+      "text": "how me how a"
+    },
+    {
+      "id": 195,
+      "addr": "$BAE4",
+      "text": "me how a"
+    },
+    {
+      "id": 196,
+      "addr": "$BAE8",
+      "text": "ow a"
+    },
+    {
+      "id": 197,
+      "addr": "$BAEC",
+      "text": ""
+    },
+    {
+      "id": 198,
+      "addr": "$BAF0",
+      "text": "pitality"
+    },
+    {
+      "id": 199,
+      "addr": "$BAF4",
+      "text": "lity"
+    },
+    {
+      "id": 200,
+      "addr": "$BAF8",
+      "text": "a decent man!"
+    },
+    {
+      "id": 201,
+      "addr": "$BAFC",
+      "text": "cent man!"
+    },
+    {
+      "id": 202,
+      "addr": "$BB00",
+      "text": " man!"
+    },
+    {
+      "id": 203,
+      "addr": "$BB04",
+      "text": "!"
+    },
+    {
+      "id": 204,
+      "addr": "$BB08",
+      "text": "version"
+    },
+    {
+      "id": 205,
+      "addr": "$BB0C",
+      "text": "ion"
+    },
+    {
+      "id": 206,
+      "addr": "$BB10",
+      "text": "Flames engulf"
+    },
+    {
+      "id": 207,
+      "addr": "$BB14",
+      "text": "es engulf"
+    },
+    {
+      "id": 208,
+      "addr": "$BB18",
+      "text": "ngulf"
+    },
+    {
+      "id": 209,
+      "addr": "$BB1C",
+      "text": "f"
+    },
+    {
+      "id": 210,
+      "addr": "$BB20",
+      "text": "m humbled."
+    },
+    {
+      "id": 211,
+      "addr": "$BB24",
+      "text": "mbled."
+    },
+    {
+      "id": 212,
+      "addr": "$BB28",
+      "text": "d."
+    },
+    {
+      "id": 213,
+      "addr": "$BB2C",
+      "text": "et me explain"
+    },
+    {
+      "id": 214,
+      "addr": "$BB30",
+      "text": "e explain"
+    },
+    {
+      "id": 215,
+      "addr": "$BB34",
+      "text": "plain"
+    },
+    {
+      "id": 216,
+      "addr": "$BB38",
+      "text": "n"
+    },
+    {
+      "id": 217,
+      "addr": "$BB3C",
+      "text": "delity"
+    },
+    {
+      "id": 218,
+      "addr": "$BB40",
+      "text": "y"
+    },
+    {
+      "id": 219,
+      "addr": "$BB44",
+      "text": "phew"
+    },
+    {
+      "id": 220,
+      "addr": "$BB48",
+      "text": ""
+    },
+    {
+      "id": 221,
+      "addr": "$BB4C",
+      "text": "ll"
+    },
+    {
+      "id": 222,
+      "addr": "$BB50",
+      "text": "sistance to"
+    },
+    {
+      "id": 223,
+      "addr": "$BB54",
+      "text": "ance to"
+    },
+    {
+      "id": 224,
+      "addr": "$BB58",
+      "text": " to"
+    },
+    {
+      "id": 225,
+      "addr": "$BB5C",
+      "text": "humble abilities"
+    },
+    {
+      "id": 226,
+      "addr": "$BB60",
+      "text": "le abilities"
+    },
+    {
+      "id": 227,
+      "addr": "$BB64",
+      "text": "bilities"
+    },
+    {
+      "id": 228,
+      "addr": "$BB68",
+      "text": "ies"
+    },
+    {
+      "id": 229,
+      "addr": "$BB6C",
+      "text": "Remember"
+    },
+    {
+      "id": 230,
+      "addr": "$BB70",
+      "text": "mber"
+    },
+    {
+      "id": 231,
+      "addr": "$BB74",
+      "text": ""
+    },
+    {
+      "id": 232,
+      "addr": "$BB78",
+      "text": "ll occupied."
+    },
+    {
+      "id": 233,
+      "addr": "$BB7C",
+      "text": "cupied."
+    },
+    {
+      "id": 234,
+      "addr": "$BB80",
+      "text": "ed."
+    },
+    {
+      "id": 235,
+      "addr": "$BB84",
+      "text": "     ed."
+    },
+    {
+      "id": 236,
+      "addr": "$BB88",
+      "text": " ed."
+    },
+    {
+      "id": 237,
+      "addr": "$BB8C",
+      "text": ""
+    },
+    {
+      "id": 238,
+      "addr": "$BB90",
+      "text": "  <50>"
+    },
+    {
+      "id": 239,
+      "addr": "$BB94",
+      "text": "lz{4C}"
+    },
+    {
+      "id": 240,
+      "addr": "$BB98",
+      "text": "rFA"
+    },
+    {
+      "id": 241,
+      "addr": "$BB9C",
+      "text": "C{4C}K"
+    },
+    {
+      "id": 242,
+      "addr": "$BBA0",
+      "text": "h{4C}<AE>"
+    },
+    {
+      "id": 243,
+      "addr": "$BBA4",
+      "text": "h{4C}<2E>"
+    },
+    {
+      "id": 244,
+      "addr": "$BBA8",
+      "text": "hnB"
+    },
+    {
+      "id": 245,
+      "addr": "$BBAC",
+      "text": "lvL"
+    },
+    {
+      "id": 246,
+      "addr": "$BBB0",
+      "text": "m<50>O"
+    },
+    {
+      "id": 247,
+      "addr": "$BBB4",
+      "text": "wMz"
+    },
+    {
+      "id": 248,
+      "addr": "$BBB8",
+      "text": "<AE>Am"
+    },
+    {
+      "id": 249,
+      "addr": "$BBBC",
+      "text": "ONv"
+    },
+    {
+      "id": 250,
+      "addr": "$BBC0",
+      "text": "B<54>O"
+    },
+    {
+      "id": 251,
+      "addr": "$BBC4",
+      "text": "C{4C}{4B}"
+    },
+    {
+      "id": 252,
+      "addr": "$BBC8",
+      "text": "tHu"
+    },
+    {
+      "id": 253,
+      "addr": "$BBCC",
+      "text": "K<9A>G"
+    },
+    {
+      "id": 254,
+      "addr": "$BBD0",
+      "text": "KOk"
+    },
+    {
+      "id": 255,
+      "addr": "$BBD4",
+      "text": "i<90>i"
+    }
+  ],
+  "0xEA": [
+    {
+      "id": 0,
+      "addr": "$BBD8",
+      "text": "and"
+    },
+    {
+      "id": 1,
+      "addr": "$BBDC",
+      "text": " I "
+    },
+    {
+      "id": 2,
+      "addr": "$BBE0",
+      "text": "Who"
+    },
+    {
+      "id": 3,
+      "addr": "$BBE4",
+      "text": "can"
+    },
+    {
+      "id": 4,
+      "addr": "$BBE8",
+      "text": "you"
+    },
+    {
+      "id": 5,
+      "addr": "$BBEC",
+      "text": "is "
+    },
+    {
+      "id": 6,
+      "addr": "$BBF0",
+      "text": "are"
+    },
+    {
+      "id": 7,
+      "addr": "$BBF4",
+      "text": "his"
+    },
+    {
+      "id": 8,
+      "addr": "$BBF8",
+      "text": "ing"
+    },
+    {
+      "id": 9,
+      "addr": "$BBFC",
+      "text": "er "
+    },
+    {
+      "id": 10,
+      "addr": "$BC00",
+      "text": "ed "
+    },
+    {
+      "id": 11,
+      "addr": "$BC04",
+      "text": "any"
+    },
+    {
+      "id": 12,
+      "addr": "$BC08",
+      "text": "but"
+    },
+    {
+      "id": 13,
+      "addr": "$BC0C",
+      "text": "ine"
+    },
+    {
+      "id": 14,
+      "addr": "$BC10",
+      "text": "or "
+    },
+    {
+      "id": 15,
+      "addr": "$BC14",
+      "text": "use"
+    },
+    {
+      "id": 16,
+      "addr": "$BC18",
+      "text": "ose"
+    },
+    {
+      "id": 17,
+      "addr": "$BC1C",
+      "text": " a "
+    },
+    {
+      "id": 18,
+      "addr": "$BC20",
+      "text": "an "
+    },
+    {
+      "id": 19,
+      "addr": "$BC24",
+      "text": "n't"
+    },
+    {
+      "id": 20,
+      "addr": "$BC28",
+      "text": "did"
+    },
+    {
+      "id": 21,
+      "addr": "$BC2C",
+      "text": "per"
+    },
+    {
+      "id": 22,
+      "addr": "$BC30",
+      "text": "our"
+    },
+    {
+      "id": 23,
+      "addr": "$BC34",
+      "text": "pre"
+    },
+    {
+      "id": 24,
+      "addr": "$BC38",
+      "text": "son"
+    },
+    {
+      "id": 25,
+      "addr": "$BC3C",
+      "text": "will"
+    },
+    {
+      "id": 26,
+      "addr": "$BC40",
+      "text": "sell"
+    },
+    {
+      "id": 27,
+      "addr": "$BC44",
+      "text": "Will"
+    },
+    {
+      "id": 28,
+      "addr": "$BC48",
+      "text": "well"
+    },
+    {
+      "id": 29,
+      "addr": "$BC4C",
+      "text": "lOH"
+    },
+    {
+      "id": 30,
+      "addr": "$BC50",
+      "text": "ADK"
+    },
+    {
+      "id": 31,
+      "addr": "$BC54",
+      "text": "<4E>K{4A}"
+    },
+    {
+      "id": 32,
+      "addr": "$BC58",
+      "text": "n<90>G"
+    },
+    {
+      "id": 33,
+      "addr": "$BC5C",
+      "text": "Kun"
+    },
+    {
+      "id": 34,
+      "addr": "$BC60",
+      "text": "rAH"
+    },
+    {
+      "id": 35,
+      "addr": "$BC64",
+      "text": "n<50>q"
+    },
+    {
+      "id": 36,
+      "addr": "$BC68",
+      "text": "L<97><4F>"
+    },
+    {
+      "id": 37,
+      "addr": "$BC6C",
+      "text": "w<54>N"
+    },
+    {
+      "id": 38,
+      "addr": "$BC70",
+      "text": "ik<AE>"
+    },
+    {
+      "id": 39,
+      "addr": "$BC74",
+      "text": "sA<9E>"
+    },
+    {
+      "id": 40,
+      "addr": "$BC78",
+      "text": "y<AE>{4C}"
+    },
+    {
+      "id": 41,
+      "addr": "$BC7C",
+      "text": "irH"
+    },
+    {
+      "id": 42,
+      "addr": "$BC80",
+      "text": "H<50><9D>"
+    },
+    {
+      "id": 43,
+      "addr": "$BC84",
+      "text": "mzo"
+    },
+    {
+      "id": 44,
+      "addr": "$BC88",
+      "text": "tHE"
+    },
+    {
+      "id": 45,
+      "addr": "$BC8C",
+      "text": "B<53>j"
+    },
+    {
+      "id": 46,
+      "addr": "$BC90",
+      "text": "m<90>z"
+    },
+    {
+      "id": 47,
+      "addr": "$BC94",
+      "text": "K<97>p"
+    },
+    {
+      "id": 48,
+      "addr": "$BC98",
+      "text": "li<9D>"
+    },
+    {
+      "id": 49,
+      "addr": "$BC9C",
+      "text": "L<52>j"
+    },
+    {
+      "id": 50,
+      "addr": "$BCA0",
+      "text": "rv{4B}"
+    },
+    {
+      "id": 51,
+      "addr": "$BCA4",
+      "text": "A<54>N"
+    },
+    {
+      "id": 52,
+      "addr": "$BCA8",
+      "text": "hz<AE>"
+    },
+    {
+      "id": 53,
+      "addr": "$BCAC",
+      "text": "KlH"
+    },
+    {
+      "id": 54,
+      "addr": "$BCB0",
+      "text": "BAi"
+    },
+    {
+      "id": 55,
+      "addr": "$BCB4",
+      "text": "F{4C}N"
+    },
+    {
+      "id": 56,
+      "addr": "$BCB8",
+      "text": "<94>OB"
+    },
+    {
+      "id": 57,
+      "addr": "$BCBC",
+      "text": "m<50><B0>"
+    },
+    {
+      "id": 58,
+      "addr": "$BCC0",
+      "text": "lvj"
+    },
+    {
+      "id": 59,
+      "addr": "$BCC4",
+      "text": "<2E>i<94>"
+    },
+    {
+      "id": 60,
+      "addr": "$BCC8",
+      "text": "G<52><AF>"
+    },
+    {
+      "id": 61,
+      "addr": "$BCCC",
+      "text": "Ks<4F>"
+    },
+    {
+      "id": 62,
+      "addr": "$BCD0",
+      "text": "GK<90>"
+    },
+    {
+      "id": 63,
+      "addr": "$BCD4",
+      "text": "G<54>N"
+    },
+    {
+      "id": 64,
+      "addr": "$BCD8",
+      "text": "IuN"
+    },
+    {
+      "id": 65,
+      "addr": "$BCDC",
+      "text": "vzj"
+    },
+    {
+      "id": 66,
+      "addr": "$BCE0",
+      "text": "H<92>n"
+    },
+    {
+      "id": 67,
+      "addr": "$BCE4",
+      "text": "r<97><2E>"
+    },
+    {
+      "id": 68,
+      "addr": "$BCE8",
+      "text": "HEG"
+    },
+    {
+      "id": 69,
+      "addr": "$BCEC",
+      "text": "<94><B0><96>"
+    },
+    {
+      "id": 70,
+      "addr": "$BCF0",
+      "text": "n<93>N"
+    },
+    {
+      "id": 71,
+      "addr": "$BCF4",
+      "text": "JmK"
+    },
+    {
+      "id": 72,
+      "addr": "$BCF8",
+      "text": "GrM"
+    },
+    {
+      "id": 73,
+      "addr": "$BCFC",
+      "text": "rIo"
+    },
+    {
+      "id": 74,
+      "addr": "$BD00",
+      "text": "j<54>N"
+    },
+    {
+      "id": 75,
+      "addr": "$BD04",
+      "text": "<B0>Ki"
+    },
+    {
+      "id": 76,
+      "addr": "$BD08",
+      "text": "i<54>K"
+    },
+    {
+      "id": 77,
+      "addr": "$BD0C",
+      "text": "vq<2E>"
+    },
+    {
+      "id": 78,
+      "addr": "$BD10",
+      "text": "m<54>N"
+    },
+    {
+      "id": 79,
+      "addr": "$BD14",
+      "text": "il{4A}"
+    },
+    {
+      "id": 80,
+      "addr": "$BD18",
+      "text": "mws"
+    },
+    {
+      "id": 81,
+      "addr": "$BD1C",
+      "text": "A<98><4F>"
+    },
+    {
+      "id": 82,
+      "addr": "$BD20",
+      "text": "JiM"
+    },
+    {
+      "id": 83,
+      "addr": "$BD24",
+      "text": "vqA"
+    },
+    {
+      "id": 84,
+      "addr": "$BD28",
+      "text": "FH<90>"
+    },
+    {
+      "id": 85,
+      "addr": "$BD2C",
+      "text": "KGA"
+    },
+    {
+      "id": 86,
+      "addr": "$BD30",
+      "text": ""
+    },
+    {
+      "id": 87,
+      "addr": "$BD31",
+      "text": ""
+    },
+    {
+      "id": 88,
+      "addr": "$BD32",
+      "text": ""
+    },
+    {
+      "id": 89,
+      "addr": "$BD33",
+      "text": ""
+    },
+    {
+      "id": 90,
+      "addr": "$BD34",
+      "text": ""
+    },
+    {
+      "id": 91,
+      "addr": "$BD35",
+      "text": ""
+    },
+    {
+      "id": 92,
+      "addr": "$BD36",
+      "text": ""
+    },
+    {
+      "id": 93,
+      "addr": "$BD37",
+      "text": ""
+    },
+    {
+      "id": 94,
+      "addr": "$BD38",
+      "text": ""
+    },
+    {
+      "id": 95,
+      "addr": "$BD39",
+      "text": ""
+    },
+    {
+      "id": 96,
+      "addr": "$BD3A",
+      "text": ""
+    },
+    {
+      "id": 97,
+      "addr": "$BD3B",
+      "text": ""
+    },
+    {
+      "id": 98,
+      "addr": "$BD3C",
+      "text": ""
+    },
+    {
+      "id": 99,
+      "addr": "$BD3D",
+      "text": ""
+    },
+    {
+      "id": 100,
+      "addr": "$BD3E",
+      "text": ""
+    },
+    {
+      "id": 101,
+      "addr": "$BD3F",
+      "text": ""
+    },
+    {
+      "id": 102,
+      "addr": "$BD40",
+      "text": ""
+    },
+    {
+      "id": 103,
+      "addr": "$BD41",
+      "text": ""
+    },
+    {
+      "id": 104,
+      "addr": "$BD42",
+      "text": ""
+    },
+    {
+      "id": 105,
+      "addr": "$BD43",
+      "text": ""
+    },
+    {
+      "id": 106,
+      "addr": "$BD44",
+      "text": ""
+    },
+    {
+      "id": 107,
+      "addr": "$BD45",
+      "text": ""
+    },
+    {
+      "id": 108,
+      "addr": "$BD46",
+      "text": ""
+    },
+    {
+      "id": 109,
+      "addr": "$BD47",
+      "text": ""
+    },
+    {
+      "id": 110,
+      "addr": "$BD48",
+      "text": ""
+    },
+    {
+      "id": 111,
+      "addr": "$BD49",
+      "text": ""
+    },
+    {
+      "id": 112,
+      "addr": "$BD4A",
+      "text": ""
+    },
+    {
+      "id": 113,
+      "addr": "$BD4B",
+      "text": ""
+    },
+    {
+      "id": 114,
+      "addr": "$BD4C",
+      "text": ""
+    },
+    {
+      "id": 115,
+      "addr": "$BD4D",
+      "text": ""
+    },
+    {
+      "id": 116,
+      "addr": "$BD4E",
+      "text": ""
+    },
+    {
+      "id": 117,
+      "addr": "$BD4F",
+      "text": ""
+    },
+    {
+      "id": 118,
+      "addr": "$BD50",
+      "text": ""
+    },
+    {
+      "id": 119,
+      "addr": "$BD51",
+      "text": ""
+    },
+    {
+      "id": 120,
+      "addr": "$BD52",
+      "text": ""
+    },
+    {
+      "id": 121,
+      "addr": "$BD53",
+      "text": ""
+    },
+    {
+      "id": 122,
+      "addr": "$BD54",
+      "text": ""
+    },
+    {
+      "id": 123,
+      "addr": "$BD55",
+      "text": ""
+    },
+    {
+      "id": 124,
+      "addr": "$BD56",
+      "text": ""
+    },
+    {
+      "id": 125,
+      "addr": "$BD57",
+      "text": ""
+    },
+    {
+      "id": 126,
+      "addr": "$BD58",
+      "text": ""
+    },
+    {
+      "id": 127,
+      "addr": "$BD59",
+      "text": ""
+    },
+    {
+      "id": 128,
+      "addr": "$BD5A",
+      "text": "<A0>TaTaT<57><AD><57>"
+    },
+    {
+      "id": 129,
+      "addr": "$BD62",
+      "text": ".ct<57>eic<57>"
+    },
+    {
+      "id": 130,
+      "addr": "$BD69",
+      "text": ";<56><2A>RPTa"
+    },
+    {
+      "id": 131,
+      "addr": "$BD70",
+      "text": ".ct<57>U\"<57>"
+    },
+    {
+      "id": 132,
+      "addr": "$BD77",
+      "text": "Vic<57>PY<57>"
+    },
+    {
+      "id": 133,
+      "addr": "$BD7E",
+      "text": "'<57>b<56>PTa"
+    },
+    {
+      "id": 134,
+      "addr": "$BD85",
+      "text": "<2A>ic<57>Vic<57>"
+    },
+    {
+      "id": 135,
+      "addr": "$BD8C",
+      "text": "<2D>R.ct<57>"
+    },
+    {
+      "id": 136,
+      "addr": "$BD92",
+      "text": "<58>TaVic<57>"
+    },
+    {
+      "id": 137,
+      "addr": "$BD98",
+      "text": "P<B6><57>PTa"
+    },
+    {
+      "id": 138,
+      "addr": "$BD9E",
+      "text": "PTa<2A>ct<57>"
+    },
+    {
+      "id": 139,
+      "addr": "$BDA4",
+      "text": "<58><2B>VctTa"
+    },
+    {
+      "id": 140,
+      "addr": "$BDAA",
+      "text": "S<56>Vct<57>"
+    },
+    {
+      "id": 141,
+      "addr": "$BDB0",
+      "text": ",Rg<57>d"
+    },
+    {
+      "id": 142,
+      "addr": "$BDB6",
+      "text": "fR.ct<57>"
+    },
+    {
+      "id": 143,
+      "addr": "$BDBC",
+      "text": "<57>Ta<2A>ic<57>"
+    },
+    {
+      "id": 144,
+      "addr": "$BDC2",
+      "text": "<A5>ic<57>'<57>"
+    },
+    {
+      "id": 145,
+      "addr": "$BDC8",
+      "text": "W<56>Qic<57>"
+    },
+    {
+      "id": 146,
+      "addr": "$BDCE",
+      "text": "li<56>.ic<57>"
+    },
+    {
+      "id": 147,
+      "addr": "$BDD4",
+      "text": "dR<B6><57>d"
+    },
+    {
+      "id": 148,
+      "addr": "$BDDA",
+      "text": "<5A>Ta<B3>Ta"
+    },
+    {
+      "id": 149,
+      "addr": "$BDDF",
+      "text": "{5F}<57>X<2B>"
+    },
+    {
+      "id": 150,
+      "addr": "$BDE4",
+      "text": "YTaSTa"
+    },
+    {
+      "id": 151,
+      "addr": "$BDE9",
+      "text": "<A2>Ta<2D>R"
+    },
+    {
+      "id": 152,
+      "addr": "$BDEE",
+      "text": "QVct<57>"
+    },
+    {
+      "id": 153,
+      "addr": "$BDF3",
+      "text": "<B5>.ic<57>"
+    },
+    {
+      "id": 154,
+      "addr": "$BDF8",
+      "text": "<2A>ic<57>U"
+    },
+    {
+      "id": 155,
+      "addr": "$BDFD",
+      "text": "S<56>'<57>"
+    },
+    {
+      "id": 156,
+      "addr": "$BE02",
+      "text": "XQbQ"
+    },
+    {
+      "id": 157,
+      "addr": "$BE07",
+      "text": "g<57><59><57>"
+    },
+    {
+      "id": 158,
+      "addr": "$BE0C",
+      "text": "g<57>W<57>"
+    },
+    {
+      "id": 159,
+      "addr": "$BE11",
+      "text": ".ct<57>Q"
+    },
+    {
+      "id": 160,
+      "addr": "$BE16",
+      "text": "Qic<57>V"
+    },
+    {
+      "id": 161,
+      "addr": "$BE1B",
+      "text": "<56>.ic<57>"
+    },
+    {
+      "id": 162,
+      "addr": "$BE20",
+      "text": "<A9>;_<A5>"
+    },
+    {
+      "id": 163,
+      "addr": "$BE25",
+      "text": "'<57>\"<57>"
+    },
+    {
+      "id": 164,
+      "addr": "$BE2A",
+      "text": "S<56><2C><56>"
+    },
+    {
+      "id": 165,
+      "addr": "$BE2F",
+      "text": "VicR"
+    },
+    {
+      "id": 166,
+      "addr": "$BE33",
+      "text": "<B3>Ta<2D>"
+    },
+    {
+      "id": 167,
+      "addr": "$BE37",
+      "text": "li<B1>:"
+    },
+    {
+      "id": 168,
+      "addr": "$BE3B",
+      "text": "e<5D>T"
+    },
+    {
+      "id": 169,
+      "addr": "$BE3F",
+      "text": "<B3><2D><57>"
+    },
+    {
+      "id": 170,
+      "addr": "$BE43",
+      "text": "VTa&"
+    },
+    {
+      "id": 171,
+      "addr": "$BE47",
+      "text": "fW<56>"
+    },
+    {
+      "id": 172,
+      "addr": "$BE4B",
+      "text": "V<B3>Q"
+    },
+    {
+      "id": 173,
+      "addr": "$BE4F",
+      "text": "X<56><2D>"
+    },
+    {
+      "id": 174,
+      "addr": "$BE53",
+      "text": "PgR"
+    },
+    {
+      "id": 175,
+      "addr": "$BE57",
+      "text": "ilW<56>"
+    },
+    {
+      "id": 176,
+      "addr": "$BE5B",
+      "text": "T<57>P"
+    },
+    {
+      "id": 177,
+      "addr": "$BE5F",
+      "text": "TdTa"
+    },
+    {
+      "id": 178,
+      "addr": "$BE63",
+      "text": ".P<56>"
+    },
+    {
+      "id": 179,
+      "addr": "$BE67",
+      "text": "g<57><A0>"
+    },
+    {
+      "id": 180,
+      "addr": "$BE6B",
+      "text": "<A1>f<77>"
+    },
+    {
+      "id": 181,
+      "addr": "$BE6F",
+      "text": ""
+    },
+    {
+      "id": 182,
+      "addr": "$BE70",
+      "text": ""
+    },
+    {
+      "id": 183,
+      "addr": "$BE71",
+      "text": ""
+    },
+    {
+      "id": 184,
+      "addr": "$BE72",
+      "text": ""
+    },
+    {
+      "id": 185,
+      "addr": "$BE73",
+      "text": ""
+    },
+    {
+      "id": 186,
+      "addr": "$BE74",
+      "text": ""
+    },
+    {
+      "id": 187,
+      "addr": "$BE75",
+      "text": ""
+    },
+    {
+      "id": 188,
+      "addr": "$BE76",
+      "text": ""
+    },
+    {
+      "id": 189,
+      "addr": "$BE77",
+      "text": ""
+    },
+    {
+      "id": 190,
+      "addr": "$BE78",
+      "text": ""
+    },
+    {
+      "id": 191,
+      "addr": "$BE79",
+      "text": ""
+    },
+    {
+      "id": 192,
+      "addr": "$BE7A",
+      "text": ""
+    },
+    {
+      "id": 193,
+      "addr": "$BE7B",
+      "text": ""
+    },
+    {
+      "id": 194,
+      "addr": "$BE7C",
+      "text": ""
+    },
+    {
+      "id": 195,
+      "addr": "$BE7D",
+      "text": ""
+    },
+    {
+      "id": 196,
+      "addr": "$BE7E",
+      "text": ""
+    },
+    {
+      "id": 197,
+      "addr": "$BE7F",
+      "text": ""
+    },
+    {
+      "id": 198,
+      "addr": "$BE80",
+      "text": ""
+    },
+    {
+      "id": 199,
+      "addr": "$BE81",
+      "text": ""
+    },
+    {
+      "id": 200,
+      "addr": "$BE82",
+      "text": ""
+    },
+    {
+      "id": 201,
+      "addr": "$BE83",
+      "text": ""
+    },
+    {
+      "id": 202,
+      "addr": "$BE84",
+      "text": ""
+    },
+    {
+      "id": 203,
+      "addr": "$BE85",
+      "text": ""
+    },
+    {
+      "id": 204,
+      "addr": "$BE86",
+      "text": ""
+    },
+    {
+      "id": 205,
+      "addr": "$BE87",
+      "text": ""
+    },
+    {
+      "id": 206,
+      "addr": "$BE88",
+      "text": ""
+    },
+    {
+      "id": 207,
+      "addr": "$BE89",
+      "text": ""
+    },
+    {
+      "id": 208,
+      "addr": "$BE8A",
+      "text": ""
+    },
+    {
+      "id": 209,
+      "addr": "$BE8B",
+      "text": ""
+    },
+    {
+      "id": 210,
+      "addr": "$BE8C",
+      "text": ""
+    },
+    {
+      "id": 211,
+      "addr": "$BE8D",
+      "text": ""
+    },
+    {
+      "id": 212,
+      "addr": "$BE8E",
+      "text": ""
+    },
+    {
+      "id": 213,
+      "addr": "$BE8F",
+      "text": ""
+    },
+    {
+      "id": 214,
+      "addr": "$BE90",
+      "text": ""
+    },
+    {
+      "id": 215,
+      "addr": "$BE91",
+      "text": ""
+    },
+    {
+      "id": 216,
+      "addr": "$BE92",
+      "text": ""
+    },
+    {
+      "id": 217,
+      "addr": "$BE93",
+      "text": ""
+    },
+    {
+      "id": 218,
+      "addr": "$BE94",
+      "text": ""
+    },
+    {
+      "id": 219,
+      "addr": "$BE95",
+      "text": ""
+    },
+    {
+      "id": 220,
+      "addr": "$BE96",
+      "text": ""
+    },
+    {
+      "id": 221,
+      "addr": "$BE97",
+      "text": ""
+    },
+    {
+      "id": 222,
+      "addr": "$BE98",
+      "text": ""
+    },
+    {
+      "id": 223,
+      "addr": "$BE99",
+      "text": ""
+    },
+    {
+      "id": 224,
+      "addr": "$BE9A",
+      "text": ""
+    },
+    {
+      "id": 225,
+      "addr": "$BE9B",
+      "text": ""
+    },
+    {
+      "id": 226,
+      "addr": "$BE9C",
+      "text": ""
+    },
+    {
+      "id": 227,
+      "addr": "$BE9D",
+      "text": ""
+    },
+    {
+      "id": 228,
+      "addr": "$BE9E",
+      "text": ""
+    },
+    {
+      "id": 229,
+      "addr": "$BE9F",
+      "text": ""
+    },
+    {
+      "id": 230,
+      "addr": "$BEA0",
+      "text": ""
+    },
+    {
+      "id": 231,
+      "addr": "$BEA1",
+      "text": ""
+    },
+    {
+      "id": 232,
+      "addr": "$BEA2",
+      "text": ""
+    },
+    {
+      "id": 233,
+      "addr": "$BEA3",
+      "text": ""
+    },
+    {
+      "id": 234,
+      "addr": "$BEA4",
+      "text": ""
+    },
+    {
+      "id": 235,
+      "addr": "$BEA5",
+      "text": ""
+    },
+    {
+      "id": 236,
+      "addr": "$BEA6",
+      "text": ""
+    },
+    {
+      "id": 237,
+      "addr": "$BEA7",
+      "text": ""
+    },
+    {
+      "id": 238,
+      "addr": "$BEA8",
+      "text": ""
+    },
+    {
+      "id": 239,
+      "addr": "$BEA9",
+      "text": ""
+    },
+    {
+      "id": 240,
+      "addr": "$BEAA",
+      "text": ""
+    },
+    {
+      "id": 241,
+      "addr": "$BEAB",
+      "text": ""
+    },
+    {
+      "id": 242,
+      "addr": "$BEAC",
+      "text": ""
+    },
+    {
+      "id": 243,
+      "addr": "$BEAD",
+      "text": ""
+    },
+    {
+      "id": 244,
+      "addr": "$BEAE",
+      "text": ""
+    },
+    {
+      "id": 245,
+      "addr": "$BEAF",
+      "text": ""
+    },
+    {
+      "id": 246,
+      "addr": "$BEB0",
+      "text": ""
+    },
+    {
+      "id": 247,
+      "addr": "$BEB1",
+      "text": ""
+    },
+    {
+      "id": 248,
+      "addr": "$BEB2",
+      "text": ""
+    },
+    {
+      "id": 249,
+      "addr": "$BEB3",
+      "text": ""
+    },
+    {
+      "id": 250,
+      "addr": "$BEB4",
+      "text": ""
+    },
+    {
+      "id": 251,
+      "addr": "$BEB5",
+      "text": ""
+    },
+    {
+      "id": 252,
+      "addr": "$BEB6",
+      "text": ""
+    },
+    {
+      "id": 253,
+      "addr": "$BEB7",
+      "text": ""
+    },
+    {
+      "id": 254,
+      "addr": "$BEB8",
+      "text": ""
+    },
+    {
+      "id": 255,
+      "addr": "$BEB9",
+      "text": ""
+    }
+  ]
+}

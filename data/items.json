@@ -1,0 +1,898 @@
+[
+  {
+    "id": "0x00",
+    "addr": "$8200",
+    "hdr_hex": "0000",
+    "en": "",
+    "vi": ""
+  },
+  {
+    "id": "0x01",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x02",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x03",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x04",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x05",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x06",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x07",
+    "addr": "$8203",
+    "hdr_hex": "0000",
+    "en": "<6C>",
+    "vi": "Vàng"
+  },
+  {
+    "id": "0x08",
+    "addr": "$8207",
+    "hdr_hex": "6400",
+    "en": "<4E>Short",
+    "vi": "<4E>ĐoảnĐao"
+  },
+  {
+    "id": "0x09",
+    "addr": "$8210",
+    "hdr_hex": "2c01",
+    "en": "<4E>Copper",
+    "vi": "<4E>Đao Đồng"
+  },
+  {
+    "id": "0x0A",
+    "addr": "$821A",
+    "hdr_hex": "2003",
+    "en": "<4E>Iron",
+    "vi": "<4E>Đao Sắt"
+  },
+  {
+    "id": "0x0B",
+    "addr": "$8222",
+    "hdr_hex": "d007",
+    "en": "<4E>Thunder",
+    "vi": "<4E>Đao Sấm"
+  },
+  {
+    "id": "0x0C",
+    "addr": "$822D",
+    "hdr_hex": "8813",
+    "en": "<4E>Dragon",
+    "vi": "<4E>Long Đao"
+  },
+  {
+    "id": "0x0D",
+    "addr": "$8237",
+    "hdr_hex": "5000",
+    "en": "<4F>Stone",
+    "vi": "<4E>ThươngĐá"
+  },
+  {
+    "id": "0x0E",
+    "addr": "$8240",
+    "hdr_hex": "c800",
+    "en": "<4F>Copper",
+    "vi": "<4E>Th.Đồng"
+  },
+  {
+    "id": "0x0F",
+    "addr": "$824A",
+    "hdr_hex": "f401",
+    "en": "<4F>Iron",
+    "vi": "<4E>Th.Sắt"
+  },
+  {
+    "id": "0x10",
+    "addr": "$8252",
+    "hdr_hex": "dc05",
+    "en": "<4F>Steel",
+    "vi": "<4E>Th.Cương"
+  },
+  {
+    "id": "0x11",
+    "addr": "$825B",
+    "hdr_hex": "7017",
+    "en": "<4F>Fire",
+    "vi": "<4E>HỏaKích"
+  },
+  {
+    "id": "0x12",
+    "addr": "$8263",
+    "hdr_hex": "5000",
+    "en": "<50>Wood",
+    "vi": "<4E>Cung Gỗ"
+  },
+  {
+    "id": "0x13",
+    "addr": "$826B",
+    "hdr_hex": "c800",
+    "en": "<50>Copper",
+    "vi": "<4E>CungĐồng"
+  },
+  {
+    "id": "0x14",
+    "addr": "$8275",
+    "hdr_hex": "f401",
+    "en": "<50>Iron",
+    "vi": "<4E>Cung Sắt"
+  },
+  {
+    "id": "0x15",
+    "addr": "$827D",
+    "hdr_hex": "dc05",
+    "en": "<50>Steel",
+    "vi": "<4E>CugCương"
+  },
+  {
+    "id": "0x16",
+    "addr": "$8286",
+    "hdr_hex": "8813",
+    "en": "<50>Ice",
+    "vi": "<4E>Hàn Cung"
+  },
+  {
+    "id": "0x17",
+    "addr": "$828D",
+    "hdr_hex": "7800",
+    "en": "<51>Stone",
+    "vi": "<4E>Phủ Đá"
+  },
+  {
+    "id": "0x18",
+    "addr": "$8296",
+    "hdr_hex": "9001",
+    "en": "<51>Copper",
+    "vi": "<4E>Phủ Đồng"
+  },
+  {
+    "id": "0x19",
+    "addr": "$82A0",
+    "hdr_hex": "e803",
+    "en": "<51>Iron",
+    "vi": "<4E>Phủ Sắt"
+  },
+  {
+    "id": "0x1A",
+    "addr": "$82A8",
+    "hdr_hex": "b80b",
+    "en": "<51>Steel",
+    "vi": "<4E>PhủCương"
+  },
+  {
+    "id": "0x1B",
+    "addr": "$82B1",
+    "hdr_hex": "7017",
+    "en": "<51>Flame",
+    "vi": "<4E>Hỏa Phủ"
+  },
+  {
+    "id": "0x1C",
+    "addr": "$82BA",
+    "hdr_hex": "5000",
+    "en": "<52>Stone",
+    "vi": "<4E>Kiếm Đá"
+  },
+  {
+    "id": "0x1D",
+    "addr": "$82C3",
+    "hdr_hex": "9600",
+    "en": "<52>Copper",
+    "vi": "<4E>KiếmĐồng"
+  },
+  {
+    "id": "0x1E",
+    "addr": "$82CD",
+    "hdr_hex": "9001",
+    "en": "<52>Iron",
+    "vi": "<4E>Kiếm Sắt"
+  },
+  {
+    "id": "0x1F",
+    "addr": "$82D5",
+    "hdr_hex": "e803",
+    "en": "<52>Steel",
+    "vi": "<4E>K.Cương"
+  },
+  {
+    "id": "0x20",
+    "addr": "$82DE",
+    "hdr_hex": "a00f",
+    "en": "<52>QingLong",
+    "vi": "<4E>ThanhLg"
+  },
+  {
+    "id": "0x21",
+    "addr": "$82EA",
+    "hdr_hex": "0000",
+    "en": "<4E>QingGang",
+    "vi": "<4E>ThanhC."
+  },
+  {
+    "id": "0x22",
+    "addr": "$82F6",
+    "hdr_hex": "e02e",
+    "en": "<52>Emperor",
+    "vi": "<4E>Đế Kiếm"
+  },
+  {
+    "id": "0x23",
+    "addr": "$8301",
+    "hdr_hex": "3075",
+    "en": "<52>CunYu",
+    "vi": "<4E>Thôn Vũ"
+  },
+  {
+    "id": "0x24",
+    "addr": "$830A",
+    "hdr_hex": "6400",
+    "en": "<53>Cotton",
+    "vi": "<53>Bào Vải"
+  },
+  {
+    "id": "0x25",
+    "addr": "$8314",
+    "hdr_hex": "2c01",
+    "en": "<53>Leather",
+    "vi": "<53>Giáp Da"
+  },
+  {
+    "id": "0x26",
+    "addr": "$831F",
+    "hdr_hex": "5802",
+    "en": "<53>Copper",
+    "vi": "<53>GiápĐồng"
+  },
+  {
+    "id": "0x27",
+    "addr": "$8329",
+    "hdr_hex": "dc05",
+    "en": "<53>Iron",
+    "vi": "<53>Giáp Sắt"
+  },
+  {
+    "id": "0x28",
+    "addr": "$8331",
+    "hdr_hex": "a00f",
+    "en": "<53>Steel",
+    "vi": "<53>G.Cương"
+  },
+  {
+    "id": "0x29",
+    "addr": "$833A",
+    "hdr_hex": "1027",
+    "en": "<53>Flame",
+    "vi": "<53>Giáp Hỏa"
+  },
+  {
+    "id": "0x2A",
+    "addr": "$8343",
+    "hdr_hex": "409c",
+    "en": "<53>Dragon",
+    "vi": "<53>LongGiáp"
+  },
+  {
+    "id": "0x2B",
+    "addr": "$834D",
+    "hdr_hex": "0000",
+    "en": "<53>Great",
+    "vi": "<53>Giáp Mây"
+  },
+  {
+    "id": "0x2C",
+    "addr": "$8356",
+    "hdr_hex": "3200",
+    "en": "<54>Bandana",
+    "vi": "<53>Khăn Vải"
+  },
+  {
+    "id": "0x2D",
+    "addr": "$8361",
+    "hdr_hex": "6400",
+    "en": "<54>Leather",
+    "vi": "<53>Mũ Da"
+  },
+  {
+    "id": "0x2E",
+    "addr": "$836C",
+    "hdr_hex": "c800",
+    "en": "<54>Copper",
+    "vi": "<53>Mũ Đồng"
+  },
+  {
+    "id": "0x2F",
+    "addr": "$8376",
+    "hdr_hex": "d007",
+    "en": "<54>Iron",
+    "vi": "<53>Mũ Sắt"
+  },
+  {
+    "id": "0x30",
+    "addr": "$837E",
+    "hdr_hex": "a00f",
+    "en": "<54>Steel",
+    "vi": "<53>Mũ Cương"
+  },
+  {
+    "id": "0x31",
+    "addr": "$8387",
+    "hdr_hex": "3200",
+    "en": "<55>Wooden",
+    "vi": "<53>Khiên Gỗ"
+  },
+  {
+    "id": "0x32",
+    "addr": "$8391",
+    "hdr_hex": "6400",
+    "en": "<55>Leather",
+    "vi": "<53>KhiênDa"
+  },
+  {
+    "id": "0x33",
+    "addr": "$839C",
+    "hdr_hex": "f401",
+    "en": "<55>Scale",
+    "vi": "<53>KhiênVảy"
+  },
+  {
+    "id": "0x34",
+    "addr": "$83A5",
+    "hdr_hex": "e803",
+    "en": "<55>Copper",
+    "vi": "<53>Kh.Đồng"
+  },
+  {
+    "id": "0x35",
+    "addr": "$83AF",
+    "hdr_hex": "d007",
+    "en": "<55>Iron",
+    "vi": "<53>Kh.Sắt"
+  },
+  {
+    "id": "0x36",
+    "addr": "$83B7",
+    "hdr_hex": "a00f",
+    "en": "<55>Steel",
+    "vi": "<53>Kh.Cương"
+  },
+  {
+    "id": "0x37",
+    "addr": "$83C0",
+    "hdr_hex": "3075",
+    "en": "<55>Flame",
+    "vi": "<53>Kh.Hỏa"
+  },
+  {
+    "id": "0x38",
+    "addr": "$83C9",
+    "hdr_hex": "a861",
+    "en": "<4E>NuLong",
+    "vi": "<4E>Nộ Long"
+  },
+  {
+    "id": "0x39",
+    "addr": "$83D3",
+    "hdr_hex": "0000",
+    "en": "<4E>Heaven",
+    "vi": "<4E>ThKiếm"
+  },
+  {
+    "id": "0x3A",
+    "addr": "$83DD",
+    "hdr_hex": "1027",
+    "en": "<4F>Tiger",
+    "vi": "<4E>HổThương"
+  },
+  {
+    "id": "0x3B",
+    "addr": "$83E6",
+    "hdr_hex": "1027",
+    "en": "<4E>Barrage",
+    "vi": "<4E>LiênĐao"
+  },
+  {
+    "id": "0x3C",
+    "addr": "$83F1",
+    "hdr_hex": "0000",
+    "en": "<52>ZengZong",
+    "vi": "<4E>ChTông"
+  },
+  {
+    "id": "0x3D",
+    "addr": "$83FD",
+    "hdr_hex": "1027",
+    "en": "<4F>Double",
+    "vi": "<4E>SongKích"
+  },
+  {
+    "id": "0x3E",
+    "addr": "$8407",
+    "hdr_hex": "0000",
+    "en": "<4F>Thunder",
+    "vi": "<4E>LôiKích"
+  },
+  {
+    "id": "0x3F",
+    "addr": "$8412",
+    "hdr_hex": "0000",
+    "en": "<2D>Crossbow",
+    "vi": "<4E>Nỏ Liên"
+  },
+  {
+    "id": "0x40",
+    "addr": "$841E",
+    "hdr_hex": "0000",
+    "en": "<50>Dragon",
+    "vi": "<4E>LongCung"
+  },
+  {
+    "id": "0x41",
+    "addr": "$8428",
+    "hdr_hex": "b888",
+    "en": "<50>Void",
+    "vi": "<4E>LạcCung"
+  },
+  {
+    "id": "0x42",
+    "addr": "$8430",
+    "hdr_hex": "409c",
+    "en": "<50>Power",
+    "vi": "<4E>CườngNỏ"
+  },
+  {
+    "id": "0x43",
+    "addr": "$8439",
+    "hdr_hex": "0000",
+    "en": "<50>Snake",
+    "vi": "<4E>Xà Cung"
+  },
+  {
+    "id": "0x44",
+    "addr": "$8442",
+    "hdr_hex": "0000",
+    "en": "<52>Moon",
+    "vi": "<4E>NguyệtĐ"
+  },
+  {
+    "id": "0x45",
+    "addr": "$844A",
+    "hdr_hex": "983a",
+    "en": "<51>Ice",
+    "vi": "<4E>BăngPhủ"
+  },
+  {
+    "id": "0x46",
+    "addr": "$8451",
+    "hdr_hex": "0000",
+    "en": "<51>Youyuu",
+    "vi": "<4E>Do Cơ"
+  },
+  {
+    "id": "0x47",
+    "addr": "$845B",
+    "hdr_hex": "0000",
+    "en": "<51>LiGuang",
+    "vi": "<4E>LýQuảng"
+  },
+  {
+    "id": "0x48",
+    "addr": "$8466",
+    "hdr_hex": "0000",
+    "en": "<54>Wind",
+    "vi": "<53>Mũ Gió"
+  },
+  {
+    "id": "0x49",
+    "addr": "$846E",
+    "hdr_hex": "0000",
+    "en": "<54>Sky",
+    "vi": "<53>Mũ Trời"
+  },
+  {
+    "id": "0x4A",
+    "addr": "$8475",
+    "hdr_hex": "0000",
+    "en": "<55>Fortune",
+    "vi": "<53>PhúcKh"
+  },
+  {
+    "id": "0x4B",
+    "addr": "$8480",
+    "hdr_hex": "60ea",
+    "en": "<55>Thunder",
+    "vi": "<53>LôiKhiên"
+  },
+  {
+    "id": "0x4C",
+    "addr": "$848B",
+    "hdr_hex": "b888",
+    "en": "<51>Halfmoon",
+    "vi": "<4E>BánNg"
+  },
+  {
+    "id": "0x4D",
+    "addr": "$8497",
+    "hdr_hex": "0000",
+    "en": "<4F>Thin",
+    "vi": "<4E>TếThương"
+  },
+  {
+    "id": "0x4E",
+    "addr": "$849F",
+    "hdr_hex": "0000",
+    "en": "Treatise",
+    "vi": "BinhThư"
+  },
+  {
+    "id": "0x4F",
+    "addr": "$84AA",
+    "hdr_hex": "ffff",
+    "en": "PinkLeo",
+    "vi": "HồngBáo"
+  },
+  {
+    "id": "0x50",
+    "addr": "$84B4",
+    "hdr_hex": "0000",
+    "en": "ChiTuMa",
+    "vi": "XíchThố"
+  },
+  {
+    "id": "0x51",
+    "addr": "$84BE",
+    "hdr_hex": "d007",
+    "en": "Steed",
+    "vi": "<0E>Tuấn Mã"
+  },
+  {
+    "id": "0x52",
+    "addr": "$84C6",
+    "hdr_hex": "0000",
+    "en": "SpdShoes",
+    "vi": "<0E>Hài Gió"
+  },
+  {
+    "id": "0x53",
+    "addr": "$84D1",
+    "hdr_hex": "0000",
+    "en": "Gauntlet",
+    "vi": "<0E>Hộ Uyển"
+  },
+  {
+    "id": "0x54",
+    "addr": "$84DC",
+    "hdr_hex": "3200",
+    "en": "<57>Herbal",
+    "vi": "<0E>ĐanThảo"
+  },
+  {
+    "id": "0x55",
+    "addr": "$84E6",
+    "hdr_hex": "6400",
+    "en": "<57>Copper",
+    "vi": "<0E>ĐanĐồng"
+  },
+  {
+    "id": "0x56",
+    "addr": "$84F0",
+    "hdr_hex": "f401",
+    "en": "<57>Silver",
+    "vi": "<0E>Đan Bạc"
+  },
+  {
+    "id": "0x57",
+    "addr": "$84F9",
+    "hdr_hex": "e803",
+    "en": "<57>Gold",
+    "vi": "<0E>ĐanVàng"
+  },
+  {
+    "id": "0x58",
+    "addr": "$8501",
+    "hdr_hex": "2c01",
+    "en": "PowerPil",
+    "vi": "<0E>ThầnĐan"
+  },
+  {
+    "id": "0x59",
+    "addr": "$850B",
+    "hdr_hex": "0000",
+    "en": "<59>Silver",
+    "vi": "<0E>NgânThư"
+  },
+  {
+    "id": "0x5A",
+    "addr": "$8514",
+    "hdr_hex": "0000",
+    "en": "<59>Gold",
+    "vi": "<0E>Kim Thư"
+  },
+  {
+    "id": "0x5B",
+    "addr": "$851C",
+    "hdr_hex": "0000",
+    "en": "<59>Power",
+    "vi": "<0E>Trí Đan"
+  },
+  {
+    "id": "0x5C",
+    "addr": "$8525",
+    "hdr_hex": "f401",
+    "en": "Gullwing",
+    "vi": "CánhHạc"
+  },
+  {
+    "id": "0x5D",
+    "addr": "$852F",
+    "hdr_hex": "e803",
+    "en": "<58>Tent",
+    "vi": "<0E>Trướng"
+  },
+  {
+    "id": "0x5E",
+    "addr": "$8537",
+    "hdr_hex": "2c01",
+    "en": "<5A>Smoke",
+    "vi": "<0E>ĐạnKhói"
+  },
+  {
+    "id": "0x5F",
+    "addr": "$8540",
+    "hdr_hex": "c409",
+    "en": "<57>Tactic",
+    "vi": "<0E>Mưu Đan"
+  },
+  {
+    "id": "0x60",
+    "addr": "$8540",
+    "hdr_hex": "c409",
+    "en": "<57>Tactic",
+    "vi": "<0E>Mưu Đan"
+  },
+  {
+    "id": "0x61",
+    "addr": "$8540",
+    "hdr_hex": "c409",
+    "en": "<57>Tactic",
+    "vi": "<0E>Mưu Đan"
+  },
+  {
+    "id": "0x62",
+    "addr": "$854B",
+    "hdr_hex": "6400",
+    "en": "<57>Revive",
+    "vi": "<0E>HoànHồn"
+  },
+  {
+    "id": "0x63",
+    "addr": "$8555",
+    "hdr_hex": "0000",
+    "en": "<5B>Zheng",
+    "vi": "ThưTrịnh"
+  },
+  {
+    "id": "0x64",
+    "addr": "$8555",
+    "hdr_hex": "0000",
+    "en": "<5B>Zheng",
+    "vi": "ThưTrịnh"
+  },
+  {
+    "id": "0x65",
+    "addr": "$855F",
+    "hdr_hex": "0000",
+    "en": "<57>Heaven",
+    "vi": "<0E>TiênĐan"
+  },
+  {
+    "id": "0x66",
+    "addr": "$8569",
+    "hdr_hex": "0000",
+    "en": "<5C>Fire",
+    "vi": "<0E>HỏaThư"
+  },
+  {
+    "id": "0x67",
+    "addr": "$8572",
+    "hdr_hex": "0000",
+    "en": "<5C>Water",
+    "vi": "<0E>ThủyThư"
+  },
+  {
+    "id": "0x68",
+    "addr": "$857B",
+    "hdr_hex": "0000",
+    "en": "<5C>Doomsday",
+    "vi": "<0E>Sách Đá"
+  },
+  {
+    "id": "0x69",
+    "addr": "$8587",
+    "hdr_hex": "0000",
+    "en": "<5C>War",
+    "vi": "BinhThư"
+  },
+  {
+    "id": "0x6A",
+    "addr": "$858E",
+    "hdr_hex": "0000",
+    "en": "<5C>Cloudbst",
+    "vi": "<0E>PhùChú"
+  },
+  {
+    "id": "0x6B",
+    "addr": "$859A",
+    "hdr_hex": "0000",
+    "en": "Tea",
+    "vi": "TràThơm"
+  },
+  {
+    "id": "0x6C",
+    "addr": "$85A0",
+    "hdr_hex": "0000",
+    "en": "Canteen",
+    "vi": "BìnhNước"
+  },
+  {
+    "id": "0x6D",
+    "addr": "$85AA",
+    "hdr_hex": "0000",
+    "en": "Teapot",
+    "vi": "BìnhTrà"
+  },
+  {
+    "id": "0x6E",
+    "addr": "$85B3",
+    "hdr_hex": "0000",
+    "en": "<5C>Map",
+    "vi": "<0E>Bản Đồ"
+  },
+  {
+    "id": "0x6F",
+    "addr": "$85BA",
+    "hdr_hex": "0000",
+    "en": "<5C>Shu Map",
+    "vi": "<0E>Đồ Thục"
+  },
+  {
+    "id": "0x70",
+    "addr": "$85C5",
+    "hdr_hex": "0000",
+    "en": "<5B>Hu Ban",
+    "vi": "ThưHồBan"
+  },
+  {
+    "id": "0x71",
+    "addr": "$85CF",
+    "hdr_hex": "0000",
+    "en": "<5C>Wind",
+    "vi": "GióĐông"
+  },
+  {
+    "id": "0x72",
+    "addr": "$85D7",
+    "hdr_hex": "0000",
+    "en": "Saltptr",
+    "vi": "DiêmTiêu"
+  },
+  {
+    "id": "0x73",
+    "addr": "$85E1",
+    "hdr_hex": "0000",
+    "en": "DeadWood",
+    "vi": "CànhKhô"
+  },
+  {
+    "id": "0x74",
+    "addr": "$85EC",
+    "hdr_hex": "0000",
+    "en": "<5A>GunPdr",
+    "vi": "<0E>ThuốcNổ"
+  },
+  {
+    "id": "0x75",
+    "addr": "$8D78",
+    "hdr_hex": "0000",
+    "en": "<2D>ArrowStm",
+    "vi": "<4E>Mưa Tên"
+  },
+  {
+    "id": "0x76",
+    "addr": "$8D84",
+    "hdr_hex": "0000",
+    "en": "<5B>Tally",
+    "vi": "<0E>BinhPhù"
+  },
+  {
+    "id": "0x77",
+    "addr": "$8D8C",
+    "hdr_hex": "0000",
+    "en": "<5D>Brocade",
+    "vi": "<0E>Túi Gấm"
+  },
+  {
+    "id": "0x78",
+    "addr": "$8D97",
+    "hdr_hex": "0000",
+    "en": "<51>Youyuu",
+    "vi": "<4E>Do Cơ"
+  },
+  {
+    "id": "0x79",
+    "addr": "$8DA1",
+    "hdr_hex": "0000",
+    "en": "<56>Jiu",
+    "vi": "<0E>Rượu"
+  },
+  {
+    "id": "0x7A",
+    "addr": "$8DA8",
+    "hdr_hex": "0000",
+    "en": "<5B>Liu Bei",
+    "vi": "ThưLưuBị"
+  },
+  {
+    "id": "0x7B",
+    "addr": "$8DB3",
+    "hdr_hex": "0000",
+    "en": "<5B>Blood",
+    "vi": "HuyếtThư"
+  },
+  {
+    "id": "0x7C",
+    "addr": "$8DBC",
+    "hdr_hex": "0000",
+    "en": "<77>Bronze",
+    "vi": "KhóaĐồng"
+  },
+  {
+    "id": "0x7D",
+    "addr": "$8DC6",
+    "hdr_hex": "0000",
+    "en": "<5A>TNT",
+    "vi": "<0E>HỏaDược"
+  },
+  {
+    "id": "0x7E",
+    "addr": "$8DCD",
+    "hdr_hex": "0000",
+    "en": "<5B>Intro",
+    "vi": "<0E>ThưTiến"
+  },
+  {
+    "id": "0x7F",
+    "addr": "$8DD6",
+    "hdr_hex": "0000",
+    "en": "<5B>Ticket",
+    "vi": "LệnhBài"
+  }
+]

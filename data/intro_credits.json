@@ -1,0 +1,456 @@
+{
+  "intro_blocks": [
+    {
+      "offset": "0x63AF0",
+      "packets": [
+        {
+          "ppu": "$2049",
+          "vi": "Hậu duệ tôn thất nhà",
+          "len": 20
+        },
+        {
+          "ppu": "$2069",
+          "vi": "Hán, dấy binh thảo",
+          "len": 18
+        },
+        {
+          "ppu": "$2089",
+          "vi": "phạt, phục hưng xã tắc",
+          "len": 22
+        },
+        {
+          "ppu": "$20C9",
+          "vi": "{0E}Lưu Bị",
+          "len": 7
+        },
+        {
+          "ppu": "$2181",
+          "vi": "Mang Thanh Long đao,",
+          "len": 20
+        },
+        {
+          "ppu": "$21A1",
+          "vi": "trung thành cái thế,",
+          "len": 20
+        },
+        {
+          "ppu": "$21C1",
+          "vi": "văn thao lược toàn tài",
+          "len": 22
+        },
+        {
+          "ppu": "$2201",
+          "vi": "{0E}Quan Vũ",
+          "len": 8
+        },
+        {
+          "ppu": "$22C9",
+          "vi": "Sức địch vạn người,",
+          "len": 19
+        },
+        {
+          "ppu": "$22E9",
+          "vi": "hào khí ngất trời,",
+          "len": 18
+        },
+        {
+          "ppu": "$2309",
+          "vi": "khó ai cản nổi",
+          "len": 14
+        },
+        {
+          "ppu": "$2349",
+          "vi": "{0E}Trương Phi",
+          "len": 11
+        }
+      ],
+      "hex": "2049141746440a33444f0a43593d0a43372f430a3d371e20691217193d620a332f480a31383d370a4337263e2089163f372a43620a3f376b320a376c3d360a47290a432c3220c9070e1b6c440a11542181141c303d360a2337303d370a1b3e3d360a15303e6221a1144341443d360a43371e3d370a3219380a43374b6221c116452b3d0a4337303e0a3b6c66320a433e1e3d0a431e382201080e2044303d0a256a22c9132276320a155432370a452a3d0a3d366c61386222e912371e3e0a3a37500a3d362f430a434161386223090e3a37550a30380a32263d0a3d5c3823490b0e23416c5f3d360a1f3738ff"
+    },
+    {
+      "offset": "0x63BF0",
+      "packets": [
+        {
+          "ppu": "$2049",
+          "vi": "Kiêu hùng đa mưu,",
+          "len": 17
+        },
+        {
+          "ppu": "$2069",
+          "vi": "tài năng xuất chúng,",
+          "len": 20
+        },
+        {
+          "ppu": "$2089",
+          "vi": "giỏi thu phục anh tài",
+          "len": 21
+        },
+        {
+          "ppu": "$20C9",
+          "vi": "{0E}Tào Tháo",
+          "len": 9
+        },
+        {
+          "ppu": "$2181",
+          "vi": "Chiếm đoạt ấn tín",
+          "len": 17
+        },
+        {
+          "ppu": "$21A1",
+          "vi": "truyền quốc, mưu đồ",
+          "len": 19
+        },
+        {
+          "ppu": "$21C1",
+          "vi": "xưng đế xưng vương",
+          "len": 18
+        },
+        {
+          "ppu": "$2201",
+          "vi": "{0E}Viên Thuật",
+          "len": 11
+        },
+        {
+          "ppu": "$22C9",
+          "vi": "Chiến thần thiên hạ,",
+          "len": 20
+        },
+        {
+          "ppu": "$22E9",
+          "vi": "dũng mãnh vô song,",
+          "len": 18
+        },
+        {
+          "ppu": "$2309",
+          "vi": "nhưng hay phản trắc",
+          "len": 19
+        },
+        {
+          "ppu": "$2349",
+          "vi": "{0E}Lữ Bố",
+          "len": 6
+        }
+      ],
+      "hex": "2049111a384a440a37673d360a15300a3c6c4462206914431e380a3d2b3d360a47442f430a3237683d3662208915363856380a4337440a3f376b320a303d370a431e3820c9090e231e3e0a2337193e2181111237384b3c0a153e2a430a2f3d0a43503d21a113434144484c3d0a40445a32620a3c6c440a155b21c112476c3d360a154b0a476c3d360a456c5f3d3622010b0e25384a3d0a233744464322c9141237384b3d0a4337353d0a4337384a3d0a372a6222e912336a3d360a3c293d370a45590a423e3d36622309133d376c3d360a3730480a3f37263d0a43412c322349060e1b790a115aff"
+    },
+    {
+      "offset": "0x63CF0",
+      "packets": [
+        {
+          "ppu": "$2049",
+          "vi": "Tâm tính chính trực,",
+          "len": 20
+        },
+        {
+          "ppu": "$2069",
+          "vi": "trung thành tận tụy,",
+          "len": 20
+        },
+        {
+          "ppu": "$2089",
+          "vi": "một đời theo chủ công",
+          "len": 21
+        },
+        {
+          "ppu": "$20C9",
+          "vi": "{0E}Triệu Vân",
+          "len": 10
+        },
+        {
+          "ppu": "$2181",
+          "vi": "Quyết báo đại thù",
+          "len": 17
+        },
+        {
+          "ppu": "$21A1",
+          "vi": "cho phụ thân mình",
+          "len": 17
+        },
+        {
+          "ppu": "$21C1",
+          "vi": "dưới tay Tào Tháo",
+          "len": 17
+        },
+        {
+          "ppu": "$2201",
+          "vi": "{0E}Mã Siêu",
+          "len": 8
+        },
+        {
+          "ppu": "$22C9",
+          "vi": "Lão tướng dày dạn",
+          "len": 17
+        },
+        {
+          "ppu": "$22E9",
+          "vi": "sa trường, bách bộ",
+          "len": 18
+        },
+        {
+          "ppu": "$2309",
+          "vi": "lão luyện thần xạ",
+          "len": 17
+        },
+        {
+          "ppu": "$2349",
+          "vi": "{0E}Hoàng Trung",
+          "len": 12
+        }
+      ],
+      "hex": "204914232e3c0a43503d370a3237503d370a43417c32622069144341443d360a43371e3d370a43463d0a436b48622089153c5e430a1561380a4337343e0a3237690a32593d3620c90a0e2341384f440a252e3d2181112044484b430a31193e0a152a380a43376721a11132373e0a3f376b0a43372e3d0a3c513d3721c111336c60380a4330480a231e3e0a2337193e2201080e1c290a22384a4422c9111b293e0a436c603d360a331e480a332a3d22e91242300a43416c613d36620a311932370a315e2309113b293e0a3b44484f3d0a4337353d0a472a23490c0e173e1e3d360a2341443d36ff"
+    },
+    {
+      "offset": "0x63DF0",
+      "packets": [
+        {
+          "ppu": "$2049",
+          "vi": "Vì báo hiếu tổ tiên,",
+          "len": 20
+        },
+        {
+          "ppu": "$2069",
+          "vi": "tự nuốt mắt bị trúng",
+          "len": 20
+        },
+        {
+          "ppu": "$2089",
+          "vi": "tên giữa chiến trường",
+          "len": 21
+        },
+        {
+          "ppu": "$20C9",
+          "vi": "{0E}Hạ Hầu Đôn",
+          "len": 11
+        },
+        {
+          "ppu": "$2181",
+          "vi": "Một mình giữ Hợp Phì",
+          "len": 20
+        },
+        {
+          "ppu": "$21A1",
+          "vi": "chống vạn quân Ngô,",
+          "len": 19
+        },
+        {
+          "ppu": "$21C1",
+          "vi": "tận trung với Tào Công",
+          "len": 22
+        },
+        {
+          "ppu": "$2201",
+          "vi": "{0E}Trương Liêu",
+          "len": 12
+        },
+        {
+          "ppu": "$22C9",
+          "vi": "Mãnh tướng cận vệ,",
+          "len": 18
+        },
+        {
+          "ppu": "$22E9",
+          "vi": "sức mạnh kinh người,",
+          "len": 20
+        },
+        {
+          "ppu": "$2309",
+          "vi": "hổ vệ trung thành",
+          "len": 17
+        },
+        {
+          "ppu": "$2349",
+          "vi": "{0E}Hứa Chử",
+          "len": 8
+        }
+      ],
+      "hex": "20491425510a31193e0a37384b440a435c0a43384a3d62206914437c0a3d445a430a3c2c430a31540a4341683d36208915434a3d0a363879300a3237384b3d0a43416c613d3620c90b0e172a0a1735440a0f593d2181141c5e430a3c513d370a3638790a17663f0a1f375121a11332375a3d360a452a3d0a40442e3d0a1d36596221c11643463d0a4341443d360a4560380a231e3e0a12593d3622010c0e23416c5f3d360a1b384a4422c9121c293d370a436c603d360a32463d0a454f6222e9144276320a3c2a3d370a3a383d370a3d366c613862230911375c0a454f0a4341443d360a43371e3d372349080e1776300a123778ff"
+    },
+    {
+      "offset": "0x63EF0",
+      "packets": [
+        {
+          "ppu": "$2049",
+          "vi": "Bậc đại tài quân sự",
+          "len": 19
+        },
+        {
+          "ppu": "$2069",
+          "vi": "số một thiên hạ,",
+          "len": 16
+        },
+        {
+          "ppu": "$2089",
+          "vi": "hiệu Ngọa Long TiênSinh",
+          "len": 23
+        },
+        {
+          "ppu": "$20C9",
+          "vi": "{0E}Gia Cát Lượng",
+          "len": 14
+        },
+        {
+          "ppu": "$2181",
+          "vi": "Đôi mày bạc trắng,",
+          "len": 18
+        },
+        {
+          "ppu": "$21A1",
+          "vi": "mưu trí siêu quần,",
+          "len": 18
+        },
+        {
+          "ppu": "$21C1",
+          "vi": "văn chương xuất chúng",
+          "len": 21
+        },
+        {
+          "ppu": "$2201",
+          "vi": "{0E}Mã Lương",
+          "len": 9
+        },
+        {
+          "ppu": "$22C9",
+          "vi": "Tài trí tuyệt luân,",
+          "len": 19
+        },
+        {
+          "ppu": "$22E9",
+          "vi": "sánh ngang Ngọa Long,",
+          "len": 21
+        },
+        {
+          "ppu": "$2309",
+          "vi": "hiệu Phượng Sồ",
+          "len": 14
+        },
+        {
+          "ppu": "$2349",
+          "vi": "{0E}Bàng Thống",
+          "len": 11
+        }
+      ],
+      "hex": "2049131146320a152a380a431e380a40442e3d0a427c206910425a0a3c5e430a4337384a3d0a372a6220891737384f440a1d3658300a1b3e3d360a23384a3d22383d3720c90e0e1638300a1219430a1b6c663d362181120f59380a3c1e480a312a320a43412c3d366221a1123c6c440a4341500a42384a440a4044353d6221c115452b3d0a32376c5f3d360a47442f430a3237683d362201090e1c290a1b6c5f3d3622c913231e380a4341500a4344484f430a3b442e3d6222e91542193d370a3d36303d360a1d3658300a1b3e3d366223090e37384f440a1f376c663d360a225b23490b0e111e3d360a23375a3d36ff"
+    }
+  ],
+  "hud_patches": [
+    {
+      "name": "Army:",
+      "offset": "0x78765",
+      "hex": "20442e3d64"
+    },
+    {
+      "name": "Terrain (Đồng/Núi/Rừng/Biển)",
+      "offset": "0x787F9",
+      "hex": "0f5b3d361d68380a21773d3611384d3d"
+    },
+    {
+      "name": "Exp. HUD inline ASM chars (K.N. )",
+      "offsets": [
+        "0x78FC4",
+        "0x78FC9",
+        "0x78FCE",
+        "0x78FD3",
+        "0x78FD8"
+      ],
+      "hex": "1a631d630a"
+    },
+    {
+      "name": "Exp. Status PPU (K.N. )",
+      "offset": "0x794C3",
+      "hex": "1a631d630a"
+    },
+    {
+      "name": "Gold icon 0x6C->'V' HUD",
+      "offset": "0x78FAD",
+      "hex": "25"
+    },
+    {
+      "name": "Gold icon 0x6C->'V' Status PPU",
+      "offset": "0x794BF",
+      "hex": "25"
+    },
+    {
+      "name": "Equip icon 0x0F->0x0E item",
+      "offset": "0x785C3",
+      "hex": "0e"
+    },
+    {
+      "name": "Equip icon 0x0F->0x0E eq",
+      "offset": "0x788FF",
+      "hex": "0e"
+    }
+  ],
+  "formations": [
+    {
+      "offset": "0x794DA",
+      "vi": "Hạc Dực ",
+      "hex": "172a320a137c320a"
+    },
+    {
+      "offset": "0x794E2",
+      "vi": "Bạch Mã ",
+      "hex": "112a32370a1c290a"
+    },
+    {
+      "offset": "0x794EA",
+      "vi": "X.Phương",
+      "hex": "27631f376c5f3d36"
+    },
+    {
+      "offset": "0x794F2",
+      "vi": "Ngư Lân ",
+      "hex": "1d366c0a1b2e3d0a"
+    },
+    {
+      "offset": "0x794FA",
+      "vi": "PhongThỉ",
+      "hex": "1f373e3d36233752"
+    },
+    {
+      "offset": "0x79502",
+      "vi": "Nhất Văn",
+      "hex": "1d372f430a252b3d"
+    }
+  ],
+  "ending_patches": [
+    {
+      "offset": "0x57E1B",
+      "vi": "   Hồi Kết    ",
+      "hex": "0a0a0a175b380a1a4b430a0a0a0a"
+    },
+    {
+      "offset": "0x57F15",
+      "vi": "  Cảm ơn! ",
+      "hex": "0a0a12263c0a5f3d7a0a"
+    },
+    {
+      "offset": "0x57F2A",
+      "vi": "Biên dịch  ",
+      "hex": "11384a3d0a335432370a0a"
+    },
+    {
+      "offset": "0x57F4E",
+      "vi": "Biên dịch  ",
+      "hex": "11384a3d0a335432370a0a"
+    },
+    {
+      "offset": "0x57F6E",
+      "vi": "Mã hóa ",
+      "hex": "1c290a3755300a"
+    },
+    {
+      "offset": "0x57F8D",
+      "vi": "BiênTập",
+      "hex": "11384a3d23463f"
+    },
+    {
+      "offset": "0x57FAC",
+      "vi": "Hợp ngữ ",
+      "hex": "17663f0a3d36790a"
+    },
+    {
+      "offset": "0x57FCB",
+      "vi": "Sổ tay",
+      "hex": "225c0a433048"
+    }
+  ]
+}

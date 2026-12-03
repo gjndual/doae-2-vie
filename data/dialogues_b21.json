@@ -1,0 +1,4437 @@
+{
+  "bank": 21,
+  "pointers": [
+    {
+      "id": 0,
+      "addr": "$8400"
+    },
+    {
+      "id": 1,
+      "addr": "$8400"
+    },
+    {
+      "id": 2,
+      "addr": "$840F"
+    },
+    {
+      "id": 3,
+      "addr": "$841F"
+    },
+    {
+      "id": 4,
+      "addr": "$842D"
+    },
+    {
+      "id": 5,
+      "addr": "$8435"
+    },
+    {
+      "id": 6,
+      "addr": "$8442"
+    },
+    {
+      "id": 7,
+      "addr": "$844A"
+    },
+    {
+      "id": 8,
+      "addr": "$8452"
+    },
+    {
+      "id": 9,
+      "addr": "$8472"
+    },
+    {
+      "id": 10,
+      "addr": "$847D"
+    },
+    {
+      "id": 11,
+      "addr": "$848A"
+    },
+    {
+      "id": 12,
+      "addr": "$8499"
+    },
+    {
+      "id": 13,
+      "addr": "$84AF"
+    },
+    {
+      "id": 14,
+      "addr": "$84BA"
+    },
+    {
+      "id": 15,
+      "addr": "$84C2"
+    },
+    {
+      "id": 16,
+      "addr": "$84CA"
+    },
+    {
+      "id": 17,
+      "addr": "$84D5"
+    },
+    {
+      "id": 18,
+      "addr": "$84E8"
+    },
+    {
+      "id": 19,
+      "addr": "$84F7"
+    },
+    {
+      "id": 20,
+      "addr": "$8503"
+    },
+    {
+      "id": 21,
+      "addr": "$8512"
+    },
+    {
+      "id": 22,
+      "addr": "$8522"
+    },
+    {
+      "id": 23,
+      "addr": "$8540"
+    },
+    {
+      "id": 24,
+      "addr": "$855C"
+    },
+    {
+      "id": 25,
+      "addr": "$8567"
+    },
+    {
+      "id": 26,
+      "addr": "$8575"
+    },
+    {
+      "id": 27,
+      "addr": "$8581"
+    },
+    {
+      "id": 28,
+      "addr": "$8590"
+    },
+    {
+      "id": 29,
+      "addr": "$859E"
+    },
+    {
+      "id": 30,
+      "addr": "$85AD"
+    },
+    {
+      "id": 31,
+      "addr": "$85B9"
+    },
+    {
+      "id": 32,
+      "addr": "$85C8"
+    },
+    {
+      "id": 33,
+      "addr": "$85D8"
+    },
+    {
+      "id": 34,
+      "addr": "$85EB"
+    },
+    {
+      "id": 35,
+      "addr": "$8602"
+    },
+    {
+      "id": 36,
+      "addr": "$860B"
+    },
+    {
+      "id": 37,
+      "addr": "$8614"
+    },
+    {
+      "id": 38,
+      "addr": "$8621"
+    },
+    {
+      "id": 39,
+      "addr": "$862E"
+    },
+    {
+      "id": 40,
+      "addr": "$8642"
+    },
+    {
+      "id": 41,
+      "addr": "$8651"
+    },
+    {
+      "id": 42,
+      "addr": "$865C"
+    },
+    {
+      "id": 43,
+      "addr": "$866F"
+    },
+    {
+      "id": 44,
+      "addr": "$8684"
+    },
+    {
+      "id": 45,
+      "addr": "$8695"
+    },
+    {
+      "id": 46,
+      "addr": "$8695"
+    },
+    {
+      "id": 47,
+      "addr": "$86A2"
+    },
+    {
+      "id": 48,
+      "addr": "$86AD"
+    },
+    {
+      "id": 49,
+      "addr": "$86BA"
+    },
+    {
+      "id": 50,
+      "addr": "$86CA"
+    },
+    {
+      "id": 51,
+      "addr": "$86D2"
+    },
+    {
+      "id": 52,
+      "addr": "$86DA"
+    },
+    {
+      "id": 53,
+      "addr": "$86F1"
+    },
+    {
+      "id": 54,
+      "addr": "$8706"
+    },
+    {
+      "id": 55,
+      "addr": "$870E"
+    },
+    {
+      "id": 56,
+      "addr": "$871D"
+    },
+    {
+      "id": 57,
+      "addr": "$872A"
+    },
+    {
+      "id": 58,
+      "addr": "$8732"
+    },
+    {
+      "id": 59,
+      "addr": "$873A"
+    },
+    {
+      "id": 60,
+      "addr": "$8748"
+    },
+    {
+      "id": 61,
+      "addr": "$8758"
+    },
+    {
+      "id": 62,
+      "addr": "$876C"
+    },
+    {
+      "id": 63,
+      "addr": "$8779"
+    },
+    {
+      "id": 64,
+      "addr": "$8786"
+    },
+    {
+      "id": 65,
+      "addr": "$87C4"
+    },
+    {
+      "id": 66,
+      "addr": "$87E0"
+    },
+    {
+      "id": 67,
+      "addr": "$87F6"
+    },
+    {
+      "id": 68,
+      "addr": "$8808"
+    },
+    {
+      "id": 69,
+      "addr": "$8819"
+    },
+    {
+      "id": 70,
+      "addr": "$8836"
+    },
+    {
+      "id": 71,
+      "addr": "$883C"
+    },
+    {
+      "id": 72,
+      "addr": "$8853"
+    },
+    {
+      "id": 73,
+      "addr": "$885D"
+    },
+    {
+      "id": 74,
+      "addr": "$887A"
+    },
+    {
+      "id": 75,
+      "addr": "$8886"
+    },
+    {
+      "id": 76,
+      "addr": "$8894"
+    },
+    {
+      "id": 77,
+      "addr": "$88AC"
+    },
+    {
+      "id": 78,
+      "addr": "$88BD"
+    },
+    {
+      "id": 79,
+      "addr": "$88C9"
+    },
+    {
+      "id": 80,
+      "addr": "$88DF"
+    },
+    {
+      "id": 81,
+      "addr": "$88E7"
+    },
+    {
+      "id": 82,
+      "addr": "$88F9"
+    },
+    {
+      "id": 83,
+      "addr": "$8913"
+    },
+    {
+      "id": 84,
+      "addr": "$8922"
+    },
+    {
+      "id": 85,
+      "addr": "$893B"
+    },
+    {
+      "id": 86,
+      "addr": "$894A"
+    },
+    {
+      "id": 87,
+      "addr": "$895E"
+    },
+    {
+      "id": 88,
+      "addr": "$896A"
+    },
+    {
+      "id": 89,
+      "addr": "$897B"
+    },
+    {
+      "id": 90,
+      "addr": "$898B"
+    },
+    {
+      "id": 91,
+      "addr": "$899A"
+    },
+    {
+      "id": 92,
+      "addr": "$89A9"
+    },
+    {
+      "id": 93,
+      "addr": "$89C2"
+    },
+    {
+      "id": 94,
+      "addr": "$89C2"
+    },
+    {
+      "id": 95,
+      "addr": "$89CE"
+    },
+    {
+      "id": 96,
+      "addr": "$89DB"
+    },
+    {
+      "id": 97,
+      "addr": "$89E4"
+    },
+    {
+      "id": 98,
+      "addr": "$89EA"
+    },
+    {
+      "id": 99,
+      "addr": "$89F0"
+    },
+    {
+      "id": 100,
+      "addr": "$89F0"
+    },
+    {
+      "id": 101,
+      "addr": "$89FE"
+    },
+    {
+      "id": 102,
+      "addr": "$8A0A"
+    },
+    {
+      "id": 103,
+      "addr": "$8A1F"
+    },
+    {
+      "id": 104,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 105,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 106,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 107,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 108,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 109,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 110,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 111,
+      "addr": "$8A2C"
+    },
+    {
+      "id": 112,
+      "addr": "$8A41"
+    },
+    {
+      "id": 113,
+      "addr": "$8A41"
+    },
+    {
+      "id": 114,
+      "addr": "$8A41"
+    },
+    {
+      "id": 115,
+      "addr": "$8A7D"
+    },
+    {
+      "id": 116,
+      "addr": "$8A9C"
+    },
+    {
+      "id": 117,
+      "addr": "$8A9C"
+    },
+    {
+      "id": 118,
+      "addr": "$8AA5"
+    },
+    {
+      "id": 119,
+      "addr": "$8AA5"
+    },
+    {
+      "id": 120,
+      "addr": "$8AB0"
+    },
+    {
+      "id": 121,
+      "addr": "$8AB8"
+    },
+    {
+      "id": 122,
+      "addr": "$8AE0"
+    },
+    {
+      "id": 123,
+      "addr": "$8AF0"
+    },
+    {
+      "id": 124,
+      "addr": "$8B02"
+    },
+    {
+      "id": 125,
+      "addr": "$8B0B"
+    },
+    {
+      "id": 126,
+      "addr": "$8B1C"
+    },
+    {
+      "id": 127,
+      "addr": "$8B1C"
+    },
+    {
+      "id": 128,
+      "addr": "$8B1C"
+    },
+    {
+      "id": 129,
+      "addr": "$8B1C"
+    },
+    {
+      "id": 130,
+      "addr": "$8B34"
+    },
+    {
+      "id": 131,
+      "addr": "$8B3D"
+    },
+    {
+      "id": 132,
+      "addr": "$8B49"
+    },
+    {
+      "id": 133,
+      "addr": "$8B58"
+    },
+    {
+      "id": 134,
+      "addr": "$8B65"
+    },
+    {
+      "id": 135,
+      "addr": "$8B6E"
+    },
+    {
+      "id": 136,
+      "addr": "$8B78"
+    },
+    {
+      "id": 137,
+      "addr": "$8B83"
+    },
+    {
+      "id": 138,
+      "addr": "$8BA3"
+    },
+    {
+      "id": 139,
+      "addr": "$8BB0"
+    },
+    {
+      "id": 140,
+      "addr": "$8BB0"
+    },
+    {
+      "id": 141,
+      "addr": "$8BCB"
+    },
+    {
+      "id": 142,
+      "addr": "$8BDA"
+    },
+    {
+      "id": 143,
+      "addr": "$8BEF"
+    },
+    {
+      "id": 144,
+      "addr": "$8BFB"
+    },
+    {
+      "id": 145,
+      "addr": "$8BFE"
+    },
+    {
+      "id": 146,
+      "addr": "$8C08"
+    },
+    {
+      "id": 147,
+      "addr": "$8C15"
+    },
+    {
+      "id": 148,
+      "addr": "$8C28"
+    },
+    {
+      "id": 149,
+      "addr": "$8C33"
+    },
+    {
+      "id": 150,
+      "addr": "$8C3B"
+    },
+    {
+      "id": 151,
+      "addr": "$8C3B"
+    },
+    {
+      "id": 152,
+      "addr": "$8C3B"
+    },
+    {
+      "id": 153,
+      "addr": "$8C5E"
+    },
+    {
+      "id": 154,
+      "addr": "$8C65"
+    },
+    {
+      "id": 155,
+      "addr": "$8CA8"
+    },
+    {
+      "id": 156,
+      "addr": "$8CB9"
+    },
+    {
+      "id": 157,
+      "addr": "$8CD0"
+    },
+    {
+      "id": 158,
+      "addr": "$8D0A"
+    },
+    {
+      "id": 159,
+      "addr": "$8D0A"
+    },
+    {
+      "id": 160,
+      "addr": "$8D0A"
+    },
+    {
+      "id": 161,
+      "addr": "$8D17"
+    },
+    {
+      "id": 162,
+      "addr": "$8D29"
+    },
+    {
+      "id": 163,
+      "addr": "$8D39"
+    },
+    {
+      "id": 164,
+      "addr": "$8D49"
+    },
+    {
+      "id": 165,
+      "addr": "$8D58"
+    },
+    {
+      "id": 166,
+      "addr": "$8D65"
+    },
+    {
+      "id": 167,
+      "addr": "$8D81"
+    },
+    {
+      "id": 168,
+      "addr": "$8DA5"
+    },
+    {
+      "id": 169,
+      "addr": "$8DAD"
+    },
+    {
+      "id": 170,
+      "addr": "$8DB5"
+    },
+    {
+      "id": 171,
+      "addr": "$8DCD"
+    },
+    {
+      "id": 172,
+      "addr": "$8DD7"
+    },
+    {
+      "id": 173,
+      "addr": "$8DE8"
+    },
+    {
+      "id": 174,
+      "addr": "$8DF8"
+    },
+    {
+      "id": 175,
+      "addr": "$8E0B"
+    },
+    {
+      "id": 176,
+      "addr": "$8E1F"
+    },
+    {
+      "id": 177,
+      "addr": "$8E33"
+    },
+    {
+      "id": 178,
+      "addr": "$8E48"
+    },
+    {
+      "id": 179,
+      "addr": "$8EFE"
+    },
+    {
+      "id": 180,
+      "addr": "$8FA6"
+    },
+    {
+      "id": 181,
+      "addr": "$8FA6"
+    },
+    {
+      "id": 182,
+      "addr": "$9060"
+    },
+    {
+      "id": 183,
+      "addr": "$90A6"
+    },
+    {
+      "id": 184,
+      "addr": "$9166"
+    },
+    {
+      "id": 185,
+      "addr": "$91FC"
+    },
+    {
+      "id": 186,
+      "addr": "$91FC"
+    },
+    {
+      "id": 187,
+      "addr": "$91FC"
+    },
+    {
+      "id": 188,
+      "addr": "$91FC"
+    },
+    {
+      "id": 189,
+      "addr": "$91FC"
+    },
+    {
+      "id": 190,
+      "addr": "$9213"
+    },
+    {
+      "id": 191,
+      "addr": "$9213"
+    },
+    {
+      "id": 192,
+      "addr": "$9224"
+    },
+    {
+      "id": 193,
+      "addr": "$9224"
+    },
+    {
+      "id": 194,
+      "addr": "$9238"
+    },
+    {
+      "id": 195,
+      "addr": "$924F"
+    },
+    {
+      "id": 196,
+      "addr": "$9267"
+    },
+    {
+      "id": 197,
+      "addr": "$9274"
+    },
+    {
+      "id": 198,
+      "addr": "$9281"
+    },
+    {
+      "id": 199,
+      "addr": "$928F"
+    },
+    {
+      "id": 200,
+      "addr": "$929D"
+    },
+    {
+      "id": 201,
+      "addr": "$92AD"
+    },
+    {
+      "id": 202,
+      "addr": "$92BD"
+    },
+    {
+      "id": 203,
+      "addr": "$92CC"
+    },
+    {
+      "id": 204,
+      "addr": "$92DB"
+    },
+    {
+      "id": 205,
+      "addr": "$92EA"
+    },
+    {
+      "id": 206,
+      "addr": "$92F8"
+    },
+    {
+      "id": 207,
+      "addr": "$92F8"
+    },
+    {
+      "id": 208,
+      "addr": "$92F8"
+    },
+    {
+      "id": 209,
+      "addr": "$930A"
+    },
+    {
+      "id": 210,
+      "addr": "$931C"
+    },
+    {
+      "id": 211,
+      "addr": "$9332"
+    },
+    {
+      "id": 212,
+      "addr": "$9348"
+    },
+    {
+      "id": 213,
+      "addr": "$9355"
+    },
+    {
+      "id": 214,
+      "addr": "$9361"
+    },
+    {
+      "id": 215,
+      "addr": "$936F"
+    },
+    {
+      "id": 216,
+      "addr": "$937E"
+    },
+    {
+      "id": 217,
+      "addr": "$937E"
+    },
+    {
+      "id": 218,
+      "addr": "$937E"
+    },
+    {
+      "id": 219,
+      "addr": "$937E"
+    },
+    {
+      "id": 220,
+      "addr": "$9395"
+    },
+    {
+      "id": 221,
+      "addr": "$9395"
+    },
+    {
+      "id": 222,
+      "addr": "$9395"
+    },
+    {
+      "id": 223,
+      "addr": "$93A3"
+    },
+    {
+      "id": 224,
+      "addr": "$93B8"
+    },
+    {
+      "id": 225,
+      "addr": "$93B8"
+    },
+    {
+      "id": 226,
+      "addr": "$93B8"
+    },
+    {
+      "id": 227,
+      "addr": "$93C6"
+    },
+    {
+      "id": 228,
+      "addr": "$93D4"
+    },
+    {
+      "id": 229,
+      "addr": "$93D4"
+    },
+    {
+      "id": 230,
+      "addr": "$93D4"
+    },
+    {
+      "id": 231,
+      "addr": "$93D4"
+    },
+    {
+      "id": 232,
+      "addr": "$93E9"
+    },
+    {
+      "id": 233,
+      "addr": "$93F8"
+    },
+    {
+      "id": 234,
+      "addr": "$9407"
+    },
+    {
+      "id": 235,
+      "addr": "$9407"
+    },
+    {
+      "id": 236,
+      "addr": "$9407"
+    },
+    {
+      "id": 237,
+      "addr": "$9407"
+    },
+    {
+      "id": 238,
+      "addr": "$9407"
+    },
+    {
+      "id": 239,
+      "addr": "$9407"
+    },
+    {
+      "id": 240,
+      "addr": "$9407"
+    },
+    {
+      "id": 241,
+      "addr": "$9407"
+    },
+    {
+      "id": 242,
+      "addr": "$9407"
+    },
+    {
+      "id": 243,
+      "addr": "$9407"
+    },
+    {
+      "id": 244,
+      "addr": "$9407"
+    },
+    {
+      "id": 245,
+      "addr": "$9407"
+    },
+    {
+      "id": 246,
+      "addr": "$9407"
+    },
+    {
+      "id": 247,
+      "addr": "$9407"
+    },
+    {
+      "id": 248,
+      "addr": "$9407"
+    },
+    {
+      "id": 249,
+      "addr": "$9407"
+    },
+    {
+      "id": 250,
+      "addr": "$9407"
+    },
+    {
+      "id": 251,
+      "addr": "$9407"
+    },
+    {
+      "id": 252,
+      "addr": "$9407"
+    },
+    {
+      "id": 253,
+      "addr": "$9407"
+    },
+    {
+      "id": 254,
+      "addr": "$9407"
+    },
+    {
+      "id": 255,
+      "addr": "$9407"
+    },
+    {
+      "id": 256,
+      "addr": "$9407"
+    },
+    {
+      "id": 257,
+      "addr": "$9407"
+    },
+    {
+      "id": 258,
+      "addr": "$9435"
+    },
+    {
+      "id": 259,
+      "addr": "$948B"
+    },
+    {
+      "id": 260,
+      "addr": "$9492"
+    },
+    {
+      "id": 261,
+      "addr": "$94B7"
+    },
+    {
+      "id": 262,
+      "addr": "$94BB"
+    },
+    {
+      "id": 263,
+      "addr": "$94C3"
+    },
+    {
+      "id": 264,
+      "addr": "$94D9"
+    },
+    {
+      "id": 265,
+      "addr": "$94F3"
+    },
+    {
+      "id": 266,
+      "addr": "$9504"
+    },
+    {
+      "id": 267,
+      "addr": "$951E"
+    },
+    {
+      "id": 268,
+      "addr": "$9529"
+    },
+    {
+      "id": 269,
+      "addr": "$953A"
+    },
+    {
+      "id": 270,
+      "addr": "$9546"
+    },
+    {
+      "id": 271,
+      "addr": "$956E"
+    },
+    {
+      "id": 272,
+      "addr": "$9584"
+    },
+    {
+      "id": 273,
+      "addr": "$959C"
+    },
+    {
+      "id": 274,
+      "addr": "$95B3"
+    },
+    {
+      "id": 275,
+      "addr": "$9646"
+    },
+    {
+      "id": 276,
+      "addr": "$9660"
+    },
+    {
+      "id": 277,
+      "addr": "$9685"
+    },
+    {
+      "id": 278,
+      "addr": "$96C7"
+    },
+    {
+      "id": 279,
+      "addr": "$96CF"
+    },
+    {
+      "id": 280,
+      "addr": "$96CF"
+    },
+    {
+      "id": 281,
+      "addr": "$9755"
+    },
+    {
+      "id": 282,
+      "addr": "$979C"
+    },
+    {
+      "id": 283,
+      "addr": "$97F8"
+    },
+    {
+      "id": 284,
+      "addr": "$98B0"
+    },
+    {
+      "id": 285,
+      "addr": "$98C6"
+    },
+    {
+      "id": 286,
+      "addr": "$98D1"
+    },
+    {
+      "id": 287,
+      "addr": "$98F8"
+    },
+    {
+      "id": 288,
+      "addr": "$9912"
+    },
+    {
+      "id": 289,
+      "addr": "$9928"
+    },
+    {
+      "id": 290,
+      "addr": "$9928"
+    },
+    {
+      "id": 291,
+      "addr": "$995D"
+    },
+    {
+      "id": 292,
+      "addr": "$99C2"
+    },
+    {
+      "id": 293,
+      "addr": "$99D0"
+    },
+    {
+      "id": 294,
+      "addr": "$9A0F"
+    },
+    {
+      "id": 295,
+      "addr": "$9A47"
+    },
+    {
+      "id": 296,
+      "addr": "$9A6D"
+    },
+    {
+      "id": 297,
+      "addr": "$9AA1"
+    },
+    {
+      "id": 298,
+      "addr": "$9AFC"
+    },
+    {
+      "id": 299,
+      "addr": "$9B12"
+    },
+    {
+      "id": 300,
+      "addr": "$9B35"
+    },
+    {
+      "id": 301,
+      "addr": "$9B9B"
+    },
+    {
+      "id": 302,
+      "addr": "$9BB5"
+    },
+    {
+      "id": 303,
+      "addr": "$9BBC"
+    },
+    {
+      "id": 304,
+      "addr": "$9BC5"
+    },
+    {
+      "id": 305,
+      "addr": "$9BD8"
+    },
+    {
+      "id": 306,
+      "addr": "$9BE2"
+    },
+    {
+      "id": 307,
+      "addr": "$9BF6"
+    },
+    {
+      "id": 308,
+      "addr": "$9C11"
+    },
+    {
+      "id": 309,
+      "addr": "$9C35"
+    },
+    {
+      "id": 310,
+      "addr": "$9C5E"
+    },
+    {
+      "id": 311,
+      "addr": "$9C74"
+    },
+    {
+      "id": 312,
+      "addr": "$9C8D"
+    },
+    {
+      "id": 313,
+      "addr": "$9CAF"
+    },
+    {
+      "id": 314,
+      "addr": "$9CC1"
+    },
+    {
+      "id": 315,
+      "addr": "$9CD6"
+    },
+    {
+      "id": 316,
+      "addr": "$9CE7"
+    },
+    {
+      "id": 317,
+      "addr": "$9DCA"
+    },
+    {
+      "id": 318,
+      "addr": "$9DCA"
+    },
+    {
+      "id": 319,
+      "addr": "$9DCA"
+    },
+    {
+      "id": 320,
+      "addr": "$9E26"
+    },
+    {
+      "id": 321,
+      "addr": "$9E90"
+    },
+    {
+      "id": 322,
+      "addr": "$9EE1"
+    },
+    {
+      "id": 323,
+      "addr": "$9F13"
+    },
+    {
+      "id": 324,
+      "addr": "$9F68"
+    },
+    {
+      "id": 325,
+      "addr": "$9FA6"
+    },
+    {
+      "id": 326,
+      "addr": "$A00A"
+    },
+    {
+      "id": 327,
+      "addr": "$A017"
+    },
+    {
+      "id": 328,
+      "addr": "$A048"
+    },
+    {
+      "id": 329,
+      "addr": "$A0B7"
+    },
+    {
+      "id": 330,
+      "addr": "$A0F8"
+    },
+    {
+      "id": 331,
+      "addr": "$A17B"
+    },
+    {
+      "id": 332,
+      "addr": "$A1A3"
+    },
+    {
+      "id": 333,
+      "addr": "$A1B6"
+    },
+    {
+      "id": 334,
+      "addr": "$A1D6"
+    },
+    {
+      "id": 335,
+      "addr": "$A202"
+    },
+    {
+      "id": 336,
+      "addr": "$A214"
+    },
+    {
+      "id": 337,
+      "addr": "$A214"
+    },
+    {
+      "id": 338,
+      "addr": "$A214"
+    },
+    {
+      "id": 339,
+      "addr": "$A262"
+    },
+    {
+      "id": 340,
+      "addr": "$A277"
+    },
+    {
+      "id": 341,
+      "addr": "$A2D9"
+    },
+    {
+      "id": 342,
+      "addr": "$A2FF"
+    },
+    {
+      "id": 343,
+      "addr": "$A31D"
+    },
+    {
+      "id": 344,
+      "addr": "$A331"
+    },
+    {
+      "id": 345,
+      "addr": "$A331"
+    },
+    {
+      "id": 346,
+      "addr": "$A331"
+    },
+    {
+      "id": 347,
+      "addr": "$A379"
+    },
+    {
+      "id": 348,
+      "addr": "$A3A3"
+    },
+    {
+      "id": 349,
+      "addr": "$A3D0"
+    },
+    {
+      "id": 350,
+      "addr": "$A3DF"
+    },
+    {
+      "id": 351,
+      "addr": "$A41E"
+    },
+    {
+      "id": 352,
+      "addr": "$A43F"
+    },
+    {
+      "id": 353,
+      "addr": "$A45A"
+    },
+    {
+      "id": 354,
+      "addr": "$A46A"
+    },
+    {
+      "id": 355,
+      "addr": "$A485"
+    },
+    {
+      "id": 356,
+      "addr": "$A49B"
+    },
+    {
+      "id": 357,
+      "addr": "$A4C6"
+    },
+    {
+      "id": 358,
+      "addr": "$A4E9"
+    },
+    {
+      "id": 359,
+      "addr": "$A535"
+    },
+    {
+      "id": 360,
+      "addr": "$A565"
+    },
+    {
+      "id": 361,
+      "addr": "$A56C"
+    },
+    {
+      "id": 362,
+      "addr": "$A571"
+    },
+    {
+      "id": 363,
+      "addr": "$A571"
+    },
+    {
+      "id": 364,
+      "addr": "$A571"
+    },
+    {
+      "id": 365,
+      "addr": "$A582"
+    },
+    {
+      "id": 366,
+      "addr": "$A58E"
+    },
+    {
+      "id": 367,
+      "addr": "$A59F"
+    },
+    {
+      "id": 368,
+      "addr": "$A5B0"
+    },
+    {
+      "id": 369,
+      "addr": "$A60C"
+    },
+    {
+      "id": 370,
+      "addr": "$A64D"
+    },
+    {
+      "id": 371,
+      "addr": "$A678"
+    },
+    {
+      "id": 372,
+      "addr": "$A6A9"
+    },
+    {
+      "id": 373,
+      "addr": "$A6C3"
+    },
+    {
+      "id": 374,
+      "addr": "$A6D6"
+    },
+    {
+      "id": 375,
+      "addr": "$A6EF"
+    },
+    {
+      "id": 376,
+      "addr": "$A70D"
+    },
+    {
+      "id": 377,
+      "addr": "$A73F"
+    },
+    {
+      "id": 378,
+      "addr": "$A761"
+    },
+    {
+      "id": 379,
+      "addr": "$A761"
+    },
+    {
+      "id": 380,
+      "addr": "$A761"
+    },
+    {
+      "id": 381,
+      "addr": "$A77E"
+    },
+    {
+      "id": 382,
+      "addr": "$A7DB"
+    },
+    {
+      "id": 383,
+      "addr": "$A7F8"
+    },
+    {
+      "id": 384,
+      "addr": "$A876"
+    },
+    {
+      "id": 385,
+      "addr": "$A888"
+    },
+    {
+      "id": 386,
+      "addr": "$A915"
+    },
+    {
+      "id": 387,
+      "addr": "$A922"
+    },
+    {
+      "id": 388,
+      "addr": "$A936"
+    },
+    {
+      "id": 389,
+      "addr": "$A95E"
+    },
+    {
+      "id": 390,
+      "addr": "$A96A"
+    },
+    {
+      "id": 391,
+      "addr": "$A971"
+    },
+    {
+      "id": 392,
+      "addr": "$A9AB"
+    },
+    {
+      "id": 393,
+      "addr": "$A9BD"
+    },
+    {
+      "id": 394,
+      "addr": "$A9C4"
+    },
+    {
+      "id": 395,
+      "addr": "$AA0A"
+    },
+    {
+      "id": 396,
+      "addr": "$AA0E"
+    },
+    {
+      "id": 397,
+      "addr": "$AA5A"
+    },
+    {
+      "id": 398,
+      "addr": "$AA68"
+    },
+    {
+      "id": 399,
+      "addr": "$AA94"
+    },
+    {
+      "id": 400,
+      "addr": "$AA9B"
+    },
+    {
+      "id": 401,
+      "addr": "$AAAB"
+    },
+    {
+      "id": 402,
+      "addr": "$AAD6"
+    },
+    {
+      "id": 403,
+      "addr": "$AB1B"
+    },
+    {
+      "id": 404,
+      "addr": "$AB2B"
+    },
+    {
+      "id": 405,
+      "addr": "$AB2B"
+    },
+    {
+      "id": 406,
+      "addr": "$AB2B"
+    },
+    {
+      "id": 407,
+      "addr": "$AB2B"
+    },
+    {
+      "id": 408,
+      "addr": "$ABB6"
+    },
+    {
+      "id": 409,
+      "addr": "$AC11"
+    },
+    {
+      "id": 410,
+      "addr": "$ACB1"
+    },
+    {
+      "id": 411,
+      "addr": "$ACBB"
+    },
+    {
+      "id": 412,
+      "addr": "$ACDC"
+    },
+    {
+      "id": 413,
+      "addr": "$AD74"
+    },
+    {
+      "id": 414,
+      "addr": "$AD83"
+    },
+    {
+      "id": 415,
+      "addr": "$AD8D"
+    },
+    {
+      "id": 416,
+      "addr": "$ADAE"
+    },
+    {
+      "id": 417,
+      "addr": "$AE0B"
+    },
+    {
+      "id": 418,
+      "addr": "$AE22"
+    },
+    {
+      "id": 419,
+      "addr": "$AE3C"
+    },
+    {
+      "id": 420,
+      "addr": "$AE96"
+    },
+    {
+      "id": 421,
+      "addr": "$AEB9"
+    },
+    {
+      "id": 422,
+      "addr": "$AEE2"
+    },
+    {
+      "id": 423,
+      "addr": "$AF1F"
+    },
+    {
+      "id": 424,
+      "addr": "$AF49"
+    },
+    {
+      "id": 425,
+      "addr": "$AF49"
+    },
+    {
+      "id": 426,
+      "addr": "$AF49"
+    },
+    {
+      "id": 427,
+      "addr": "$AF5D"
+    },
+    {
+      "id": 428,
+      "addr": "$AF78"
+    },
+    {
+      "id": 429,
+      "addr": "$AF90"
+    },
+    {
+      "id": 430,
+      "addr": "$AFA4"
+    },
+    {
+      "id": 431,
+      "addr": "$AFB3"
+    },
+    {
+      "id": 432,
+      "addr": "$AFC6"
+    },
+    {
+      "id": 433,
+      "addr": "$AFE1"
+    },
+    {
+      "id": 434,
+      "addr": "$B026"
+    },
+    {
+      "id": 435,
+      "addr": "$B062"
+    },
+    {
+      "id": 436,
+      "addr": "$B082"
+    },
+    {
+      "id": 437,
+      "addr": "$B096"
+    },
+    {
+      "id": 438,
+      "addr": "$B0A2"
+    },
+    {
+      "id": 439,
+      "addr": "$B0D7"
+    },
+    {
+      "id": 440,
+      "addr": "$B0F9"
+    },
+    {
+      "id": 441,
+      "addr": "$B10E"
+    },
+    {
+      "id": 442,
+      "addr": "$B11D"
+    },
+    {
+      "id": 443,
+      "addr": "$B133"
+    },
+    {
+      "id": 444,
+      "addr": "$B133"
+    },
+    {
+      "id": 445,
+      "addr": "$B133"
+    },
+    {
+      "id": 446,
+      "addr": "$B17F"
+    },
+    {
+      "id": 447,
+      "addr": "$B18E"
+    },
+    {
+      "id": 448,
+      "addr": "$B198"
+    },
+    {
+      "id": 449,
+      "addr": "$B1E9"
+    },
+    {
+      "id": 450,
+      "addr": "$B230"
+    },
+    {
+      "id": 451,
+      "addr": "$B2B7"
+    },
+    {
+      "id": 452,
+      "addr": "$B347"
+    },
+    {
+      "id": 453,
+      "addr": "$B3CE"
+    },
+    {
+      "id": 454,
+      "addr": "$B44E"
+    },
+    {
+      "id": 455,
+      "addr": "$B49C"
+    },
+    {
+      "id": 456,
+      "addr": "$B4B9"
+    },
+    {
+      "id": 457,
+      "addr": "$B55B"
+    },
+    {
+      "id": 458,
+      "addr": "$B576"
+    },
+    {
+      "id": 459,
+      "addr": "$B58E"
+    },
+    {
+      "id": 460,
+      "addr": "$B59A"
+    },
+    {
+      "id": 461,
+      "addr": "$B5AB"
+    },
+    {
+      "id": 462,
+      "addr": "$B5B7"
+    },
+    {
+      "id": 463,
+      "addr": "$B610"
+    },
+    {
+      "id": 464,
+      "addr": "$B639"
+    },
+    {
+      "id": 465,
+      "addr": "$B65E"
+    },
+    {
+      "id": 466,
+      "addr": "$B69D"
+    },
+    {
+      "id": 467,
+      "addr": "$B69D"
+    },
+    {
+      "id": 468,
+      "addr": "$B69D"
+    },
+    {
+      "id": 469,
+      "addr": "$B6A0"
+    },
+    {
+      "id": 470,
+      "addr": "$B6BF"
+    },
+    {
+      "id": 471,
+      "addr": "$B6FE"
+    },
+    {
+      "id": 472,
+      "addr": "$B756"
+    },
+    {
+      "id": 473,
+      "addr": "$B7B1"
+    },
+    {
+      "id": 474,
+      "addr": "$B81C"
+    },
+    {
+      "id": 475,
+      "addr": "$B83C"
+    },
+    {
+      "id": 476,
+      "addr": "$B8A6"
+    },
+    {
+      "id": 477,
+      "addr": "$B8AE"
+    },
+    {
+      "id": 478,
+      "addr": "$B8CB"
+    },
+    {
+      "id": 479,
+      "addr": "$B908"
+    },
+    {
+      "id": 480,
+      "addr": "$B923"
+    },
+    {
+      "id": 481,
+      "addr": "$B923"
+    },
+    {
+      "id": 482,
+      "addr": "$B98B"
+    },
+    {
+      "id": 483,
+      "addr": "$B99B"
+    },
+    {
+      "id": 484,
+      "addr": "$B99B"
+    },
+    {
+      "id": 485,
+      "addr": "$B99B"
+    },
+    {
+      "id": 486,
+      "addr": "$B99B"
+    },
+    {
+      "id": 487,
+      "addr": "$B99B"
+    },
+    {
+      "id": 488,
+      "addr": "$B99B"
+    },
+    {
+      "id": 489,
+      "addr": "$B99B"
+    },
+    {
+      "id": 490,
+      "addr": "$B99B"
+    },
+    {
+      "id": 491,
+      "addr": "$B99B"
+    },
+    {
+      "id": 492,
+      "addr": "$B99B"
+    },
+    {
+      "id": 493,
+      "addr": "$B99B"
+    },
+    {
+      "id": 494,
+      "addr": "$B99B"
+    },
+    {
+      "id": 495,
+      "addr": "$B99B"
+    },
+    {
+      "id": 496,
+      "addr": "$B99B"
+    },
+    {
+      "id": 497,
+      "addr": "$B99B"
+    },
+    {
+      "id": 498,
+      "addr": "$B99B"
+    },
+    {
+      "id": 499,
+      "addr": "$B99B"
+    },
+    {
+      "id": 500,
+      "addr": "$B99B"
+    },
+    {
+      "id": 501,
+      "addr": "$B99B"
+    },
+    {
+      "id": 502,
+      "addr": "$B99B"
+    },
+    {
+      "id": 503,
+      "addr": "$B99B"
+    },
+    {
+      "id": 504,
+      "addr": "$B99B"
+    },
+    {
+      "id": 505,
+      "addr": "$B99B"
+    },
+    {
+      "id": 506,
+      "addr": "$B99B"
+    },
+    {
+      "id": 507,
+      "addr": "$B99B"
+    },
+    {
+      "id": 508,
+      "addr": "$B99B"
+    },
+    {
+      "id": 509,
+      "addr": "$B99B"
+    },
+    {
+      "id": 510,
+      "addr": "$B99B"
+    },
+    {
+      "id": 511,
+      "addr": "$B99B"
+    }
+  ],
+  "entries": [
+    {
+      "addr": "$8400",
+      "len": 15,
+      "en": "But nobody is{BR}there.{END}",
+      "vi": "Nhưng không có ai.{END}"
+    },
+    {
+      "addr": "$840F",
+      "len": 16,
+      "en": "{OFF_4C_4B_4A}{BR}checked the area<2C>{END}",
+      "vi": "{OFF_4C_4B_4A} lục soát quanh đây..{END}"
+    },
+    {
+      "addr": "$841F",
+      "len": 14,
+      "en": "But nothing was{BR}found.{END}",
+      "vi": "Không thấy gì cả.{END}"
+    },
+    {
+      "addr": "$842D",
+      "len": 8,
+      "en": "{ASM:$8341} found!{END}",
+      "vi": "Tìm thấy {ASM:$8341}!{END}"
+    },
+    {
+      "addr": "$8435",
+      "len": 13,
+      "en": "A treasure chest!{END}",
+      "vi": "Một rương báu!{END}"
+    },
+    {
+      "addr": "$8442",
+      "len": 8,
+      "en": "<2C>empty!{END}",
+      "vi": "..trống rỗng!{END}"
+    },
+    {
+      "addr": "$844A",
+      "len": 8,
+      "en": "{ASM:$8341} found!{END}",
+      "vi": "Tìm thấy {ASM:$8341}!{END}"
+    },
+    {
+      "addr": "$8452",
+      "len": 32,
+      "en": "But the inventory{BR}is full<2C>{BR}Will you drop{BR}something?{END}",
+      "vi": "Hành trang đã đầy.. Bỏ bớt món nào không?{END}"
+    },
+    {
+      "addr": "$8472",
+      "len": 11,
+      "en": "{OFF_4A} is{BR}the tactician.{END}",
+      "vi": "{OFF_4A} làm quân sư.{END}"
+    },
+    {
+      "addr": "$847D",
+      "len": 13,
+      "en": "{OFF_4A} cannot{BR}be a tactician.{END}",
+      "vi": "{OFF_4A} không thể làm quân sư.{END}"
+    },
+    {
+      "addr": "$848A",
+      "len": 15,
+      "en": "{OFF_4A} is no{BR}longer tactician.{END}",
+      "vi": "{OFF_4A} thôi làm quân sư.{END}"
+    },
+    {
+      "addr": "$8499",
+      "len": 22,
+      "en": "{OFF_4A} cannot{BR}be a tactician{BR}while injured.{END}",
+      "vi": "{OFF_4A} bị thương, không làm quân sư được.{END}"
+    },
+    {
+      "addr": "$84AF",
+      "len": 11,
+      "en": "{OFF_4A} has{BR}no items.{END}",
+      "vi": "{OFF_4A} không có đồ.{END}"
+    },
+    {
+      "addr": "$84BA",
+      "len": 8,
+      "en": "{ITEM_4D} was{BR}used.{END}",
+      "vi": "Đã dùng {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$84C2",
+      "len": 8,
+      "en": "Nothing{BR}happened.{END}",
+      "vi": "Không có gì xảy ra.{END}"
+    },
+    {
+      "addr": "$84CA",
+      "len": 11,
+      "en": "Can't be used.{END}",
+      "vi": "Không dùng được.{END}"
+    },
+    {
+      "addr": "$84D5",
+      "len": 19,
+      "en": "{OFF_4B} cannot{BR}carry any more{BR}items.{END}",
+      "vi": "{OFF_4B} không mang thêm được.{END}"
+    },
+    {
+      "addr": "$84E8",
+      "len": 15,
+      "en": "{OFF_4A} gave{BR}the {ITEM_4D}{BR}to {OFF_4B}.{END}",
+      "vi": "{OFF_4A} trao {ITEM_4D} cho {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$84F7",
+      "len": 12,
+      "en": "{OFF_4A} moved{BR}the {ITEM_4D}.{END}",
+      "vi": "{OFF_4A} chuyển {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$8503",
+      "len": 15,
+      "en": "{OFF_4A} gave{BR}the {ITEM_4D}{BR}to {OFF_4B}.{END}",
+      "vi": "{OFF_4A} trao {ITEM_4D} cho {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$8512",
+      "len": 16,
+      "en": "{OFF_4B} took{BR}the {ITEM_4D}{BR}from {OFF_4A}.{END}",
+      "vi": "{OFF_4B} lấy {ITEM_4D} từ {OFF_4A}.{END}"
+    },
+    {
+      "addr": "$8522",
+      "len": 30,
+      "en": "{OFF_4C_4B_4A} took{BR}the {ITEM_4D}{BR}from {OFF_4A}<2C>\n<2C>and gave it{BR}to {OFF_4B}.{END}",
+      "vi": "{OFF_4C_4B_4A} lấy {ITEM_4D} từ {OFF_4A}..\n..trao cho {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$8540",
+      "len": 28,
+      "en": "{OFF_4C_4B_4A} took{BR}the {ITEM_4D}{BR}from {OFF_4A}<2C>\n<2C>then returned it.{END}",
+      "vi": "{OFF_4C_4B_4A} lấy {ITEM_4D} từ {OFF_4A}..\n..rồi trả lại.{END}"
+    },
+    {
+      "addr": "$855C",
+      "len": 11,
+      "en": "{OFF_4A} can't{BR}equip it.{END}",
+      "vi": "{OFF_4A} không trang bị được.{END}"
+    },
+    {
+      "addr": "$8567",
+      "len": 14,
+      "en": "{OFF_4A}{BR}equipped{BR}the {ITEM_4D}.{END}",
+      "vi": "{OFF_4A} đã trang bị {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$8575",
+      "len": 12,
+      "en": "{OFF_4A} removed{BR}the {ITEM_4D}.{END}",
+      "vi": "{OFF_4A} đã tháo {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$8581",
+      "len": 15,
+      "en": "You must keep{BR}that item!{END}",
+      "vi": "Không thể bỏ vật này!{END}"
+    },
+    {
+      "addr": "$8590",
+      "len": 14,
+      "en": "{OFF_4A}{BR}dropped{BR}the {ITEM_4D}.{END}",
+      "vi": "{OFF_4A} đã bỏ {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$859E",
+      "len": 15,
+      "en": "{OFF_4C_4B_4A}{BR}dropped{BR}{OFF_4A}'s{BR}{ITEM_4D}.{END}",
+      "vi": "{OFF_4C_4B_4A} bỏ đồ {OFF_4A}: {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$85AD",
+      "len": 12,
+      "en": "{OFF_4C_4B_4A} gave{BR}up the {ITEM_4D}.{END}",
+      "vi": "{OFF_4C_4B_4A} bỏ {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$85B9",
+      "len": 15,
+      "en": "Who will drop{BR}an item?{END}",
+      "vi": "Ai sẽ bỏ đồ?{END}"
+    },
+    {
+      "addr": "$85C8",
+      "len": 16,
+      "en": "What item will{BR}you drop?{END}",
+      "vi": "Bỏ món nào?{END}"
+    },
+    {
+      "addr": "$85D8",
+      "len": 19,
+      "en": "{OFF_4A} dropped{BR}{ITEM_4D} and got{BR}{ASM:$C10E}.{END}",
+      "vi": "{OFF_4A} bỏ {ITEM_4D}, nhận {ASM:$C10E}.{END}"
+    },
+    {
+      "addr": "$85EB",
+      "len": 23,
+      "en": "{OFF_4C_4B_4A} dropped{BR}{OFF_4A}'s {ITEM_4D}{BR}and got {ASM:$C10E}.{END}",
+      "vi": "{OFF_4C_4B_4A} bỏ {OFF_4A}: {ITEM_4D}, nhận {ASM:$C10E}.{END}"
+    },
+    {
+      "addr": "$8602",
+      "len": 9,
+      "en": "{OFF_4A} can't{BR}move.{END}",
+      "vi": "{OFF_4A} không cử động được.{END}"
+    },
+    {
+      "addr": "$860B",
+      "len": 9,
+      "en": "{OFF_4A} can't{BR}fight.{END}",
+      "vi": "{OFF_4A} không thể đánh.{END}"
+    },
+    {
+      "addr": "$8614",
+      "len": 13,
+      "en": "{OFF:0x01}'s army{BR}was defeated.{END}",
+      "vi": "Quân {OFF:0x01} đã đại bại.{END}"
+    },
+    {
+      "addr": "$8621",
+      "len": 13,
+      "en": "{OFF:0x01}'s army{BR}is full.{END}",
+      "vi": "Quân {OFF:0x01} đã đầy.{END}"
+    },
+    {
+      "addr": "$862E",
+      "len": 20,
+      "en": "{OFF_4B}'s{BR}soldiers up by{BR}{ASM:$C27F}.{END}",
+      "vi": "Binh lực {OFF_4B} tăng {ASM:$C27F}.{END}"
+    },
+    {
+      "addr": "$8642",
+      "len": 15,
+      "en": "{OFF_4B} has{BR}fully recovered.{END}",
+      "vi": "{OFF_4B} đã hồi phục hết.{END}"
+    },
+    {
+      "addr": "$8651",
+      "len": 11,
+      "en": "{ITEM_4D}'s effect{BR}has worn off.{END}",
+      "vi": "{ITEM_4D} đã hết hiệu lực.{END}"
+    },
+    {
+      "addr": "$865C",
+      "len": 19,
+      "en": "{OFF:0x01}'s army{BR}gained a level.{END}",
+      "vi": "Quân {OFF:0x01} đã lên cấp!{END}"
+    },
+    {
+      "addr": "$866F",
+      "len": 21,
+      "en": "{OFF_4A}'s{BR}troops increased{BR}to {ASM:$C27F}.{END}",
+      "vi": "Quân {OFF_4A} tăng lên {ASM:$C27F}.{END}"
+    },
+    {
+      "addr": "$8684",
+      "len": 17,
+      "en": "{OFF_4B}'s{BR}troops are fully{BR}restored.{END}",
+      "vi": "Quân {OFF_4B} đã hồi đầy.{END}"
+    },
+    {
+      "addr": "$8695",
+      "len": 13,
+      "en": "{OFF:0x01}'s army{BR}retreated.{END}",
+      "vi": "Quân {OFF:0x01} đã rút lui.{END}"
+    },
+    {
+      "addr": "$86A2",
+      "len": 11,
+      "en": "But was blocked!{END}",
+      "vi": "Nhưng bị chặn lại!{END}"
+    },
+    {
+      "addr": "$86AD",
+      "len": 13,
+      "en": "{OFF_4A}{BR}approaching<2C>\n{END}",
+      "vi": "{OFF_4A} tiến đến..\n{END}"
+    },
+    {
+      "addr": "$86BA",
+      "len": 16,
+      "en": "{OFF_4A}{BR}surprised you!\n{END}",
+      "vi": "{OFF_4A} đánh úp!\n{END}"
+    },
+    {
+      "addr": "$86CA",
+      "len": 8,
+      "en": "{OFF_4A}{BR}attacked!{END}",
+      "vi": "{OFF_4A} tấn công!{END}"
+    },
+    {
+      "addr": "$86D2",
+      "len": 8,
+      "en": "Missed!{END}",
+      "vi": "Đánh hụt!{END}"
+    },
+    {
+      "addr": "$86DA",
+      "len": 23,
+      "en": "\n{OFF_4A}{BR}scored a{BR}critical hit!\n{END}",
+      "vi": "\n{OFF_4A} tung đòn chí mạng!\n{END}"
+    },
+    {
+      "addr": "$86F1",
+      "len": 21,
+      "en": "\n{OFF_4B} took{BR}a critical hit!\n{END}",
+      "vi": "\n{OFF_4B} trúng đòn chí mạng!\n{END}"
+    },
+    {
+      "addr": "$8706",
+      "len": 8,
+      "en": "{OFF_4A}{BR}defended.{END}",
+      "vi": "{OFF_4A} phòng thủ.{END}"
+    },
+    {
+      "addr": "$870E",
+      "len": 15,
+      "en": "{ASM:$C0C0} lost{BR}{ASM:$C27F} troops.{END}",
+      "vi": "{ASM:$C0C0} mất {ASM:$C27F} quân.{END}"
+    },
+    {
+      "addr": "$871D",
+      "len": 13,
+      "en": "{OFF_4B} lost{BR}{ASM:$C27F} troops.{END_FE}",
+      "vi": "{OFF_4B} mất {ASM:$C27F} quân.{END_FE}"
+    },
+    {
+      "addr": "$872A",
+      "len": 8,
+      "en": "{OFF_4A}{BR}defeated{BR}{OFF_4B}.{END}",
+      "vi": "{OFF_4A} đánh bại {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$8732",
+      "len": 8,
+      "en": "{OFF_4A}{BR}defeated{BR}{OFF_4B}.{END}",
+      "vi": "{OFF_4A} đánh bại {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$873A",
+      "len": 14,
+      "en": "Han forces{BR}defeated{BR}{OFF_4B}.{END}",
+      "vi": "Quân Hán đánh bại {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$8748",
+      "len": 16,
+      "en": "{OFF_4B} {BR}defeated{BR}Han Forces.{END}",
+      "vi": "{OFF_4B} đánh bại quân Hán.{END}"
+    },
+    {
+      "addr": "$8758",
+      "len": 20,
+      "en": "Got {ASM:$A7CA} EXP{BR}and {ASM:$A7D0}<6C>.{END}",
+      "vi": "Nhận {ASM:$A7CA} KN, {ASM:$A7D0} vàng.{END}"
+    },
+    {
+      "addr": "$876C",
+      "len": 13,
+      "en": "{OFF_4B} took{BR}{ASM:$C27F} damage.{END_FE}",
+      "vi": "{OFF_4B} chịu {ASM:$C27F} sát thương.{END_FE}"
+    },
+    {
+      "addr": "$8779",
+      "len": 13,
+      "en": "{OFF_4B} took{BR}{ASM:$C27F} damage.{END_FE}",
+      "vi": "{OFF_4B} chịu {ASM:$C27F} sát thương.{END_FE}"
+    },
+    {
+      "addr": "$8786",
+      "len": 62,
+      "en": "Welcome to the{BR}Inn, my lord!\nThe cost is{BR}{ASM:$8F7A}<6C> a night.\nShall I prepare{BR}your beds?{BR}{JMP:$8E93}",
+      "vi": "Mời chúa công vào quán trọ!\nGiá nghỉ là {ASM:$8F7A} vàng một đêm.\nTiểu nhân dọn phòng nhé?{BR}{JMP:$8E93}"
+    },
+    {
+      "addr": "$87C4",
+      "len": 28,
+      "en": "But, my lord,{BR}there is nothing{BR}cheaper.{END}",
+      "vi": "Thưa ngài, không chỗ nào rẻ hơn đâu.{END}"
+    },
+    {
+      "addr": "$87E0",
+      "len": 22,
+      "en": "My lord, you are{BR}short of money.{END}",
+      "vi": "Chúa công không đủ tiền rồi.{END}"
+    },
+    {
+      "addr": "$87F6",
+      "len": 18,
+      "en": "Enjoy your rest,{BR}my lord!{END}",
+      "vi": "Chúc ngài ngủ ngon!{END}"
+    },
+    {
+      "addr": "$8808",
+      "len": 17,
+      "en": "Thank you, and{BR}come again!{END}",
+      "vi": "Đa tạ, hẹn gặp lại!{END}"
+    },
+    {
+      "addr": "$8819",
+      "len": 29,
+      "en": "{OFF_4A} can't{BR}equip this<2C> Do you{BR}still want it?{END}",
+      "vi": "{OFF_4A} không dùng được.. Ngài vẫn mua chứ?{END}"
+    },
+    {
+      "addr": "$8836",
+      "len": 6,
+      "en": "Thanks!{END}",
+      "vi": "Đa tạ!{END}"
+    },
+    {
+      "addr": "$883C",
+      "len": 23,
+      "en": "You're short of{BR}money, my lord.{END}",
+      "vi": "Ngài không đủ tiền ạ.{END}"
+    },
+    {
+      "addr": "$8853",
+      "len": 10,
+      "en": "Please come again.{END}",
+      "vi": "Xin mời ghé lại.{END}"
+    },
+    {
+      "addr": "$885D",
+      "len": 29,
+      "en": "Welcome, my lord!{BR}We sell weapons{BR}and armor!{BR}{JMP:$170C}",
+      "vi": "Kính chào! Tiệm bán binh khí và giáp trụ!{BR}{JMP:$170C}"
+    },
+    {
+      "addr": "$887A",
+      "len": 12,
+      "en": "Who will carry it?{END}",
+      "vi": "Ai mang món này?{END}"
+    },
+    {
+      "addr": "$8886",
+      "len": 14,
+      "en": "But {OFF_4A}'s{BR}inventory is full.{END}",
+      "vi": "Túi {OFF_4A} đã đầy.{END}"
+    },
+    {
+      "addr": "$8894",
+      "len": 24,
+      "en": "Thank you!{BR}Do you need{BR}anything else?{END}",
+      "vi": "Đa tạ! Ngài cần gì nữa không?{END}"
+    },
+    {
+      "addr": "$88AC",
+      "len": 17,
+      "en": "What would you{BR}like?{BR}{JMP:$1603}",
+      "vi": "Ngài muốn mua gì?{BR}{JMP:$1603}"
+    },
+    {
+      "addr": "$88BD",
+      "len": 12,
+      "en": "Welcome, my lord!{BR}{JMP:$170C}",
+      "vi": "Kính chào chúa công!{BR}{JMP:$170C}"
+    },
+    {
+      "addr": "$88C9",
+      "len": 22,
+      "en": "Who has the excess{BR}baggage?{END}",
+      "vi": "Ai giữ đồ cần bán?{END}"
+    },
+    {
+      "addr": "$88DF",
+      "len": 8,
+      "en": "Which item?{END}",
+      "vi": "Bán món nào?{END}"
+    },
+    {
+      "addr": "$88E7",
+      "len": 18,
+      "en": "But {OFF_4A}{BR}has nothing{BR}to sell.{END}",
+      "vi": "{OFF_4A} không có gì để bán.{END}"
+    },
+    {
+      "addr": "$88F9",
+      "len": 26,
+      "en": "I will give you{BR}{ASM:$C27F}<6C>.{BR}Is that okay?{END}",
+      "vi": "Ta trả {ASM:$C27F} vàng. Ngài ưng chứ?{END}"
+    },
+    {
+      "addr": "$8913",
+      "len": 15,
+      "en": "Thank you!{BR}Anything else?{END}",
+      "vi": "Đa tạ! Còn gì nữa không?{END}"
+    },
+    {
+      "addr": "$8922",
+      "len": 25,
+      "en": "As you wish<2C>{BR}Do you want{BR}anything else?{END}",
+      "vi": "Tùy ngài.. Ngài muốn mua gì nữa không?{END}"
+    },
+    {
+      "addr": "$893B",
+      "len": 15,
+      "en": "Come again,{BR}my lord!{END}",
+      "vi": "Hẹn gặp lại, chúa công!{END}"
+    },
+    {
+      "addr": "$894A",
+      "len": 20,
+      "en": "{OFF_4C_4B_4A}, what{BR}is your wish?{BR}{JMP:$8FDA}",
+      "vi": "{OFF_4C_4B_4A}, ngài cần gì?{BR}{JMP:$8FDA}"
+    },
+    {
+      "addr": "$895E",
+      "len": 12,
+      "en": "Who will you{BR}see?{END}",
+      "vi": "Gặp tướng nào?{END}"
+    },
+    {
+      "addr": "$896A",
+      "len": 17,
+      "en": "But nobody is{BR}registered.{END}",
+      "vi": "Chưa có ai ghi danh.{END}"
+    },
+    {
+      "addr": "$897B",
+      "len": 16,
+      "en": "Who will join{BR}your army?{END}",
+      "vi": "Chiêu mộ ai vào quân?{END}"
+    },
+    {
+      "addr": "$898B",
+      "len": 15,
+      "en": "But {OFF:0x01}'s{BR}army is full.{END}",
+      "vi": "Quân {OFF:0x01} đã đủ người.{END}"
+    },
+    {
+      "addr": "$899A",
+      "len": 15,
+      "en": "Who will stay{BR}behind?{END}",
+      "vi": "Ai ở lại phía sau?{END}"
+    },
+    {
+      "addr": "$89A9",
+      "len": 25,
+      "en": "But our billets{BR}are all filled.{END}",
+      "vi": "Doanh trại đã chật kín.{END}"
+    },
+    {
+      "addr": "$89C2",
+      "len": 12,
+      "en": "Did you say{BR}{OFF_4A}?{END}",
+      "vi": "Ngài chọn {OFF_4A}?{END}"
+    },
+    {
+      "addr": "$89CE",
+      "len": 13,
+      "en": "But {OFF_4A}{BR}cannot be removed.{END}",
+      "vi": "{OFF_4A} không thể rời đội.{END}"
+    },
+    {
+      "addr": "$89DB",
+      "len": 9,
+      "en": "Yes, my lord!{END}",
+      "vi": "Tuân lệnh!{END}"
+    },
+    {
+      "addr": "$89E4",
+      "len": 6,
+      "en": "{OFF_4A}{BR}joined.{END}",
+      "vi": "{OFF_4A} gia nhập.{END}"
+    },
+    {
+      "addr": "$89EA",
+      "len": 6,
+      "en": "{OFF_4A} left.{END}",
+      "vi": "{OFF_4A} rời đi.{END}"
+    },
+    {
+      "addr": "$89F0",
+      "len": 14,
+      "en": "We cannot use{BR}that item.{END}",
+      "vi": "Không dùng vật đó được.{END}"
+    },
+    {
+      "addr": "$89FE",
+      "len": 12,
+      "en": "You must keep{BR}{OFF_4A}.{END}",
+      "vi": "Phải giữ {OFF_4A}.{END}"
+    },
+    {
+      "addr": "$8A0A",
+      "len": 21,
+      "en": "{OFF_4A}{BR}unaware of our{BR}approach<2C>{END}",
+      "vi": "{OFF_4A} không biết ta đang tới..{END}"
+    },
+    {
+      "addr": "$8A1F",
+      "len": 13,
+      "en": "Surprise attack!{END}",
+      "vi": "Đánh úp bất ngờ!{END}"
+    },
+    {
+      "addr": "$8A2C",
+      "len": 21,
+      "en": "You are short of{BR}money, my lord.{END}",
+      "vi": "Ngài không đủ tiền rồi.{END}"
+    },
+    {
+      "addr": "$8A41",
+      "len": 60,
+      "en": "You need {ASM:$18E3}{BR}EXP for the{BR}next level.\nWill you update{BR}your historical{BR}travel records?{END}",
+      "vi": "Cần {ASM:$18E3} KN để lên cấp.\nNgài muốn ghi lại sử sách hành trình không?{END}"
+    },
+    {
+      "addr": "$8A7D",
+      "len": 31,
+      "en": "Game saved<2C>{BR}Will you continue{BR}your travels?{END}",
+      "vi": "Đã lưu..\nNgài muốn tiếp tục hành trình không?{END}"
+    },
+    {
+      "addr": "$8A9C",
+      "len": 9,
+      "en": "Yes, my lord<2C>{END}",
+      "vi": "Rõ, thưa ngài..{END}"
+    },
+    {
+      "addr": "$8AA5",
+      "len": 11,
+      "en": "Please be careful.{END}",
+      "vi": "Xin bảo trọng.{END}"
+    },
+    {
+      "addr": "$8AB0",
+      "len": 8,
+      "en": "Push power.{END}",
+      "vi": "Nhấn nút nguồn.{END}"
+    },
+    {
+      "addr": "$8AB8",
+      "len": 56,
+      "en": "This will be{BR}your HQ.\nUntil finished, I{BR}will work outside.\nWell done, Lord{BR}{OFF_4C_4B_4A}!{BR}{JMP:$1879}",
+      "vi": "Đây là phủ đệ của ngài.\nKhi xây xong, thần sẽ ra ngoài.\nLàm tốt lắm, Chúa công {OFF_4C_4B_4A}!{BR}{JMP:$1879}"
+    },
+    {
+      "addr": "$8AE0",
+      "len": 16,
+      "en": "Well done, Lord{BR}{OFF_4C_4B_4A}!{BR}{JMP:$1879}",
+      "vi": "Làm tốt lắm, Chúa công {OFF_4C_4B_4A}!{BR}{JMP:$1879}"
+    },
+    {
+      "addr": "$8AF0",
+      "len": 18,
+      "en": "{OFF_4A}, that's{BR}a water tactic.{END}",
+      "vi": "{OFF_4A}, đó là thủy kế.{END}"
+    },
+    {
+      "addr": "$8B02",
+      "len": 9,
+      "en": "{ASM:$C0DC} was used.{END}",
+      "vi": "Đã dùng {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8B0B",
+      "len": 17,
+      "en": "TP increased{BR}to {ASM:$C27F}.{END}",
+      "vi": "Điểm kế tăng lên {ASM:$C27F}.{END}"
+    },
+    {
+      "addr": "$8B1C",
+      "len": 24,
+      "en": "The {ASM:$1215} history{BR}is corrupt.{END}",
+      "vi": "Bản lưu {ASM:$1215} bị hỏng.{END}"
+    },
+    {
+      "addr": "$8B34",
+      "len": 9,
+      "en": "Choose a history.{END}",
+      "vi": "Chọn bản lưu.{END}"
+    },
+    {
+      "addr": "$8B3D",
+      "len": 12,
+      "en": "Choose a speed.{END}",
+      "vi": "Chọn tốc độ chữ.{END}"
+    },
+    {
+      "addr": "$8B49",
+      "len": 15,
+      "en": "Record to which{BR}history?{END}",
+      "vi": "Ghi vào bản lưu nào?{END}"
+    },
+    {
+      "addr": "$8B58",
+      "len": 13,
+      "en": "Delete which{BR}history?{END}",
+      "vi": "Xóa bản lưu nào?{END}"
+    },
+    {
+      "addr": "$8B65",
+      "len": 9,
+      "en": "Are you sure?{END}",
+      "vi": "Chắc chắn chứ?{END}"
+    },
+    {
+      "addr": "$8B6E",
+      "len": 10,
+      "en": "Copy which{BR}history?{END}",
+      "vi": "Chép bản lưu nào?{END}"
+    },
+    {
+      "addr": "$8B78",
+      "len": 11,
+      "en": "Copy to which{BR}history?{END}",
+      "vi": "Chép sang bản nào?{END}"
+    },
+    {
+      "addr": "$8B83",
+      "len": 32,
+      "en": "{OFF_4A} can't{BR}unequip {ITEM_4D}.{BR}Your inventory{BR}is full.{END}",
+      "vi": "{OFF_4A} không tháo {ITEM_4D} được.\nTúi đã đầy rồi.{END}"
+    },
+    {
+      "addr": "$8BA3",
+      "len": 13,
+      "en": "{OFF_4A}{BR}dropped the{BR}{ITEM_4D}.{END}",
+      "vi": "{OFF_4A} đã bỏ {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$8BB0",
+      "len": 27,
+      "en": "Will you deposit{BR}or pick up an{BR}item?{BR}{JMP:$1BB8}",
+      "vi": "Ngài muốn gửi hay lấy đồ?{BR}{JMP:$1BB8}"
+    },
+    {
+      "addr": "$8BCB",
+      "len": 15,
+      "en": "Yes, my lord<2C>{BR}the {ITEM_4D}.{END}",
+      "vi": "Vâng, thưa ngài.. {ITEM_4D}.{END}"
+    },
+    {
+      "addr": "$8BDA",
+      "len": 21,
+      "en": "Will you pick up{BR}anything else?{END}",
+      "vi": "Ngài muốn lấy gì nữa không?{END}"
+    },
+    {
+      "addr": "$8BEF",
+      "len": 12,
+      "en": "Who will carry it?{END}",
+      "vi": "Ai mang món này?{END}"
+    },
+    {
+      "addr": "$8BFB",
+      "len": 3,
+      "en": "{OFF_4A}.{END}",
+      "vi": "{OFF_4A}.{END}"
+    },
+    {
+      "addr": "$8BFE",
+      "len": 10,
+      "en": "Please come again.{END}",
+      "vi": "Xin mời ghé lại.{END}"
+    },
+    {
+      "addr": "$8C08",
+      "len": 13,
+      "en": "But {OFF_4A}{BR}has no items.{END}",
+      "vi": "{OFF_4A} không có đồ.{END}"
+    },
+    {
+      "addr": "$8C15",
+      "len": 19,
+      "en": "But nothing has{BR}been deposited.{END}",
+      "vi": "Trong kho chưa có gì.{END}"
+    },
+    {
+      "addr": "$8C28",
+      "len": 11,
+      "en": "The vault is full.{END}",
+      "vi": "Kho đã đầy.{END}"
+    },
+    {
+      "addr": "$8C33",
+      "len": 8,
+      "en": "Which item?{END}",
+      "vi": "Món nào?{END}"
+    },
+    {
+      "addr": "$8C3B",
+      "len": 35,
+      "en": "Good day!{BR}My fee is {ASM:$1E70}<6C>.{BR}Will you train?{BR}{JMP:$1DF5}",
+      "vi": "Kính chào! Học phí {ASM:$1E70} vàng.\nNgài luyện tập chứ?{BR}{JMP:$1DF5}"
+    },
+    {
+      "addr": "$8C5E",
+      "len": 7,
+      "en": "Please enter.{END}",
+      "vi": "Xin mời vào.{END}"
+    },
+    {
+      "addr": "$8C65",
+      "len": 67,
+      "en": "{ASM:$1EEB}Stand your guard,{BR}Sir!\n{ASM:$1EEF}Yaaaaah!\n{ASM:$1EF3}Heeyaaa!\n{ASM:$1EF7}Aiyeeee!\n{ASM:$1EFB}Yeehaaa!{END}",
+      "vi": "{ASM:$1EEB}Thủ thế nào!\n{ASM:$1EEF}Hây da!\n{ASM:$1EF3}Hừ a!\n{ASM:$1EF7}Chát!\n{ASM:$1EFB}Húuu!{END}"
+    },
+    {
+      "addr": "$8CA8",
+      "len": 17,
+      "en": "Great session,{BR}my lord!{END}",
+      "vi": "Luyện tập thật tốt, thưa ngài!{END}"
+    },
+    {
+      "addr": "$8CB9",
+      "len": 23,
+      "en": "But you are short{BR}of money, my lord.{END}",
+      "vi": "Ngài không đủ tiền, thưa chúa công.{END}"
+    },
+    {
+      "addr": "$8CD0",
+      "len": 58,
+      "en": "Our training level{BR}is too easy for{BR}you, my lord<2C>\nPlease seek a{BR}more advanced gym.{END}",
+      "vi": "Võ quán này quá dễ với ngài rồi..\nHãy tìm nơi cao cấp hơn.{END}"
+    },
+    {
+      "addr": "$8D0A",
+      "len": 13,
+      "en": "{OFF_4A}{BR}learned {ASM:$C0DC}.{END}",
+      "vi": "{OFF_4A} học được {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8D17",
+      "len": 18,
+      "en": "{ASM:$C0DC}'s effect{BR}wore off.{END}",
+      "vi": "Hiệu lực {ASM:$C0DC} đã hết.{END}"
+    },
+    {
+      "addr": "$8D29",
+      "len": 16,
+      "en": "{OFF_4A} used{BR}the {ASM:$C0DC}{BR}tactic.{END}",
+      "vi": "{OFF_4A} dùng kế {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8D39",
+      "len": 16,
+      "en": "{OFF_4A} can't{BR}use that tactic{BR}here.{END}",
+      "vi": "{OFF_4A} không dùng kế đó ở đây được.{END}"
+    },
+    {
+      "addr": "$8D49",
+      "len": 15,
+      "en": "San Kai tactic{BR}used<2C>{END}",
+      "vi": "Đã dùng trận Tản Khai..{END}"
+    },
+    {
+      "addr": "$8D58",
+      "len": 13,
+      "en": "{OFF_4A}{BR}regrouped.{END}",
+      "vi": "{OFF_4A} đã chỉnh đội ngũ.{END}"
+    },
+    {
+      "addr": "$8D65",
+      "len": 28,
+      "en": "But {OFF_4A},{BR}that position is{BR}already secure.{END}",
+      "vi": "Nhưng {OFF_4A}, vị trí đó đã ổn rồi.{END}"
+    },
+    {
+      "addr": "$8D81",
+      "len": 36,
+      "en": "Which general will{BR}serve in the first{BR}line of defense?{END}",
+      "vi": "Tướng nào trấn giữ tuyến đầu?{END}"
+    },
+    {
+      "addr": "$8DA5",
+      "len": 8,
+      "en": "Successful!\n{END}",
+      "vi": "Thành công!\n{END}"
+    },
+    {
+      "addr": "$8DAD",
+      "len": 8,
+      "en": "Failure<2C>\n{END}",
+      "vi": "Thất bại..\n{END}"
+    },
+    {
+      "addr": "$8DB5",
+      "len": 24,
+      "en": "That tactic has{BR}not been learned!{END}",
+      "vi": "Kế đó vẫn chưa học!{END}"
+    },
+    {
+      "addr": "$8DCD",
+      "len": 10,
+      "en": "Choose a{BR}tactician.{END}",
+      "vi": "Hãy chọn quân sư.{END}"
+    },
+    {
+      "addr": "$8DD7",
+      "len": 17,
+      "en": "Insufficient TP!{END}",
+      "vi": "Không đủ điểm kế!{END}"
+    },
+    {
+      "addr": "$8DE8",
+      "len": 16,
+      "en": "{OFF_4A} cannot{BR}use that command{BR}here.{END}",
+      "vi": "{OFF_4A} không dùng lệnh đó ở đây được.{END}"
+    },
+    {
+      "addr": "$8DF8",
+      "len": 19,
+      "en": "But we have no{BR}special tactics.{END}",
+      "vi": "Ta không có đặc kế nào.{END}"
+    },
+    {
+      "addr": "$8E0B",
+      "len": 20,
+      "en": "{OFF_4A} voided{BR}the {ASM:$C0DC}{BR}tactic.{END}",
+      "vi": "{OFF_4A} phá giải kế {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8E1F",
+      "len": 20,
+      "en": "{OFF_4A}'s{BR}{ASM:$C0DC}{BR}tactic wore off.{END}",
+      "vi": "{OFF_4A} hết hiệu lực kế {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8E33",
+      "len": 21,
+      "en": "{OFF:0x01}'s{BR}{ASM:$C0DC}{BR}tactic wore off.{END}",
+      "vi": "Quân {OFF:0x01} hết hiệu lực kế {ASM:$C0DC}.{END}"
+    },
+    {
+      "addr": "$8E48",
+      "len": 182,
+      "en": "Chaos has returned{BR}to the Middle{BR}Kingdom.\nFor 200 years, the{BR}peace has slowly{BR}deteriorated.\nFirst, Zhang Jue's{BR}Yellow Scarves{BR}fomented rebellion.\nThe Han Army was{BR}powerless to quell{BR}the uprising<2C><2C>\nThen, three men{BR}met in the{BR}Peach Orchard<2C>\nAnd quickly rose{BR}to the challenge<2C>{END}",
+      "vi": "Loạn lạc nổi lên khắp Trung Nguyên.\nSau 200 năm, thái bình dần suy vi.\nTrước hết, Khăn Vàng của Trương Giác nổi dậy.\nQuân Hán bất lực trước cơn binh biến..\nRồi ba hào kiệt kết nghĩa vườn đào,\nVung kiếm cứu nguy xã tắc..{END}"
+    },
+    {
+      "addr": "$8EFE",
+      "len": 168,
+      "en": "Pledging their{BR}hearts and sacred{BR}honor<2C>\nTo restore the{BR}lost glory of{BR}the Han Dynasty.\nThat brotherhood{BR}was led by Liu{BR}Bang's descendant<2C>\n_{OFF:0x01}\nAt his side rode{BR}a master of{BR}sword and pen<2C>\n_{OFF:0x02}\nAnd a warrior{BR}stronger than{BR}10,000 men<2C>\n_{OFF:0x03}{END}",
+      "vi": "Chung tấm lòng son và lời thề sắt đá..\nPhục hưng cơ đồ lẫy lừng của nhà Hán.\nĐứng đầu kết nghĩa là hậu duệ Lưu Bang,\n{OFF:0x01}.\nBên cạnh có bậc văn võ toàn tài,\n{OFF:0x02}.\nCùng mãnh tướng địch vạn người,\n{OFF:0x03}.{END}"
+    },
+    {
+      "addr": "$8FA6",
+      "len": 186,
+      "en": "We three, though{BR}born of separate{BR}ancestry<2C>\nSolemnly swear{BR}our brotherhood<2C>\nAnd duty to the{BR}Han Emperor.\nMay we die on{BR}the same day<2C>\nOf the same month{BR}and the same year<2C>\nAnd suffer the{BR}darkest scourge of{BR}heaven and earth<2C>\nShould we fail!{END}",
+      "vi": "Ba anh em tuy khác họ khác quê..\nNay xin kết nghĩa huynh đệ,\nNguyện dốc lòng phò tá Hán Đế.\nKhông cầu sinh cùng ngày tháng năm..\nChỉ nguyện chết cùng ngày tháng năm.\nNếu lòng đổi thay, trời tru đất diệt!{END}"
+    },
+    {
+      "addr": "$9060",
+      "len": 70,
+      "en": "Joining with{BR}{OFF:0x87}, and other{BR}great warlords<2C>\n{OFF:0x01} routed{BR}Zhang Jue's{BR}rebels.\nBut the crisis{BR}did not end.{END}",
+      "vi": "Cùng {OFF:0x87} và chư hầu các lộ,\n{OFF:0x01} đánh tan giặc Trương Giác.\nNhưng họa loạn chưa dứt.{END}"
+    },
+    {
+      "addr": "$90A6",
+      "len": 192,
+      "en": "Next, the tyrant{BR}Dong Zhuo usurped{BR}the Han throne<2C>\nTorched Luoyang,{BR}and held the{BR}emperor captive!\nLoyalists united{BR}against this new{BR}threat.\nThe audacious{BR}Dong Zhuo was{BR}eventually slain<2C>\nA victim of his{BR}lust for power.\nBut the empire{BR}was weakened.\nThe Han capital{BR}at Luoyang lay{BR}in ruins.{END}",
+      "vi": "Kế đó, Đổng Trác lộng quyền đoạt ngôi,\nThiêu rụi Lạc Dương, bức hiếp Thiên tử!\nCác bậc trung nghĩa liền hợp binh thảo phạt.\nTên bạo tặc Đổng Trác cuối cùng bị giết,\nĐền tội cho dã tâm cuồng vọng.\nNhưng triều đình từ đó suy yếu.\nKinh đô Lạc Dương hóa thành tro tàn.{END}"
+    },
+    {
+      "addr": "$9166",
+      "len": 150,
+      "en": "And while warlords{BR}quarreled amongst{BR}themselves<2C>\nThe Imperial Seal{BR}was stolen from{BR}Luoyang's ashes!\nThus, a twist of{BR}fate has given{BR}{OFF:0x13} the Han!\nWithout a fiefdom,{BR}{OFF:0x01} continues{BR}serving {OFF:0x87}<2C>\nAnd the fighting{BR}continues<2C><2C><2C><2C>{END}",
+      "vi": "Trong lúc chư hầu tranh giành lẫn nhau,\nNgọc Tỷ bị trộm khỏi tro tàn Lạc Dương!\nTrớ trêu thay, số phận trao nhà Hán cho {OFF:0x13}!\nKhông tấc đất cắm dùi, {OFF:0x01} tạm theo {OFF:0x87}..\nVà chiến tranh vẫn tiếp diễn...{END}"
+    },
+    {
+      "addr": "$91FC",
+      "len": 23,
+      "en": "Tactical defense{BR}was increased.{END}",
+      "vi": "Phòng thủ mưu kế đã tăng.{END}"
+    },
+    {
+      "addr": "$9213",
+      "len": 17,
+      "en": "No damage taken{BR}from enemy.{END}",
+      "vi": "Không chịu sát thương địch.{END}"
+    },
+    {
+      "addr": "$9224",
+      "len": 20,
+      "en": "Enemy tactics were{BR}nullified.{END}",
+      "vi": "Mưu kế địch bị hóa giải.{END}"
+    },
+    {
+      "addr": "$9238",
+      "len": 23,
+      "en": "Used same tactic{BR}as {OFF_4B}'s{BR}army.{END}",
+      "vi": "Dùng đúng kế của quân {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$924F",
+      "len": 24,
+      "en": "Used same tactic{BR}as {OFF:0x01}'s{BR}army.{END}",
+      "vi": "Dùng đúng kế của quân {OFF:0x01}.{END}"
+    },
+    {
+      "addr": "$9267",
+      "len": 13,
+      "en": "{OFF_4A} took{BR}{OFF_4B}'s head.{END}",
+      "vi": "{OFF_4A} chém đầu {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$9274",
+      "len": 13,
+      "en": "{OFF_4A} took{BR}{OFF_4B}'s head.{END}",
+      "vi": "{OFF_4A} chém đầu {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$9281",
+      "len": 14,
+      "en": "Yi Xin used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Nghi Tâm lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$928F",
+      "len": 14,
+      "en": "Yi Xin used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Nghi Tâm lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$929D",
+      "len": 16,
+      "en": "Li Jian used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Ly Gián lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$92AD",
+      "len": 16,
+      "en": "Li Jian used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Ly Gián lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$92BD",
+      "len": 15,
+      "en": "Li Fan used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Ly Phản lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$92CC",
+      "len": 15,
+      "en": "Li Fan used on{BR}{OFF_4B}.{END}",
+      "vi": "Dùng Ly Phản lên {OFF_4B}.{END}"
+    },
+    {
+      "addr": "$92DB",
+      "len": 15,
+      "en": "{OFF_4B},{BR}doubts his allies.{END}",
+      "vi": "{OFF_4B} nghi ngờ đồng đội.{END}"
+    },
+    {
+      "addr": "$92EA",
+      "len": 14,
+      "en": "{OFF_4B}{BR}doubts his allies.{END}",
+      "vi": "{OFF_4B} nghi ngờ đồng đội.{END}"
+    },
+    {
+      "addr": "$92F8",
+      "len": 18,
+      "en": "{OFF_4B} lured{BR}into the open<2C>{END}",
+      "vi": "{OFF_4B} bị dụ ra ngoài..{END}"
+    },
+    {
+      "addr": "$930A",
+      "len": 18,
+      "en": "{OFF_4B} lured{BR}into the open<2C>{END}",
+      "vi": "{OFF_4B} bị dụ ra ngoài..{END}"
+    },
+    {
+      "addr": "$931C",
+      "len": 22,
+      "en": "Lured the enemy{BR}troops into the{BR}open<2C>{END}",
+      "vi": "Đã dụ quân địch ra ngoài..{END}"
+    },
+    {
+      "addr": "$9332",
+      "len": 22,
+      "en": "{OFF:0x01}'s armylured into{BR}the open<2C>{END}",
+      "vi": "Quân {OFF:0x01} bị dụ ra ngoài..{END}"
+    },
+    {
+      "addr": "$9348",
+      "len": 13,
+      "en": "{OFF:0x01}'s army{BR}retreated.{END}",
+      "vi": "Quân {OFF:0x01} đã rút lui.{END}"
+    },
+    {
+      "addr": "$9355",
+      "len": 12,
+      "en": "{OFF_4A}'s army{BR}retreated.{END}",
+      "vi": "Quân {OFF_4A} đã rút lui.{END}"
+    },
+    {
+      "addr": "$9361",
+      "len": 14,
+      "en": "{OFF_4B}'s TP{BR}has decreased.{END}",
+      "vi": "Điểm kế {OFF_4B} bị giảm.{END}"
+    },
+    {
+      "addr": "$936F",
+      "len": 15,
+      "en": "{OFF:0x01}'s TP has{BR}decreased.{END}",
+      "vi": "Điểm kế {OFF:0x01} bị giảm.{END}"
+    },
+    {
+      "addr": "$937E",
+      "len": 23,
+      "en": "{OFF_4B}'s{BR}troops will reflect{BR}tactics.{END}",
+      "vi": "Quân {OFF_4B} phản lại mưu kế.{END}"
+    },
+    {
+      "addr": "$9395",
+      "len": 14,
+      "en": "{OFF_4A}'s{BR}troops were split.{END}",
+      "vi": "Quân {OFF_4A} bị chia cắt.{END}"
+    },
+    {
+      "addr": "$93A3",
+      "len": 21,
+      "en": "{OFF:0x01}'s troops{BR}were scattered.{END}",
+      "vi": "Quân {OFF:0x01} bị đánh tan tác.{END}"
+    },
+    {
+      "addr": "$93B8",
+      "len": 14,
+      "en": "{OFF:0x01}'s army{BR}used smoke.{END}",
+      "vi": "Quân {OFF:0x01} tung hỏa mù.{END}"
+    },
+    {
+      "addr": "$93C6",
+      "len": 14,
+      "en": "{OFF_4A}'s{BR}army used smoke.{END}",
+      "vi": "Quân {OFF_4A} tung hỏa mù.{END}"
+    },
+    {
+      "addr": "$93D4",
+      "len": 21,
+      "en": "{OFF_4B}{BR}returned to the{BR}front line.{END}",
+      "vi": "{OFF_4B} trở lại tuyến đầu.{END}"
+    },
+    {
+      "addr": "$93E9",
+      "len": 15,
+      "en": "{OFF:0x01} recovered{BR}30 TP.{END}",
+      "vi": "{OFF:0x01} hồi 30 điểm kế.{END}"
+    },
+    {
+      "addr": "$93F8",
+      "len": 15,
+      "en": "{OFF:0x01} recovered{BR}full TP.{END}",
+      "vi": "{OFF:0x01} hồi đầy điểm kế.{END}"
+    },
+    {
+      "addr": "$9407",
+      "len": 46,
+      "en": "Emperor: {OFF:0x13}{BR}now claims the{BR}Han throne!\nYou must bring{BR}him to justice!{END}",
+      "vi": "Hoàng đế: {OFF:0x13} nay tự xưng đế hiệu!\nKhanh phải thay trẫm trị tội hắn!{END}"
+    },
+    {
+      "addr": "$9435",
+      "len": 86,
+      "en": "{OFF:0x87}: I must{BR}build my defenses.\nBut you can stop{BR}{OFF:0x13} while{BR}he's weak<2C>\nFleeing toward{BR}his brother's{BR}sanctuary.\n{OFF:0xC9} and{BR}{OFF:0xF0} can help.{BR}{JMP:$5629}",
+      "vi": "{OFF:0x87}: Ta phải củng cố phòng tuyến.\nNgươi hãy chặn {OFF:0x13} lúc hắn suy yếu..\nHắn đang chạy về chỗ anh mình.\n{OFF:0xC9} và {OFF:0xF0} sẽ trợ chiến.{BR}{JMP:$5629}"
+    },
+    {
+      "addr": "$948B",
+      "len": 7,
+      "en": "Hmmph!{END}",
+      "vi": "Hừ!{END}"
+    },
+    {
+      "addr": "$9492",
+      "len": 37,
+      "en": "Who can stand{BR}before you now?\n{OFF:0xC9} and{BR}{OFF:0xF0} joined{BR}{OFF:0x01}'s army!{END}",
+      "vi": "Còn ai địch nổi ngươi nữa?\n{OFF:0xC9} và {OFF:0xF0} nhập quân {OFF:0x01}!{END}"
+    },
+    {
+      "addr": "$94B7",
+      "len": 4,
+      "en": "Ingrate!{END}",
+      "vi": "Đồ vô ơn!{END}"
+    },
+    {
+      "addr": "$94BB",
+      "len": 8,
+      "en": "I am {HERO_PARTY}.{END}",
+      "vi": "Ta là {HERO_PARTY}.{END}"
+    },
+    {
+      "addr": "$94C3",
+      "len": 22,
+      "en": "{OFF:0x03}: I'm{BR}going with you!{BR}{JMP:$565E}",
+      "vi": "{OFF:0x03}: Đệ đi cùng ca!{BR}{JMP:$565E}"
+    },
+    {
+      "addr": "$94D9",
+      "len": 26,
+      "en": "That's the spirit!\nYour brother{BR}joined.{END}",
+      "vi": "Khí phách lắm!\nHiền đệ đã gia nhập.{END}"
+    },
+    {
+      "addr": "$94F3",
+      "len": 17,
+      "en": "You must take{BR}me along!{END}",
+      "vi": "Phải cho đệ đi cùng!{END}"
+    },
+    {
+      "addr": "$9504",
+      "len": 26,
+      "en": "{OFF:0x02}: I will{BR}face {OFF:0x13}{BR}with you!{BR}{JMP:$5646}",
+      "vi": "{OFF:0x02}: Đệ cùng ca đánh {OFF:0x13}!{BR}{JMP:$5646}"
+    },
+    {
+      "addr": "$951E",
+      "len": 11,
+      "en": "Your brother{BR}joined.{END}",
+      "vi": "Hiền đệ đã gia nhập.{END}"
+    },
+    {
+      "addr": "$9529",
+      "len": 17,
+      "en": "Brother, I{BR}must go!{END}",
+      "vi": "Đại ca, đệ phải đi!{END}"
+    },
+    {
+      "addr": "$953A",
+      "len": 12,
+      "en": "This is Xuzhou{BR}Castle.{END}",
+      "vi": "Đây là thành Từ Châu.{END}"
+    },
+    {
+      "addr": "$9546",
+      "len": 40,
+      "en": "{OFF:0x13} is{BR}brewing trouble.\nHe is fleeing<2C>{BR}south of here.{END}",
+      "vi": "{OFF:0x13} đang mưu phản.\nHắn chạy về phía nam.{END}"
+    },
+    {
+      "addr": "$956E",
+      "len": 22,
+      "en": "I say it's time{BR}for action!{END}",
+      "vi": "Đã đến lúc xuất quân!{END}"
+    },
+    {
+      "addr": "$9584",
+      "len": 24,
+      "en": "The Emperor is{BR}leery of {OFF:0x87}'s{BR}motives.{END}",
+      "vi": "Thánh thượng dè chừng dã tâm của {OFF:0x87}.{END}"
+    },
+    {
+      "addr": "$959C",
+      "len": 23,
+      "en": "Dong Cheng: The{BR}Emperor secretly{BR}fears {OFF:0x87}.{END}",
+      "vi": "Đổng Thừa: Thánh thượng ngầm e ngại {OFF:0x87}.{END}"
+    },
+    {
+      "addr": "$95B3",
+      "len": 147,
+      "en": "Dong Cheng: Will{BR}you sign an oath{BR}against {OFF:0x87}?\nMa Teng and{BR}Wang Yun have{BR}already signed.\n{OFF:0x01}: Yes<2C>{BR}but be watchful{BR}for spies<2C>\nWe shall deal with{BR}{OFF:0x87} in due{BR}time<2C>\nBe patient!\nDong Cheng: Yes!{BR}We serve the{BR}Han, not {OFF:0x87}!{END}",
+      "vi": "Đổng Thừa: Ngài ký huyết thệ diệt {OFF:0x87} chứ?\nMã Đằng, Vương Doãn đều đã ký.\n{OFF:0x01}: Phải..\nnhưng hãy coi chừng tai mắt..\nTa sẽ trị {OFF:0x87} khi đúng thời cơ..\nHãy kiên nhẫn!\nĐổng Thừa: Phải! Ta phò Hán, không theo {OFF:0x87}!{END}"
+    },
+    {
+      "addr": "$9646",
+      "len": 26,
+      "en": "{OFF:0x19}:{BR}Prepare to be{BR}routed, {OFF:0x01}!{BR}{JMP:$29B9}",
+      "vi": "{OFF:0x19}: Chuẩn bị tan tác đi, {OFF:0x01}!{BR}{JMP:$29B9}"
+    },
+    {
+      "addr": "$9660",
+      "len": 37,
+      "en": "{OFF:0x17}: This{BR}field shall be{BR}your graveyard!{BR}{JMP:$29CF}",
+      "vi": "{OFF:0x17}: Nơi đây sẽ là nấm mồ của ngươi!{BR}{JMP:$29CF}"
+    },
+    {
+      "addr": "$9685",
+      "len": 66,
+      "en": "{OFF:0x13}: With{BR}this seal, I now{BR}claim the throne!\nUnfortunately<2C>{BR}this is where you{BR}must die!!{BR}{JMP:$29DF}",
+      "vi": "{OFF:0x13}: Có Ngọc Tỷ này, trẫm làm thiên tử!\nTiếc thay, hôm nay ngươi phải chết!!{BR}{JMP:$29DF}"
+    },
+    {
+      "addr": "$96C7",
+      "len": 8,
+      "en": "Fall back!{END}",
+      "vi": "Rút lui mau!{END}"
+    },
+    {
+      "addr": "$96CF",
+      "len": 134,
+      "en": "{OFF:0xC9}:{BR}My lord, {OFF:0x13}{BR}has been slain!\nSince we have{BR}recovered the{BR}seal<2C>\n{OFF:0x87} expects us{BR}to return it to{BR}the capital.\nYou, however,{BR}should remain here{BR}and defend Xuzhou.\n{OFF:0xC9} and{BR}Lu Zhou scurried{BR}off!{END}",
+      "vi": "{OFF:0xC9}: Chúa công, {OFF:0x13} đã bị trảm!\nVì đã thu hồi được Ngọc Tỷ..\n{OFF:0x87} lệnh bọn ta mang về kinh đô.\nCòn ngài hãy ở lại giữ Từ Châu.\n{OFF:0xC9} và Lữ Chiêu vội rời đi!{END}"
+    },
+    {
+      "addr": "$9755",
+      "len": 71,
+      "en": "{OFF:0x07}:{BR}{OFF:0x87} knows of{BR}the secret oath!\nHe has charged the{BR}others with{BR}conspiracy!\nBe very careful!{END}",
+      "vi": "{OFF:0x07}: {OFF:0x87} biết chuyện mật thệ rồi!\nHắn đã kết tội mưu phản cho mọi người!\nNgài phải thật cẩn trọng!{END}"
+    },
+    {
+      "addr": "$979C",
+      "len": 92,
+      "en": "{OFF:0xF1}:{BR}{OFF:0x87} is aware{BR}of your treachery.\nDong Cheng,{BR}Ma Teng and many{BR}others have been<2C>\nBEHEADED!!\nThat leaves only{BR}you!{BR}Prepare to die!{BR}{JMP:$568E}",
+      "vi": "{OFF:0xF1}: {OFF:0x87} đã biết âm mưu của ngươi.\nĐổng Thừa, Mã Đằng và nhiều kẻ đã bị..\nXử trảm!!\nGiờ chỉ còn ngươi!\nChuẩn bị chết đi!{BR}{JMP:$568E}"
+    },
+    {
+      "addr": "$97F8",
+      "len": 184,
+      "en": "{OFF:0x07}:{BR}{OFF:0x87} will never{BR}forgive you!\nHe swore revenge{BR}for the blood oath{BR}against him.\nHe may also claim{BR}you murdered{BR}{OFF:0xF1}!\nYou must escape!\nYuan Shao, of{BR}Jizhou, may grant{BR}you asylum<2C><2C>\nBut not without{BR}a letter.\nZheng Xuan, who{BR}lives north of{BR}here, might help.\nPlease allow me to{BR}introduce you.{BR}{JMP:$5676}",
+      "vi": "{OFF:0x07}: {OFF:0x87} không tha cho ngài đâu!\nHắn thề trả thù vụ huyết thệ.\nHắn còn có thể vu ngài giết {OFF:0xF1}!\nNgài phải trốn ngay!\nViên Thiệu ở Ký Châu có thể dung thân..\nNhưng phải có thư tiến cử.\nTrịnh Huyền ở phía bắc sẽ giúp.\nĐể hạ thần tiến cử ngài.{BR}{JMP:$5676}"
+    },
+    {
+      "addr": "$98B0",
+      "len": 22,
+      "en": "But you have no{BR}other options!{END}",
+      "vi": "Ngài không còn đường nào khác!{END}"
+    },
+    {
+      "addr": "$98C6",
+      "len": 11,
+      "en": "I am honored!{END}",
+      "vi": "Thật vinh hạnh!{END}"
+    },
+    {
+      "addr": "$98D1",
+      "len": 39,
+      "en": "{OFF:0x87} is{BR}amassing troops.\nWhat will befall{BR}the Han Dynasty?{END}",
+      "vi": "{OFF:0x87} đang tụ quân.\nHán Triều rồi sẽ ra sao đây?{END}"
+    },
+    {
+      "addr": "$98F8",
+      "len": 26,
+      "en": "{OFF:0x87} is{BR}ruthless.\nRecently, he{BR}slaughtered 700{BR}bandits!{END}",
+      "vi": "{OFF:0x87} thật tàn nhẫn.\nHắn vừa chém giết 700 tên cướp!{END}"
+    },
+    {
+      "addr": "$9912",
+      "len": 22,
+      "en": "{OFF:0x87} plans to{BR}to consolidate the{BR}north.{END}",
+      "vi": "{OFF:0x87} mưu bình định phương bắc.{END}"
+    },
+    {
+      "addr": "$9928",
+      "len": 53,
+      "en": "{OFF:0x87} has become{BR}a tyrant!\nYuan Shao isn't{BR}much better.\nBut where else{BR}can you turn?{END}",
+      "vi": "{OFF:0x87} thành bạo chúa rồi!\nViên Thiệu cũng chẳng hơn gì.\nNhưng biết dựa vào ai bây giờ?{END}"
+    },
+    {
+      "addr": "$995D",
+      "len": 101,
+      "en": "Zheng Xuan: Ah,{BR}{OFF:0x01}, what is{BR}your plan?\n{OFF:0x01}: <2C><2C><2C><2C>\nZheng Xuan: You{BR}cannot stand{BR}alone.\nUse this letter.{BR}Seek Yuan Shao's{BR}help.\n{OFF:0x01} got the{BR}Zheng Letter.{BR}{JMP:$2A11}",
+      "vi": "Trịnh Huyền: À, {OFF:0x01}, ngài tính sao?\n{OFF:0x01}: ...\nTrịnh Huyền: Một mình không chống nổi.\nCầm thư này sang gặp Viên Thiệu đi.\n{OFF:0x01} nhận được Thư Trịnh Huyền.{BR}{JMP:$2A11}"
+    },
+    {
+      "addr": "$99C2",
+      "len": 14,
+      "en": "Zheng Xuan:{BR}Go see Yuan Shao.{END}",
+      "vi": "Trịnh Huyền: Hãy đi gặp Viên Thiệu.{END}"
+    },
+    {
+      "addr": "$99D0",
+      "len": 63,
+      "en": "Yes, I know of{BR}your treachery!\n{CALL_EF:0x07}You, {OFF:0x87},{BR}are the traitor!\nQuickly, we must{BR}go to Jizhou!{END}",
+      "vi": "Phải, ta biết ngươi làm phản!\n{CALL_EF:0x07}Ngươi mới là phản tặc, {OFF:0x87}!\nMau lên, ta phải sang Ký Châu!{END}"
+    },
+    {
+      "addr": "$9A0F",
+      "len": 56,
+      "en": "{OFF:0x02} was lost!\n{OFF:0x03} was{BR}lost!\n{OFF:0x01}: Hurry!\nLet us go north,{BR}to Zheng Xuan's{BR}estate!{END}",
+      "vi": "Lạc mất {OFF:0x02}!\nLạc mất {OFF:0x03}!\n{OFF:0x01}: Mau lên bắc, tới phủ Trịnh Huyền!{END}"
+    },
+    {
+      "addr": "$9A47",
+      "len": 38,
+      "en": "{OFF:0x20} tore{BR}through {OFF:0x87}'s{BR}troops.\nThe enemy fled{BR}in terror!{END}",
+      "vi": "{OFF:0x20} phá tan quân {OFF:0x87}.\nĐịch hoảng loạn tháo chạy!{END}"
+    },
+    {
+      "addr": "$9A6D",
+      "len": 52,
+      "en": "Yuan Shao: Ah,{BR}the executioner of{BR}my brother_in_law.\nWhat a lout he{BR}was!{END}",
+      "vi": "Viên Thiệu: À, kẻ giết em rể ta đây mà.\nTên đó đúng là đồ vô dụng!{END}"
+    },
+    {
+      "addr": "$9AA1",
+      "len": 91,
+      "en": "Yuan Shao:{BR}Oh, a letter from{BR}Zheng Xuan?\nSo<2C>{BR}You will help me{BR}repel my enemies?\nWe must attack{BR}{OFF:0x87} while he's{BR}in disarray.\n{OFF:0x20} will{BR}accompany you.{BR}{JMP:$56A6}",
+      "vi": "Viên Thiệu: Chao ôi, thư Trịnh Huyền ư?\nVậy..\nNgài sẽ giúp ta đánh lui địch?\nPhải đánh {OFF:0x87} lúc hắn rối loạn.\n{OFF:0x20} sẽ đi cùng ngài.{BR}{JMP:$56A6}"
+    },
+    {
+      "addr": "$9AFC",
+      "len": 22,
+      "en": "Yuan Shao:{BR}Put {OFF:0x20} in{BR}the lead.{END}",
+      "vi": "Viên Thiệu: Xếp {OFF:0x20} đi tiên phong.{END}"
+    },
+    {
+      "addr": "$9B12",
+      "len": 35,
+      "en": "{OFF:0x20}'s dead!?{BR}We can't go on!\nFall back!{BR}Regroup at Jizhou!{END}",
+      "vi": "{OFF:0x20} chết rồi sao!? Không tiến được!\nLui quân về Ký Châu!{END}"
+    },
+    {
+      "addr": "$9B35",
+      "len": 102,
+      "en": "Yuan Shao:{BR}What!? Who took{BR}{OFF:0x20}'s head?\n{OFF:0x01}: A{BR}mysterious{BR}warrior.\nYuan Shao: Well,{BR}make him pay with{BR}his blood!\nTake {OFF:0x21}<2C>{BR}Bring back this{BR}warrior's head!{END}",
+      "vi": "Viên Thiệu: Sao!? Ai giết {OFF:0x20}?\n{OFF:0x01}: Một mãnh tướng lạ mặt.\nViên Thiệu: Phải bắt hắn đền mạng!\nDẫn {OFF:0x21} đi..\nMang đầu tên đó về đây!{END}"
+    },
+    {
+      "addr": "$9B9B",
+      "len": 26,
+      "en": "I'm {OFF:0x21}. I{BR}shall avenge{BR}{OFF:0x20}!{BR}{JMP:$56BC}",
+      "vi": "Ta là {OFF:0x21}, sẽ báo thù cho {OFF:0x20}!{BR}{JMP:$56BC}"
+    },
+    {
+      "addr": "$9BB5",
+      "len": 7,
+      "en": "{OFF:0x21} joined.{END}",
+      "vi": "{OFF:0x21} gia nhập.{END}"
+    },
+    {
+      "addr": "$9BBC",
+      "len": 9,
+      "en": "I beg you!{END}",
+      "vi": "Xin ngài đấy!{END}"
+    },
+    {
+      "addr": "$9BC5",
+      "len": 19,
+      "en": "Wha_!? {OFF:0x20}{BR}lost his head!?{END}",
+      "vi": "Hả!? {OFF:0x20} mất đầu rồi sao!?{END}"
+    },
+    {
+      "addr": "$9BD8",
+      "len": 10,
+      "en": "Who defeated{BR}{OFF:0x20}?{END}",
+      "vi": "Ai đánh bại {OFF:0x20}?{END}"
+    },
+    {
+      "addr": "$9BE2",
+      "len": 20,
+      "en": "You people are{BR}incompetent!{END}",
+      "vi": "Các ngươi thật bất tài!{END}"
+    },
+    {
+      "addr": "$9BF6",
+      "len": 27,
+      "en": "Whoever killed{BR}{OFF:0x20} is as{BR}strong as {OFF:0x43}!{END}",
+      "vi": "Kẻ giết {OFF:0x20} mạnh ngang {OFF:0x43}!{END}"
+    },
+    {
+      "addr": "$9C11",
+      "len": 36,
+      "en": "Hey, rebels!\n{HERO_07}You should have{BR}stayed away, too!{END}",
+      "vi": "Lũ phản tặc!\n{HERO_07}Các ngươi đáng lẽ nên tránh xa!{END}"
+    },
+    {
+      "addr": "$9C35",
+      "len": 41,
+      "en": "{OFF:0x21} was{BR}slain!\n{CALL_EF:0x01}Wha_!? Lord Guan?\nLet us withdraw!{END}",
+      "vi": "{OFF:0x21} tử trận!\n{CALL_EF:0x01}Hả!? Quan Công?\nRút quân mau!{END}"
+    },
+    {
+      "addr": "$9C5E",
+      "len": 22,
+      "en": "Rumor has it that{BR}{OFF:0x02} killed{BR}{OFF:0x21}!{END}",
+      "vi": "Nghe đồn {OFF:0x02} đã giết {OFF:0x21}!{END}"
+    },
+    {
+      "addr": "$9C74",
+      "len": 25,
+      "en": "{OFF:0x20} and{BR}{OFF:0x21}<2C> both{BR}slain by {OFF:0x02}?{END}",
+      "vi": "{OFF:0x20} và {OFF:0x21}.. đều bị {OFF:0x02} chém?{END}"
+    },
+    {
+      "addr": "$9C8D",
+      "len": 34,
+      "en": "Heaven and earth{BR}must be conspiring{BR}against us!{END}",
+      "vi": "Trời đất chẳng lẽ hại chúng ta!{END}"
+    },
+    {
+      "addr": "$9CAF",
+      "len": 18,
+      "en": "{OFF:0x87} has gone{BR}to his capital.{END}",
+      "vi": "{OFF:0x87} đã về kinh đô rồi.{END}"
+    },
+    {
+      "addr": "$9CC1",
+      "len": 21,
+      "en": "Did you see this{BR}warrior's face?{END}",
+      "vi": "Ngươi có thấy mặt hắn không?{END}"
+    },
+    {
+      "addr": "$9CD6",
+      "len": 17,
+      "en": "You need stronger{BR}generals!{END}",
+      "vi": "Ngài cần tướng mạnh hơn!{END}"
+    },
+    {
+      "addr": "$9CE7",
+      "len": 227,
+      "en": "Yuan Shao: Both{BR}{OFF:0x20} and{BR}{OFF:0x21}<2C>\nBeheaded!?\nWas it really{BR}{OFF:0x02}?\n{OFF:0x01}: Yes,{BR}it seems he serves{BR}{OFF:0x87} now!\nIf only I could{BR}speak to him, he{BR}might join us.\nWould you accept{BR}him, after this?\nYuan Shao: Hmmm<2C>{BR}Perhaps<2C> we could{BR}use such strength!\n{OFF:0x01}: Then,{BR}please allow me{BR}to contact him.\nYuan Shao: So be{BR}it! Summon a{BR}messenger!{BR}{JMP:$56D9}",
+      "vi": "Viên Thiệu: Cả {OFF:0x20} lẫn {OFF:0x21}..\nĐều mất đầu!?\nThật là {OFF:0x02} làm sao?\n{OFF:0x01}: Vâng, xem ra đệ ấy đang theo {OFF:0x87}!\nNếu thần gọi được, đệ ấy sẽ về.\nNgài chịu thu nhận chứ?\nViên Thiệu: Hừm..\nCó lẽ.. ta cần sức mạnh ấy!\n{OFF:0x01}: Xin cho thần nhắn tin.\nViên Thiệu: Được! Gọi sứ giả tới!{BR}{JMP:$56D9}"
+    },
+    {
+      "addr": "$9DCA",
+      "len": 92,
+      "en": "Separated from{BR}{OFF:0x01}, {OFF:0x02}{BR}serves {OFF:0x87}<2C>\nAnd cares for{BR}{OFF:0x01}'s captured{BR}wives.\nAs {OFF:0x87}{BR}prepares for war{BR}against Yuan Shao<2C>\n{OFF:0x02} ponders{BR}his fate<2C><2C><2C><2C>{END}",
+      "vi": "Thất lạc khỏi {OFF:0x01}, {OFF:0x02} tạm theo {OFF:0x87}..\nChăm sóc phu nhân của {OFF:0x01}.\nKhi {OFF:0x87} chuẩn bị đánh Viên Thiệu..\n{OFF:0x02} suy tư về phận mình...{END}"
+    },
+    {
+      "addr": "$9E26",
+      "len": 106,
+      "en": "Messenger: I have{BR}an urgent{BR}communique, Sire.\n{OFF:0x02}: So,{BR}{OFF:0x01} serves{BR}Yuan Shao.\nThis complicates{BR}matters<2C><2C><2C><2C>\nBut I must join{BR}my oath brother!\nMessenger: I shall{BR}inform him, Sire.{END}",
+      "vi": "Sứ giả: Thưa ngài, có mật tín khẩn.\n{OFF:0x02}: Vậy {OFF:0x01} đang ở chỗ Viên Thiệu.\nViệc này thật khó xử...\nNhưng ta phải về với đại ca!\nSứ giả: Hạ thần xin về bẩm báo.{END}"
+    },
+    {
+      "addr": "$9E90",
+      "len": 81,
+      "en": "{OFF:0x02}: Ladies{BR}Gan and Mi, we are{BR}going to Jizhou.\nI will draft a{BR}message to{BR}{OFF:0x87}<2C>\nThen, we will cross{BR}the north river.{BR}{JMP:$574C}",
+      "vi": "{OFF:0x02}: Hai tẩu Cam, Mi, ta sang Ký Châu thôi.\nĐệ sẽ viết thư từ biệt {OFF:0x87}..\nRồi ta vượt sông sang bắc.{BR}{JMP:$574C}"
+    },
+    {
+      "addr": "$9EE1",
+      "len": 50,
+      "en": "Guard: Who's{BR}there?\n{OFF:0x02}:{BR}Lord Guan.\nGuard: Sorry,{BR}Sire, but no one{BR}may pass.{END}",
+      "vi": "Lính: Ai đó?\n{OFF:0x02}: Quan Công.\nLính: Xin lỗi ngài, không ai được qua.{END}"
+    },
+    {
+      "addr": "$9F13",
+      "len": 85,
+      "en": "Guard: Who is{BR}it?\n{OFF:0x02}:{BR}Lord Guan.\nGuard: Sorry,{BR}Sire, go back!\n{OFF:0x02}: But I{BR}have outside{BR}business.\nGuard: Well<2C>{BR}just this once<2C>{BR}{JMP:$2AC1}",
+      "vi": "Lính: Ai đó?\n{OFF:0x02}: Quan Công.\nLính: Xin lỗi, mời quay lại!\n{OFF:0x02}: Ta có việc bên ngoài.\nLính: Thôi.. chỉ lần này thôi..{BR}{JMP:$2AC1}"
+    },
+    {
+      "addr": "$9F68",
+      "len": 62,
+      "en": "Hu Hua: Yes?\n{OFF:0x02}: May we{BR}rest here?\nHu Hua: My home{BR}is your home.{BR}{JMP:$2B15}",
+      "vi": "Hồ Hoa: Ai thế?\n{OFF:0x02}: Cho ta nghỉ nhờ?\nHồ Hoa: Cứ tự nhiên như ở nhà.{BR}{JMP:$2B15}"
+    },
+    {
+      "addr": "$9FA6",
+      "len": 100,
+      "en": "Oh, here's a{BR}letter for my{BR}son, Hu Ban.\nHe serves{BR}{OFF:0x9F}.\nJizhou is across{BR}the river, a hard{BR}journey.\nThis letter will{BR}help you.\n{OFF:0x02} got the{BR}Hu Ban letter.{BR}{JMP:$2B76}",
+      "vi": "Đây là thư gửi con trai, Hồ Ban.\nNó theo {OFF:0x9F}.\nQua sông sang Ký Châu rất gian nan.\nThư này sẽ giúp ngài.\n{OFF:0x02} nhận Thư Hồ Ban.{BR}{JMP:$2B76}"
+    },
+    {
+      "addr": "$A00A",
+      "len": 13,
+      "en": "Don't forget!{END}",
+      "vi": "Đừng quên nhé!{END}"
+    },
+    {
+      "addr": "$A017",
+      "len": 49,
+      "en": "Feel better?\nI brought you{BR}here.\nWhen you're able,{BR}go to {OFF:0x01}.\nBe careful!{END}",
+      "vi": "Đỡ hơn chưa?\nTa đưa ngài về đây.\nKhỏe rồi hãy tìm {OFF:0x01}.\nBảo trọng!{END}"
+    },
+    {
+      "addr": "$A048",
+      "len": 111,
+      "en": "Do you have{BR}papers?\n{CALL_EF:0x02}My trip was{BR}pre_arranged.\n{HERO_07}But you must{BR}have papers!\n{CALL_EF:0x02}You WILL let{BR}me pass!\n{HERO_07}Well then, leave{BR}your women here!\n{CALL_EF:0x02}What!? Pig!!{BR}Draw your sword!{END}",
+      "vi": "Có công văn không?\n{CALL_EF:0x02}Chuyến đi đã thu xếp rồi.\n{HERO_07}Nhưng phải có công văn!\n{CALL_EF:0x02}Ngươi PHẢI cho qua!\n{HERO_07}Thế để lại hai người phụ nữ!\n{CALL_EF:0x02}Cái gì!? Đồ súc sinh!!\nRút gươm ra!{END}"
+    },
+    {
+      "addr": "$A0B7",
+      "len": 65,
+      "en": "Show me your{BR}papers!\n{CALL_EF:0x02}Stand aside<2C>\nOr pay with your{BR}blood!\n{HERO_07}We shall just see{BR}who pays!{END}",
+      "vi": "Đưa công văn ra!\n{CALL_EF:0x02}Tránh đường..\nKhông thì đổ máu!\n{HERO_07}Xem ai đổ máu!{END}"
+    },
+    {
+      "addr": "$A0F8",
+      "len": 131,
+      "en": "{OFF:0x9E}: You slew{BR}{OFF:0x20} and{BR}{OFF:0x21}<2C>?\nYou must be the{BR}revered Lord Guan?\n{OFF:0x02}: I am<2C>\n{OFF:0x9E}: Well, I'm{BR}an admirer.\nAllow me to buy{BR}you some wine at{BR}Zhenguo temple.\n{OFF:0x02}: A{BR}capital idea!{END}",
+      "vi": "{OFF:0x9E}: Ngài giết {OFF:0x20} và {OFF:0x21}..?\nHẳn là Quan Công lừng danh?\n{OFF:0x02}: Phải..\n{OFF:0x9E}: Ta ngưỡng mộ đã lâu.\nMời ngài uống rượu ở chùa Trấn Quốc.\n{OFF:0x02}: Ý hay lắm!{END}"
+    },
+    {
+      "addr": "$A17B",
+      "len": 40,
+      "en": "{OFF:0x9E}:{BR}Hey, relax!\nLet us drink a{BR}toast to your{BR}glory!{BR}{JMP:$57DA}",
+      "vi": "{OFF:0x9E}: Xin cứ tự nhiên!\nCạn chén mừng uy danh ngài!{BR}{JMP:$57DA}"
+    },
+    {
+      "addr": "$A1A3",
+      "len": 19,
+      "en": "Once more<2C> a{BR}long life!{END}",
+      "vi": "Thêm ly nữa.. chúc trường thọ!{END}"
+    },
+    {
+      "addr": "$A1B6",
+      "len": 32,
+      "en": "Har_har<2C>! Now,{BR}show me how a{BR}drunkard fights!{END}",
+      "vi": "Ha ha..! Xem kẻ say đánh đấm thế nào!{END}"
+    },
+    {
+      "addr": "$A1D6",
+      "len": 44,
+      "en": "{OFF:0x02}: Enough{BR}of this ruse!\n{OFF:0x9E}: Ha!{BR}Taste my blade!{END}",
+      "vi": "{OFF:0x02}: Đủ trò xảo trá rồi!\n{OFF:0x9E}: Hà! Nếm đao của ta!{END}"
+    },
+    {
+      "addr": "$A202",
+      "len": 18,
+      "en": "Pujing: Please{BR}rest<2C>{BR}{JMP:$2BA5}",
+      "vi": "Phổ Tịnh: Xin ngài nghỉ ngơi..{BR}{JMP:$2BA5}"
+    },
+    {
+      "addr": "$A214",
+      "len": 78,
+      "en": "Hu Ban: Enter and{BR}enjoy {OFF:0x9F}'s{BR}hospitality.\nGo have a rest at{BR}our inn.\n{OFF:0x02}: Thank{BR}you, Sir.\nHu Ban: Please{BR}follow me<2C>{END}",
+      "vi": "Hồ Ban: Mời vào nhận lòng hiếu khách của {OFF:0x9F}.\nHãy nghỉ tại quán trọ.\n{OFF:0x02}: Đa tạ.\nHồ Ban: Mời theo tôi..{END}"
+    },
+    {
+      "addr": "$A262",
+      "len": 21,
+      "en": "Hu Ban:{BR}You honor us!{BR}{OFF:0x9F} awaits<2C>{END}",
+      "vi": "Hồ Ban: Thật vinh hạnh! {OFF:0x9F} đang chờ..{END}"
+    },
+    {
+      "addr": "$A277",
+      "len": 98,
+      "en": "Hu Ban: Oh, a{BR}letter from my{BR}father?\nTo think, I was{BR}about to immolate{BR}a decent man!\nCome hither<2C> I'll{BR}open the gates.\nThe fire will be{BR}a diversion. Go{BR}quickly!{END}",
+      "vi": "Hồ Ban: Thư phụ thân sao?\nSuýt nữa ta đã thiêu chết người ngay!\nLại đây.. tôi mở cổng thành.\nLửa sẽ đánh lạc hướng. Đi mau!{END}"
+    },
+    {
+      "addr": "$A2D9",
+      "len": 38,
+      "en": "The gates are{BR}open.\nThe fire will cover{BR}your escape<2C> Go!{END}",
+      "vi": "Cổng đã mở.\nLửa sẽ che đường thoát thân.. Đi mau!{END}"
+    },
+    {
+      "addr": "$A2FF",
+      "len": 30,
+      "en": "Ambushed with{BR}fire!\nFlames engulf you!{END}",
+      "vi": "Bị hỏa công phục kích!\nLửa bủa vây khắp nơi!{END}"
+    },
+    {
+      "addr": "$A31D",
+      "len": 20,
+      "en": "Fill them with{BR}arrows!{END}",
+      "vi": "Bắn tên như mưa!{END}"
+    },
+    {
+      "addr": "$A331",
+      "len": 72,
+      "en": "Halt!{BR}Who goes there?\n{CALL_EF:0x02}I am {OFF:0x02}.\nI will be crossing{BR}the river here.\n{CALL_EE:0xA0}No, you will die{BR}here instead!{END}",
+      "vi": "Dừng lại! Ai đó?\n{CALL_EF:0x02}Ta là {OFF:0x02}, muốn qua sông.\n{CALL_EE:0xA0}Không, ngươi phải chết tại đây!{END}"
+    },
+    {
+      "addr": "$A379",
+      "len": 42,
+      "en": "No escape,{BR}{OFF:0x02}!\nYou've murdered{BR}{OFF:0xA0}.\nI will bring you{BR}to justice!{END}",
+      "vi": "Hết đường trốn, {OFF:0x02}!\nNgươi đã giết {OFF:0xA0}.\nTa sẽ bắt ngươi đền tội!{END}"
+    },
+    {
+      "addr": "$A3A3",
+      "len": 45,
+      "en": "Fresh troops{BR}arrived<2C>\nSoldier: Wait!\nLord Cao granted{BR}{OFF:0x02} safe{BR}passage.{END}",
+      "vi": "Viện binh tới..\nLính: Khoan! Tào công đã lệnh cho {OFF:0x02} qua ải.{END}"
+    },
+    {
+      "addr": "$A3D0",
+      "len": 15,
+      "en": "Ha! I didn't{BR}hear that!{END}",
+      "vi": "Hà! Ta không nghe thấy!{END}"
+    },
+    {
+      "addr": "$A3DF",
+      "len": 63,
+      "en": "{OFF:0xAB}{BR}arrived<2C>\n{CALL_EE:0xAB}Stop!\n{OFF:0x87} ordered{BR}safe conduct for{BR}{OFF:0x02}.\nLet him pass!\n{CALL_EE:0x88}So be it<2C><2C><2C><2C>{END}",
+      "vi": "{OFF:0xAB} tới..\n{CALL_EE:0xAB}Dừng tay!\n{OFF:0x87} lệnh cho {OFF:0x02} qua an toàn.\nĐể ngài ấy đi!\n{CALL_EE:0x88}Thôi được...{END}"
+    },
+    {
+      "addr": "$A41E",
+      "len": 33,
+      "en": "Give my regards{BR}to Lord Cao.\nFarewell.{BR}{JMP:$2BE8}",
+      "vi": "Gửi lời hỏi thăm Tào công.\nCáo từ.{BR}{JMP:$2BE8}"
+    },
+    {
+      "addr": "$A43F",
+      "len": 27,
+      "en": "This region is{BR}plagued with{BR}bandits!{END}",
+      "vi": "Vùng này giặc cướp hoành hành!{END}"
+    },
+    {
+      "addr": "$A45A",
+      "len": 16,
+      "en": "Be on the{BR}lookout!{END}",
+      "vi": "Hãy đề cao cảnh giác!{END}"
+    },
+    {
+      "addr": "$A46A",
+      "len": 27,
+      "en": "{OFF:0x0C} is{BR}hiding in his{BR}northern camp.{END}",
+      "vi": "{OFF:0x0C} trốn ở trại phía bắc.{END}"
+    },
+    {
+      "addr": "$A485",
+      "len": 22,
+      "en": "Please settle{BR}these marauders!{END}",
+      "vi": "Xin dẹp tan lũ cướp này!{END}"
+    },
+    {
+      "addr": "$A49B",
+      "len": 43,
+      "en": "East, in Qingzhou,{BR}some ruffian has{BR}seized the city!{END}",
+      "vi": "Phía đông, ở Thanh Châu, có tên đầu lĩnh chiếm thành!{END}"
+    },
+    {
+      "addr": "$A4C6",
+      "len": 35,
+      "en": "Who dares to{BR}enter my citadel?\nHo! What bravery!{END}",
+      "vi": "Kẻ nào dám xông vào trại ta?\nHừ! Gan lớn đấy!{END}"
+    },
+    {
+      "addr": "$A4E9",
+      "len": 124,
+      "en": "Power, too!\nPlease, warrior<2C>\nTell me your name!\n{CALL_EF:0x02}I am {OFF:0x02}.\n{CALL_EE:0x0C}The slayer of{BR}{OFF:0x21}<2C>\nAnd {OFF:0x20}!?\nI'm humbled.\nLord Guan, please<2C>{BR}Allow this bandit{BR}to serve you.\nWill you take me?{BR}{JMP:$5814}",
+      "vi": "Võ nghệ cũng cao cường!\nTráng sĩ..\nXin hỏi quý danh?\n{CALL_EF:0x02}Ta là {OFF:0x02}.\n{CALL_EE:0x0C}Người chém {OFF:0x21}..\nVà {OFF:0x20} sao!?\nMạt tướng xin bái phục.\nQuan công..\nXin nhận kẻ thảo khấu này theo hầu ngài?{BR}{JMP:$5814}"
+    },
+    {
+      "addr": "$A535",
+      "len": 48,
+      "en": "Lord Guan, please<2C>{BR}Allow this bandit{BR}to serve you.\nWill you take me?{BR}{JMP:$5814}",
+      "vi": "Quan công..\nXin nhận kẻ thảo khấu này theo hầu ngài?{BR}{JMP:$5814}"
+    },
+    {
+      "addr": "$A565",
+      "len": 7,
+      "en": "Superb!{END}",
+      "vi": "Tuyệt vời!{END}"
+    },
+    {
+      "addr": "$A56C",
+      "len": 5,
+      "en": "Oh<2C><2C><2C><2C>{END}",
+      "vi": "Than ôi..{END}"
+    },
+    {
+      "addr": "$A571",
+      "len": 17,
+      "en": "You honor us,{BR}Lord Guan.{END}",
+      "vi": "Thật vinh hạnh, thưa Quan công.{END}"
+    },
+    {
+      "addr": "$A582",
+      "len": 12,
+      "en": "Please forgive us.{END}",
+      "vi": "Xin ngài thứ lỗi.{END}"
+    },
+    {
+      "addr": "$A58E",
+      "len": 17,
+      "en": "Let us make{BR}amends.{END}",
+      "vi": "Xin cho chuộc lỗi.{END}"
+    },
+    {
+      "addr": "$A59F",
+      "len": 17,
+      "en": "Is our leader{BR}well?{END}",
+      "vi": "Đại ca vẫn khỏe chứ?{END}"
+    },
+    {
+      "addr": "$A5B0",
+      "len": 157,
+      "en": "So, my treacherous{BR}brother appears!\n{CALL_EF:0x02}But<2C><2C><2C><2C>\nLet me explain!\n{CALL_EE:0x03}What!?\nDo you think I'm{BR}an idiot?\n{CALL_EF:0x02}But what about{BR}our oath?\n{CALL_EE:0x03}Hmmph!\nWell, prove your{BR}fidelity, then!\nDeal with this{BR}usurper!\n{CALL_EF:0x02}Okay, stand{BR}aside!{BR}{JMP:$586A}",
+      "vi": "Tên huynh trưởng phản bội mò tới rồi!\n{CALL_EF:0x02}Khoan...\nĐể ta giải thích!\n{CALL_EE:0x03}Cái gì!?\nTưởng đệ ngu sao?\n{CALL_EF:0x02}Còn lời thề của ta?\n{CALL_EE:0x03}Hừ!\nThế chứng minh lòng trung đi!\nChém tên phản tặc kia xem!\n{CALL_EF:0x02}Được, tránh ra!{BR}{JMP:$586A}"
+    },
+    {
+      "addr": "$A60C",
+      "len": 65,
+      "en": "Well, prove your{BR}fidelity, then!\nDeal with this{BR}usurper!\n{CALL_EF:0x02}Okay, stand{BR}aside!{BR}{JMP:$586A}",
+      "vi": "Thế chứng minh lòng trung đi!\nChém tên phản tặc kia xem!\n{CALL_EF:0x02}Được, tránh ra!{BR}{JMP:$586A}"
+    },
+    {
+      "addr": "$A64D",
+      "len": 43,
+      "en": "{OFF:0xF8}: Ah<2C>{BR}the infamous{BR}{OFF:0x02}!\nI shall avenge{BR}my nephew,{BR}{OFF:0xA0}.{BR}{JMP:$5875}",
+      "vi": "{OFF:0xF8}: À..\ntên {OFF:0x02} khét tiếng!\nTa sẽ báo thù cho cháu {OFF:0xA0}.{BR}{JMP:$5875}"
+    },
+    {
+      "addr": "$A678",
+      "len": 75,
+      "en": "{OFF:0x03}:{BR}Forgive me, my{BR}brother!\nOh! I see that{BR}{OFF:0x01}'s wives{BR}are safe, too.\nSo, will you take{BR}this oaf back?{BR}{JMP:$588E}",
+      "vi": "{OFF:0x03}: Xin nhị ca thứ lỗi!\nÀ! Hai tẩu của {OFF:0x01} cũng an toàn cả.\nThế ca tha cho thằng ngốc này chứ?{BR}{JMP:$588E}"
+    },
+    {
+      "addr": "$A6A9",
+      "len": 26,
+      "en": "So, will you take{BR}this oaf back?{BR}{JMP:$588E}",
+      "vi": "Thế ca tha cho thằng ngốc này chứ?{BR}{JMP:$588E}"
+    },
+    {
+      "addr": "$A6C3",
+      "len": 19,
+      "en": "I will not doubt{BR}you again!{END}",
+      "vi": "Đệ không nghi ngờ ca nữa!{END}"
+    },
+    {
+      "addr": "$A6D6",
+      "len": 25,
+      "en": "Please forgive my{BR}flawed judgment!{END}",
+      "vi": "Xin thứ lỗi cho sự hồ đồ!{END}"
+    },
+    {
+      "addr": "$A6EF",
+      "len": 30,
+      "en": "Now is the time{BR}to stand before{BR}Han's enemies!{END}",
+      "vi": "Giờ là lúc đối đầu kẻ thù nhà Hán!{END}"
+    },
+    {
+      "addr": "$A70D",
+      "len": 50,
+      "en": "We shall recruit{BR}new soldiers<2C>\nThen, go forth{BR}and save the{BR}Han Dynasty!{END}",
+      "vi": "Ta sẽ chiêu mộ thêm quân..\nRồi tiến đánh cứu Hán Triều!{END}"
+    },
+    {
+      "addr": "$A73F",
+      "len": 34,
+      "en": "We must wage war{BR}using our own{BR}resources.{END}",
+      "vi": "Ta phải tự lực gây dựng đại nghiệp.{END}"
+    },
+    {
+      "addr": "$A761",
+      "len": 29,
+      "en": "Guan Ding: Oh,{BR}Lord, please quell{BR}the bandits!{END}",
+      "vi": "Quan Định: Xin ngài dẹp bọn thảo khấu!{END}"
+    },
+    {
+      "addr": "$A77E",
+      "len": 93,
+      "en": "Guan Ding: Thank{BR}you for crushing{BR}the bandits!\nIt's dangerous for{BR}you to go straight{BR}to {OFF:0x01}.\nLet {OFF:0x09}, my{BR}son, take a note.{BR}{JMP:$58BE}",
+      "vi": "Quan Định: Đa tạ ngài dẹp giặc!\nTới thẳng chỗ {OFF:0x01} rất nguy hiểm.\nĐể {OFF:0x09}, con lão, đưa tin giúp ngài.{BR}{JMP:$58BE}"
+    },
+    {
+      "addr": "$A7DB",
+      "len": 29,
+      "en": "Meanwhile, {OFF:0x01}{BR}ponders the fate{BR}of his brothers<2C><2C>{END}",
+      "vi": "Trong lúc đó, {OFF:0x01} vẫn trăn trở về hai em..{END}"
+    },
+    {
+      "addr": "$A7F8",
+      "len": 126,
+      "en": "{OFF:0x09}: I bear{BR}news from your{BR}brothers, {OFF:0x01}.\n{OFF:0x01} read{BR}{OFF:0x02}'s letter.\n{OFF:0x01}: Hmmm<2C><2C><2C><2C>{BR}Yuan Shao may{BR}feel betrayed<2C>\nBut I must take my{BR}leave and join my{BR}brothers.\n{OFF:0x09}: Allow{BR}me to accompany{BR}you, Sire.\n{OFF:0x09} joined.{END}",
+      "vi": "{OFF:0x09}: Tiểu nhân mang tin hai vị tướng về cho {OFF:0x01}.\n{OFF:0x01} đọc thư {OFF:0x02}.\n{OFF:0x01}: Hừm...\nViên Thiệu có thể giận..\nNhưng ta phải về với hai em.\n{OFF:0x09}: Xin cho tiểu nhân đi theo.\n{OFF:0x09} gia nhập.{END}"
+    },
+    {
+      "addr": "$A876",
+      "len": 18,
+      "en": "Where are you{BR}going, {OFF:0x01}?{END}",
+      "vi": "Ngài đi đâu vậy, {OFF:0x01}?{END}"
+    },
+    {
+      "addr": "$A888",
+      "len": 141,
+      "en": "Yuan Shao: Yes,{BR}{OFF:0x01}?\n{OFF:0x01}: To stop{BR}{OFF:0x87}, we need{BR}more allies.\nMay I suggest my{BR}kinsman, Liu Biao,{BR}of Jingzhou?\nYuan Shao: Why,{BR}yes! A fine idea!\n{OFF:0x01}: Thank{BR}you, Sire.\nYuan Shao: Speak{BR}to Liu Biao on{BR}my behalf.{BR}{JMP:$5930}",
+      "vi": "Viên Thiệu: Sao thế, {OFF:0x01}?\n{OFF:0x01}: Muốn chặn {OFF:0x87}, ta cần thêm đồng minh.\nThần tiến cử tông thất Lưu Biểu ở Kinh Châu.\nViên Thiệu: Phải lắm! Ý hay!\n{OFF:0x01}: Đa tạ.\nViên Thiệu: Thay ta thuyết phục Lưu Biểu đi.{BR}{JMP:$5930}"
+    },
+    {
+      "addr": "$A915",
+      "len": 13,
+      "en": "You may pass.{BR}{JMP:$2AC1}",
+      "vi": "Ngài qua đi.{BR}{JMP:$2AC1}"
+    },
+    {
+      "addr": "$A922",
+      "len": 20,
+      "en": "Your brothers are{BR}waiting upstairs.{END}",
+      "vi": "Hai em ngài đang đợi trên lầu.{END}"
+    },
+    {
+      "addr": "$A936",
+      "len": 40,
+      "en": "{OFF:0x03}: Huh!?{BR}My brother!\nDo you still want{BR}this brute?{BR}{JMP:$5965}",
+      "vi": "{OFF:0x03}: Hả!? Đại ca!\nCa vẫn cần tên thô lỗ này chứ?{BR}{JMP:$5965}"
+    },
+    {
+      "addr": "$A95E",
+      "len": 12,
+      "en": "But you need me!{END}",
+      "vi": "Nhưng ca vẫn cần đệ!{END}"
+    },
+    {
+      "addr": "$A96A",
+      "len": 7,
+      "en": "Thank you!{END}",
+      "vi": "Đa tạ!{END}"
+    },
+    {
+      "addr": "$A971",
+      "len": 58,
+      "en": "{OFF:0x02}: Honored{BR}brother, we are{BR}reunited!\nThe time has come{BR}to bring {OFF:0x87}{BR}to justice!{BR}{JMP:$5935}",
+      "vi": "{OFF:0x02}: Đại ca, huynh đệ ta trùng phùng rồi!\nĐã đến lúc trị tội {OFF:0x87}!{BR}{JMP:$5935}"
+    },
+    {
+      "addr": "$A9AB",
+      "len": 18,
+      "en": "But {OFF:0x87} must{BR}be stopped!{END}",
+      "vi": "Phải chặn đứng {OFF:0x87}!{END}"
+    },
+    {
+      "addr": "$A9BD",
+      "len": 7,
+      "en": "Thank you!{END}",
+      "vi": "Đa tạ!{END}"
+    },
+    {
+      "addr": "$A9C4",
+      "len": 70,
+      "en": "Please look after{BR}my son, {OFF:0x09}.\n{OFF:0x01}:{BR}Of course!\nYou have no son,{BR}{OFF:0x02}. Will you{BR}adopt him?{BR}{JMP:$2CB7}",
+      "vi": "Xin chăm sóc con lão, {OFF:0x09}.\n{OFF:0x01}: Tất nhiên!\nHiền đệ chưa có con, {OFF:0x02}. Nhận nó làm nghĩa tử nhé?{BR}{JMP:$2CB7}"
+    },
+    {
+      "addr": "$AA0A",
+      "len": 4,
+      "en": "Please?{END}",
+      "vi": "Xin nhận nó đi mà?{END}"
+    },
+    {
+      "addr": "$AA0E",
+      "len": 76,
+      "en": "{OFF:0x02}: Okay<2C>\n{OFF:0x02} adopted{BR}{OFF:0x09}.\nAttack went up 10.\nTP went up 10.\nGuan Ding: Please{BR}stay here tonight.{BR}{JMP:$2CC9}",
+      "vi": "{OFF:0x02}: Được..\n{OFF:0x02} nhận {OFF:0x09} làm con nuôi.\nSức công tăng 10.\nĐiểm kế tăng 10.\nQuan Định: Mời nghỉ lại đêm nay.{BR}{JMP:$2CC9}"
+    },
+    {
+      "addr": "$AA5A",
+      "len": 14,
+      "en": "Is my son helping?{END}",
+      "vi": "Con trai lão có giúp được gì không?{END}"
+    },
+    {
+      "addr": "$AA68",
+      "len": 44,
+      "en": "I am {OFF:0x0B}.\nI heard {OFF:0x03}{BR}was in Qingzhou.\nMay I join?{BR}{JMP:$58A6}",
+      "vi": "Ta là {OFF:0x0B}.\nNghe {OFF:0x03} ở Thanh Châu.\nXin cho gia nhập?{BR}{JMP:$58A6}"
+    },
+    {
+      "addr": "$AA94",
+      "len": 7,
+      "en": "Please reconsider!{END}",
+      "vi": "Xin nghĩ lại!{END}"
+    },
+    {
+      "addr": "$AA9B",
+      "len": 16,
+      "en": "May we enjoy{BR}success!{END}",
+      "vi": "Chúc đại nghiệp thành công!{END}"
+    },
+    {
+      "addr": "$AAAB",
+      "len": 43,
+      "en": "Halt, {OFF:0x01}!\nI will not allow{BR}you to rendezvous{BR}with {OFF:0x02}!{END}",
+      "vi": "Dừng lại, {OFF:0x01}!\nTa không để ngươi gặp {OFF:0x02} đâu!{END}"
+    },
+    {
+      "addr": "$AAD6",
+      "len": 69,
+      "en": "{OFF:0x01}, here is{BR}where you die!\nI found you on{BR}the field. Feel{BR}better now?\n{OFF:0x03} and{BR}{OFF:0x02} are{BR}waiting upstairs.{END}",
+      "vi": "{OFF:0x01}, hôm nay ngươi chết chắc!\nTa tìm ra ngươi rồi. Thấy sao hả?\n{OFF:0x03} và {OFF:0x02} đang đợi trên lầu.{END}"
+    },
+    {
+      "addr": "$AB1B",
+      "len": 16,
+      "en": "Watch out for{BR}{OFF:0x1F}!{END}",
+      "vi": "Coi chừng {OFF:0x1F}!{END}"
+    },
+    {
+      "addr": "$AB2B",
+      "len": 139,
+      "en": "Time is changing{BR}the balance of{BR}power.\nResistance to{BR}{OFF:0x87} continues<2C>\nBut Lord Cao keeps{BR}expanding his{BR}territory.\nFirst, he overran{BR}Yuan Shao, in the{BR}north.\nThen, he struck{BR}out in two new{BR}directions<2C>{BR}{JMP:$4823}",
+      "vi": "Thời thế dần đổi thay.\nKháng cự chống {OFF:0x87} vẫn tiếp diễn..\nNhưng Tào công không ngừng mở cõi.\nĐầu tiên ông phá Viên Thiệu ở phương bắc.\nRồi chia quân tiến đánh hai hướng mới..{BR}{JMP:$4823}"
+    },
+    {
+      "addr": "$ABB6",
+      "len": 91,
+      "en": "{OFF:0x87} covets the{BR}southern domain of{BR}Sun Quan.\nAnd also<2C>{BR}Liu Biao's fiefdom{BR}of Jingzhou.\nHowever, another{BR}contender appears<2C>{BR}{OFF:0x01}<2C><2C><2C><2C>{END}",
+      "vi": "{OFF:0x87} dòm ngó Giang Đông của Tôn Quyền.\nLại.. thèm thuồng Kinh Châu của Lưu Biểu.\nTuy nhiên, một anh hùng khác nổi lên..\n{OFF:0x01}...{END}"
+    },
+    {
+      "addr": "$AC11",
+      "len": 160,
+      "en": "Lord! A rebellion{BR}has broken out in{BR}Xiakou!\nWe must suppress{BR}it before it{BR}spreads!\nLiu Biao: Oh<2C><2C><2C><2C>{BR}if only I were not{BR}so ill<2C><2C>\n{OFF:0x01}: My Lord,{BR}allow me to pursue{BR}these rebels.\nLiu Biao: Thank{BR}you, {OFF:0x01}!\nPlease defend{BR}Jingzhou<2C><2C>{BR}and the Han!{END}",
+      "vi": "Bẩm chúa công! Hạ Khẩu nổi loạn rồi!\nPhải dẹp yên trước khi lan rộng!\nLưu Biểu: Than ôi... giá ta không ốm nặng thế này..\n{OFF:0x01}: Xin để đệ đi dẹp loạn.\nLưu Biểu: Đa tạ, {OFF:0x01}!\nHãy bảo vệ Kinh Châu.. và Hán Triều!{END}"
+    },
+    {
+      "addr": "$ACB1",
+      "len": 10,
+      "en": "Please help us!{END}",
+      "vi": "Xin cứu chúng tôi!{END}"
+    },
+    {
+      "addr": "$ACBB",
+      "len": 33,
+      "en": "Liu Biao:{BR}My hopes ride with{BR}you<2C><2C> <2E>cough<2F>{END}",
+      "vi": "Lưu Biểu: Hy vọng của ta đặt nơi đệ.. khụ khụ..{END}"
+    },
+    {
+      "addr": "$ACDC",
+      "len": 152,
+      "en": "Liu Biao: You{BR}have performed{BR}well!\nPlease attend to{BR}Xinye castle, in{BR}the north.\nAccept it with<2C>{BR}my gratitude<2C> uh<2C><2C>\nIt's small now<2C><2C>{BR}Make it into a{BR}great castle!\n{OFF:0x01}:{BR}Thank you,{BR}my lord.\nI'll try to make{BR}Xinye a fine{BR}castle.{BR}{JMP:$2D1D}",
+      "vi": "Lưu Biểu: Đệ làm rất tốt!\nHãy trấn giữ thành Tân Dã ở phía bắc.\nNhận lấy như lòng cảm kích của ta.. ừm..\nGiờ nó còn nhỏ..\nHãy biến nó thành tòa thành lớn!\n{OFF:0x01}: Đa tạ.\nĐệ sẽ xây dựng Tân Dã hưng thịnh.{BR}{JMP:$2D1D}"
+    },
+    {
+      "addr": "$AD74",
+      "len": 15,
+      "en": "Liu Biao:{BR}I have faith!{END}",
+      "vi": "Lưu Biểu: Ta tin vào đệ!{END}"
+    },
+    {
+      "addr": "$AD83",
+      "len": 10,
+      "en": "Welcome to{BR}Jingzhou.{END}",
+      "vi": "Chào mừng tới Kinh Châu.{END}"
+    },
+    {
+      "addr": "$AD8D",
+      "len": 33,
+      "en": "Our citizens are{BR}strong, but we{BR}need more troops.{END}",
+      "vi": "Dân ta khỏe mạnh, nhưng cần thêm binh lực.{END}"
+    },
+    {
+      "addr": "$ADAE",
+      "len": 93,
+      "en": "Liu Biao has two{BR}sons, {OFF:0x2D} and{BR}Liu Zong.\nHowever, {OFF:0x2D}{BR}lacks experience<2C>\nAnd Liu Zong is{BR}too young.\nWhat will become{BR}of Jingzhou if{BR}Liu Biao dies?{END}",
+      "vi": "Lưu Biểu có hai con: {OFF:0x2D} và Lưu Tông.\nNhưng {OFF:0x2D} thiếu kinh nghiệm..\nLưu Tông lại quá nhỏ.\nKinh Châu sẽ ra sao nếu Lưu Biểu mất?{END}"
+    },
+    {
+      "addr": "$AE0B",
+      "len": 23,
+      "en": "The succession is{BR}still in question.{END}",
+      "vi": "Chuyện kế vị vẫn chưa ngã ngũ.{END}"
+    },
+    {
+      "addr": "$AE22",
+      "len": 26,
+      "en": "Liu Biao's health{BR}worsens daily.{END}",
+      "vi": "Bệnh Lưu Biểu ngày càng nặng.{END}"
+    },
+    {
+      "addr": "$AE3C",
+      "len": 90,
+      "en": "Sunzi's Art of War{BR}lists 5 traits of{BR}a great general<2C>\nForemost is{BR}tactical acumen.\nIt seems you have{BR}no true tactician.{END}",
+      "vi": "Binh pháp Tôn Tử nêu 5 đức của danh tướng..\nĐứng đầu là trí mưu.\nXem ra ngài chưa có quân sư thực thụ.{END}"
+    },
+    {
+      "addr": "$AE96",
+      "len": 35,
+      "en": "{OFF:0xF2}: Hmmm<2C>\nWhat an honor to{BR}fight Jingzhou's{BR}soldiers!{END}",
+      "vi": "{OFF:0xF2}: Hừm..\nHân hạnh được đấu với quân Kinh Châu!{END}"
+    },
+    {
+      "addr": "$AEB9",
+      "len": 41,
+      "en": "I'm a traveler<2C>\nI've heard that a{BR}Sleeping Dragon{BR}lives near here.{END}",
+      "vi": "Ta là khách lữ hành..\nNghe nói gần đây có Ngọa Long ẩn cư.{END}"
+    },
+    {
+      "addr": "$AEE2",
+      "len": 61,
+      "en": "Try the Heng Fang{BR}tactic<2C>\nAttack and defense{BR}will increase, but{BR}speed will go down.{END}",
+      "vi": "Hãy thử trận Hoành Phương..\nCông và thủ tăng, nhưng tốc độ giảm.{END}"
+    },
+    {
+      "addr": "$AF1F",
+      "len": 42,
+      "en": "The other villages{BR}are still occupied.\nPlease expel the{BR}insurgents!{END}",
+      "vi": "Các làng khác vẫn bị chiếm.\nXin hãy đuổi bọn phiến quân!{END}"
+    },
+    {
+      "addr": "$AF49",
+      "len": 20,
+      "en": "{OFF:0xF3}:{BR}They're here<2C>{BR}Attack!!{END}",
+      "vi": "{OFF:0xF3}: Chúng tới..\nĐánh!!{END}"
+    },
+    {
+      "addr": "$AF5D",
+      "len": 27,
+      "en": "The east village{BR}needs liberating,{BR}too.{END}",
+      "vi": "Làng phía đông cũng cần giải cứu.{END}"
+    },
+    {
+      "addr": "$AF78",
+      "len": 24,
+      "en": "Oh, they nabbed{BR}our women!{END}",
+      "vi": "Chúng bắt hết phụ nữ rồi!{END}"
+    },
+    {
+      "addr": "$AF90",
+      "len": 20,
+      "en": "Hmmm<2C><2C> all but{BR}my wife!{END}",
+      "vi": "Hừm.. bắt hết trừ vợ ta!{END}"
+    },
+    {
+      "addr": "$AFA4",
+      "len": 15,
+      "en": "Oh no!{BR}Heeelp!{END}",
+      "vi": "Chết rồi!\nCứu với!{END}"
+    },
+    {
+      "addr": "$AFB3",
+      "len": 19,
+      "en": "{OFF:0xF4}: W_who!?{BR}ah<2C> attack!{END}",
+      "vi": "{OFF:0xF4}: A.. ai!?\nÁ, đánh!{END}"
+    },
+    {
+      "addr": "$AFC6",
+      "len": 27,
+      "en": "You are strong,{BR}but {OFF:0x43} is{BR}even stronger.{END}",
+      "vi": "Ngươi khá lắm, nhưng {OFF:0x43} mạnh hơn nhiều.{END}"
+    },
+    {
+      "addr": "$AFE1",
+      "len": 69,
+      "en": "Thanks, my lord!{BR}By the way<2C>\nThe Longzhong{BR}estate lies north{BR}of town.\nYou should visit{BR}there sometime.{END}",
+      "vi": "Đa tạ chúa công!\nNhân tiện..\nTrang viên Long Trung ở phía bắc.\nCó dịp ngài nên ghé thăm.{END}"
+    },
+    {
+      "addr": "$B026",
+      "len": 60,
+      "en": "Thank you for{BR}crushing the{BR}rebellion!\nLiu Biao sent word{BR}to return to the{BR}castle right away!{END}",
+      "vi": "Đa tạ đã dẹp loạn!\nLưu Biểu truyền tin gọi ngài hồi thành gấp!{END}"
+    },
+    {
+      "addr": "$B062",
+      "len": 52,
+      "en": "{OFF:0x2D}: Oh, Lord!{BR}Liu Biao has{BR}become critical.\nPlease return to{BR}Jingzhou at once!{END}",
+      "vi": "{OFF:0x2D}: Thưa thúc phụ! Lưu Biểu nguy kịch rồi.\nMau về Kinh Châu ngay!{END}"
+    },
+    {
+      "addr": "$B082",
+      "len": 20,
+      "en": "Please return to{BR}Jingzhou at once!{END}",
+      "vi": "Mau về Kinh Châu ngay!{END}"
+    },
+    {
+      "addr": "$B096",
+      "len": 12,
+      "en": "This is Xinye{BR}Castle.{END}",
+      "vi": "Đây là thành Tân Dã.{END}"
+    },
+    {
+      "addr": "$B0A2",
+      "len": 53,
+      "en": "We're small now,{BR}but hope to grow{BR}as big as Luoyang.\nSo, let me work!{END}",
+      "vi": "Thành còn nhỏ, nhưng mong sẽ lớn như Lạc Dương.\nĐể ta làm việc!{END}"
+    },
+    {
+      "addr": "$B0D7",
+      "len": 34,
+      "en": "Want some advice?\nDo not awaken the{BR}Sleeping Dragon.{END}",
+      "vi": "Muốn nghe lời khuyên không?\nĐừng đánh thức Ngọa Long.{END}"
+    },
+    {
+      "addr": "$B0F9",
+      "len": 21,
+      "en": "I'm building an{BR}Armory.{END}",
+      "vi": "Ta đang xây kho binh khí.{END}"
+    },
+    {
+      "addr": "$B10E",
+      "len": 15,
+      "en": "Watch us grow!{END}",
+      "vi": "Xem bọn ta phát triển!{END}"
+    },
+    {
+      "addr": "$B11D",
+      "len": 22,
+      "en": "We'll build you a{BR}fine castle.{END}",
+      "vi": "Sẽ xây cho ngài thành quách vững chãi.{END}"
+    },
+    {
+      "addr": "$B133",
+      "len": 76,
+      "en": "Liu Biao: Thank<2C>{BR}you for<2C> coming<2C>\nNot much time<2C>{BR}{OFF:0x2D}<2C> must{BR}reign<2C>\nBut be wary of{BR}{OFF:0x28}!\nMust rest now<2C>{END}",
+      "vi": "Lưu Biểu: Cảm ơn.. đã tới..\nKhông còn nhiều thời gian..\n{OFF:0x2D}.. phải kế vị..\nHãy coi chừng {OFF:0x28}!\nTa phải nghỉ..{END}"
+    },
+    {
+      "addr": "$B17F",
+      "len": 15,
+      "en": "Liu Biao: Uhh<2C>{BR}uhh<2C><2C>{END}",
+      "vi": "Lưu Biểu: Hự.. khụ..{END}"
+    },
+    {
+      "addr": "$B18E",
+      "len": 10,
+      "en": "{OFF:0x28}: Damn!{END}",
+      "vi": "{OFF:0x28}: Chết tiệt!{END}"
+    },
+    {
+      "addr": "$B198",
+      "len": 152,
+      "en": "{OFF:0x0D}: Your life{BR}is in peril.\n{OFF:0x28} plots an{BR}assassination of{BR}{OFF:0x2D}, too.\nHe wants to place{BR}Liu Zong on the{BR}throne.\nThere's a hidden{BR}path to the left<2C>{BR}Try to escape!\nThen, go west, to{BR}that estate across{BR}the bridge.{END}",
+      "vi": "{OFF:0x0D}: Tính mạng ngài gặp nguy.\n{OFF:0x28} mưu sát hại cả {OFF:0x2D}.\nHắn muốn đưa Lưu Tông lên ngôi.\nCó lối bí mật bên trái..\nTìm đường thoát thân!\nRồi đi hướng tây, tới trang viên qua cầu.{END}"
+    },
+    {
+      "addr": "$B1E9",
+      "len": 71,
+      "en": "There's a hidden{BR}path to the left<2C>{BR}Try to escape!\nThen, go west, to{BR}that estate across{BR}the bridge.{END}",
+      "vi": "Có lối bí mật bên trái..\nTìm đường thoát thân!\nRồi đi hướng tây, tới trang viên qua cầu.{END}"
+    },
+    {
+      "addr": "$B230",
+      "len": 135,
+      "en": "Sima Hui:{BR}Welcome, {OFF:0x01}.\nHmmm<2C> so, you feel{BR}threatened by{BR}{OFF:0x28}?\n{OFF:0x01}: Aye!\nSima Hui: I see{BR}you have some{BR}fine generals<2C>\nBut you lack a{BR}true tactician.\n{OFF:0x01}: Yes, we{BR}need advanced{BR}skills. But who?{BR}{JMP:$5995}",
+      "vi": "Tư Mã Huy: Chào {OFF:0x01}.\nHừm.. ngài bị {OFF:0x28} uy hiếp?\n{OFF:0x01}: Vâng!\nTư Mã Huy: Ngài có nhiều tướng giỏi..\nNhưng thiếu một bậc quân sư.\n{OFF:0x01}: Đúng, thần cần cao nhân. Nhưng tìm ai?{BR}{JMP:$5995}"
+    },
+    {
+      "addr": "$B2B7",
+      "len": 144,
+      "en": "Sima Hui: The{BR}Sleeping Dragon{BR}and Young Phoenix<2C>\nWith their help<2C>\nYou might even{BR}conquer all of{BR}China!\n{OFF:0x01}: Yes,{BR}but where do I{BR}find such men!?\nSima Hui: Relax.{BR}Rest a while<2C><2C>{BR}We'll talk later.\n{OFF:0x01}: Okay.{BR}{JMP:$599E}",
+      "vi": "Tư Mã Huy: Ngọa Long và Phượng Sồ..\nCó họ giúp sức..\nNgài có thể bình định thiên hạ!\n{OFF:0x01}: Nhưng tìm họ ở đâu!?\nTư Mã Huy: Bình tĩnh. Nghỉ lát đã..\nTa nói sau.\n{OFF:0x01}: Vâng.{BR}{JMP:$599E}"
+    },
+    {
+      "addr": "$B347",
+      "len": 135,
+      "en": "Later that night,{BR}someone else{BR}dropped by<2C><2C><2C><2C>\nSima Hui: Ah,{BR}{OFF:0x08}, what{BR}brings you here?\n{OFF:0x08}:{BR}Bad tidings<2C>\nI have scoured{BR}the countryside{BR}for a savior.\nBut the world is{BR}filled with evil.{BR}{JMP:$59A9}",
+      "vi": "Đêm khuya hôm ấy, có người ghé thăm...\nTư Mã Huy: À, {OFF:0x08}, sao lại tới đây?\n{OFF:0x08}: Tin xấu cả..\nTa đi khắp nơi tìm minh chủ.\nNhưng thế gian đầy rẫy gian tà.{BR}{JMP:$59A9}"
+    },
+    {
+      "addr": "$B3CE",
+      "len": 128,
+      "en": "Sima Hui: In these{BR}troubled times<2C>\nYou should seek{BR}your own counsel.\n{OFF:0x08}:{BR}Sage advice,{BR}I suppose<2C><2C>\nSima Hui: Just{BR}keep searching!\n{OFF:0x01}: Hmmm<2C>{BR}Could that be<2C><2C>?\nI'll ask tomorrow.{END}",
+      "vi": "Tư Mã Huy: Thời buổi nhiễu nhương..\nNgươi hãy tự mình suy xét.\n{OFF:0x08}: Lời khuyên sâu sắc..\nTư Mã Huy: Cứ tìm tiếp đi!\n{OFF:0x01}: Hừm.. Phải chăng là..?\nMai ta sẽ hỏi.{END}"
+    },
+    {
+      "addr": "$B44E",
+      "len": 107,
+      "en": "{OFF:0x01}: May I{BR}ask who visited{BR}last night?\nSima Hui: That was{BR}{OFF:0x08}, the{BR}Sleeping Dragon.\n{OFF:0x01}: Oh!{BR}I must meet him!\nSima Hui: Go east,{BR}past the villages,{BR}then north.{END}",
+      "vi": "{OFF:0x01}: Xin hỏi đêm qua ai tới vậy?\nTư Mã Huy: Đó là {OFF:0x08}, tức Ngọa Long.\n{OFF:0x01}: À! Ta phải gặp ngài ấy!\nTư Mã Huy: Đi hướng đông, qua các làng, rồi lên bắc.{END}"
+    },
+    {
+      "addr": "$B49C",
+      "len": 29,
+      "en": "Sima Hui: Go east,{BR}past the villages,{BR}then north.{END}",
+      "vi": "Tư Mã Huy: Đi hướng đông, qua các làng, rồi lên bắc.{END}"
+    },
+    {
+      "addr": "$B4B9",
+      "len": 189,
+      "en": "Sir, I'm {OFF:0x01}{BR}of Xinye.\nJun: Ah, {OFF:0x01},{BR}you seek my{BR}brother?\n{OFF:0x01}:{BR}Brother?\nJun: Yes, I am{BR}Zhuge Jun.\n{OFF:0x01}: Where{BR}is the master?\nJun: He left with{BR}Cui Zhouping.\n{OFF:0x01}: Mind{BR}if I wait?\nJun: He may be{BR}gone quite a while.\nLet me send word{BR}to Xinye Castle.{BR}{JMP:$2D47}",
+      "vi": "Tại hạ {OFF:0x01} ở Tân Dã.\nQuân: À, {OFF:0x01} tìm gia huynh?\n{OFF:0x01}: Gia huynh?\nQuân: Vâng, ta là Gia Cát Quân.\n{OFF:0x01}: Tiên sinh đâu rồi?\nQuân: Đi cùng Thôi Châu Bình rồi.\n{OFF:0x01}: Ta chờ được chứ?\nQuân: Huynh ấy đi lâu lắm.\nĐể ta báo tin về Tân Dã.{BR}{JMP:$2D47}"
+    },
+    {
+      "addr": "$B55B",
+      "len": 27,
+      "en": "Let me send word{BR}to Xinye Castle.{BR}{JMP:$2D47}",
+      "vi": "Để ta báo tin về Tân Dã.{BR}{JMP:$2D47}"
+    },
+    {
+      "addr": "$B576",
+      "len": 24,
+      "en": "{OFF:0x87}'s troops{BR}are headed this{BR}way!{END}",
+      "vi": "Quân {OFF:0x87} đang kéo tới đây!{END}"
+    },
+    {
+      "addr": "$B58E",
+      "len": 12,
+      "en": "Run to the castle!{END}",
+      "vi": "Chạy về thành!{END}"
+    },
+    {
+      "addr": "$B59A",
+      "len": 17,
+      "en": "See {OFF:0x0D} at{BR}the castle!{END}",
+      "vi": "Gặp {OFF:0x0D} tại thành!{END}"
+    },
+    {
+      "addr": "$B5AB",
+      "len": 12,
+      "en": "Hurry!{BR}Run!{END}",
+      "vi": "Nhanh! Chạy mau!{END}"
+    },
+    {
+      "addr": "$B5B7",
+      "len": 130,
+      "en": "{OFF:0x0D}:{BR}Oh, {OFF:0x01}! W_we{BR}have a problem!\n{OFF:0x87} is{BR}marching on Xinye<2C>\nHe has 10,000{BR}troops!\n{OFF:0x01}: Ugh!{BR}Xinye can't repel{BR}such an army!\n{OFF:0x0D}: What if you{BR}lured him into the{BR}southwest forest?{BR}{JMP:$2D4C}",
+      "vi": "{OFF:0x0D}: {OFF:0x01}! N.. nguy rồi!\n{OFF:0x87} đang tiến đánh Tân Dã..\nHắn có một vạn quân!\n{OFF:0x01}: Hừ! Tân Dã không chống nổi!\n{OFF:0x0D}: Thử dụ hắn vào rừng tây nam xem?{BR}{JMP:$2D4C}"
+    },
+    {
+      "addr": "$B610",
+      "len": 41,
+      "en": "{OFF:0x0D}: What if you{BR}lured him into the{BR}southwest forest?{BR}{JMP:$2D4C}",
+      "vi": "{OFF:0x0D}: Thử dụ hắn vào rừng tây nam xem?{BR}{JMP:$2D4C}"
+    },
+    {
+      "addr": "$B639",
+      "len": 37,
+      "en": "{OFF:0xB7}:{BR}such daring!\n{OFF:0xB6}: Try to{BR}stop us!{BR}{JMP:$2D55}",
+      "vi": "{OFF:0xB7}: To gan thật!\n{OFF:0xB6}: Ngon thì ngăn bọn ta!{BR}{JMP:$2D55}"
+    },
+    {
+      "addr": "$B65E",
+      "len": 63,
+      "en": "{OFF:0x01}: Oh, Jun,{BR}has your brother{BR}returned?\nJun: Yes.\n{OFF:0x01}: I will{BR}go see the master{BR}now.{BR}{JMP:$2D86}",
+      "vi": "{OFF:0x01}: Quân, huynh ngươi về chưa?\nQuân: Rồi ạ.\n{OFF:0x01}: Ta vào bái kiến tiên sinh ngay.{BR}{JMP:$2D86}"
+    },
+    {
+      "addr": "$B69D",
+      "len": 3,
+      "en": "<2C><2C><2C><2C>{END}",
+      "vi": "...{END}"
+    },
+    {
+      "addr": "$B6A0",
+      "len": 31,
+      "en": "{OFF:0x08} is{BR}asleep. Will you{BR}wake him?{BR}{JMP:$2D9C}",
+      "vi": "{OFF:0x08} đang ngủ. Đánh thức ngài ấy?{BR}{JMP:$2D9C}"
+    },
+    {
+      "addr": "$B6BF",
+      "len": 63,
+      "en": "{OFF:0x08}: Mmm<2C>{BR}How rude<2C><2C>\nIs my house on{BR}fire? Go away!\nYou're intruding!\nLeave!{END}",
+      "vi": "{OFF:0x08}: Hừm.. Vô lễ..\nNhà cháy hay sao? Đi đi!\nĐừng làm phiền!\nRa ngoài!{END}"
+    },
+    {
+      "addr": "$B6FE",
+      "len": 88,
+      "en": "{OFF:0x08}:{BR}Mmmm<2C><2C>{BR}Aahh<2C><2C><2C><2C>\nWha__!? Oh, is{BR}it {OFF:0x01}!?\n{OFF:0x01}: Pardon{BR}me, but I have no{BR}time to waste.\nWill you join us?{BR}{JMP:$2DE1}",
+      "vi": "{OFF:0x08}: Hừm.. À...\nHả!? Là {OFF:0x01} sao!?\n{OFF:0x01}: Thứ lỗi, nhưng không còn thời gian.\nTiên sinh gia nhập chứ?{BR}{JMP:$2DE1}"
+    },
+    {
+      "addr": "$B756",
+      "len": 91,
+      "en": "China's 400_year_{BR}old Han Dynasty{BR}is faltering.\nWe need a{BR}tactician of{BR}your stature.\n{OFF:0x08}: But{BR}I have so much{BR}to learn.{BR}{JMP:$2DE6}",
+      "vi": "Hán Triều 400 năm đang suy tàn.\nTa rất cần quân sư tài ba như ngài.\n{OFF:0x08}: Nhưng ta còn nhiều điều phải học.{BR}{JMP:$2DE6}"
+    },
+    {
+      "addr": "$B7B1",
+      "len": 107,
+      "en": "Besides, I must{BR}care for Jun.\n{OFF:0x01}: What a{BR}pity<2C><2C> The Han{BR}is doomed!\nOhhh<2C><2C> <2E>Sob<2F>\n{OFF:0x08}: <2C><2C>\nAh<2C><2C> Well, I will{BR}grant you my{BR}humble abilities<2C>\n{OFF:0x08}{BR}joined.{BR}{JMP:$5A15}",
+      "vi": "Vả lại, ta phải chăm lo cho Quân.\n{OFF:0x01}: Tiếc thay.. nhà Hán tận số rồi!\nThan ôi.. hức..\n{OFF:0x08}: ..\nThôi được.. ta xin đem tài mọn ra giúp ngài..\n{OFF:0x08} gia nhập.{BR}{JMP:$5A15}"
+    },
+    {
+      "addr": "$B81C",
+      "len": 32,
+      "en": "{OFF:0x01}: He's out{BR}cold. We'll return{BR}later.{END}",
+      "vi": "{OFF:0x01}: Ngài ấy ngủ say quá. Quay lại sau vậy.{END}"
+    },
+    {
+      "addr": "$B83C",
+      "len": 106,
+      "en": "At last, {OFF:0x01}{BR}gained China's{BR}great tactician<2C>\n{OFF:0x08}, the{BR}Sleeping Dragon.\nMeanwhile, {OFF:0x87}{BR}is marching on{BR}Xinye<2C><2C> Again!\n{OFF:0x08}'s{BR}mettle will soon{BR}be tested.{END}",
+      "vi": "Cuối cùng, {OFF:0x01} có được bậc đại quân sư..\n{OFF:0x08}, hiệu Ngọa Long.\nTrong lúc đó, {OFF:0x87} lại tiến đánh Tân Dã..\nTài của {OFF:0x08} sắp được thử thách.{END}"
+    },
+    {
+      "addr": "$B8A6",
+      "len": 8,
+      "en": "Welcome to Jizhou.{END}",
+      "vi": "Chào mừng tới Ký Châu.{END}"
+    },
+    {
+      "addr": "$B8AE",
+      "len": 29,
+      "en": "Remember, generals{BR}must equip{BR}specific weapons.{END}",
+      "vi": "Nhớ kỹ, võ tướng chỉ dùng đúng loại binh khí sở trường.{END}"
+    },
+    {
+      "addr": "$B8CB",
+      "len": 61,
+      "en": "Jizhou is fighting{BR}{OFF:0x87}.\nTalk to Yuan Shao,{BR}then head south{BR}again.\nReturn to the{BR}ship southwest{BR}of here.{END}",
+      "vi": "Ký Châu đang đánh {OFF:0x87}.\nGặp Viên Thiệu xong, hãy đi về nam.\nQuay lại con thuyền ở phía tây nam.{END}"
+    },
+    {
+      "addr": "$B908",
+      "len": 27,
+      "en": "Ah, the famous{BR}{OFF:0x01}!\nWhere are {OFF:0x02}{BR}and {OFF:0x03}?{END}",
+      "vi": "À, danh tướng {OFF:0x01}!\n{OFF:0x02} và {OFF:0x03} đâu?{END}"
+    },
+    {
+      "addr": "$B923",
+      "len": 104,
+      "en": "Zheng Xuan: What{BR}is wrong, {OFF:0x01}?\n{OFF:0x01}: I need{BR}your help<2C><2C><2C><2C>!\nZheng Xuan: Okay,{BR}I'll write a letter{BR}to Yuan Shao.\nYou'll need a{BR}map, too.\nGo to the{BR}cave, first.{END}",
+      "vi": "Trịnh Huyền: Có chuyện gì, {OFF:0x01}?\n{OFF:0x01}: Thần cần ngài giúp...!\nTrịnh Huyền: Được, ta viết thư gửi Viên Thiệu.\nNgài cũng cần bản đồ.\nHãy vào hang tìm trước đi.{END}"
+    },
+    {
+      "addr": "$B98B",
+      "len": 16,
+      "en": "Zheng Xuan:{BR}Search the cave.{END}",
+      "vi": "Trịnh Huyền: Hãy tìm trong hang.{END}"
+    },
+    {
+      "addr": "$B99B",
+      "len": 10,
+      "en": "Cch the cave.{END}",
+      "vi": "Hãy tìm trong hang.{END}"
+    }
+  ]
+}
