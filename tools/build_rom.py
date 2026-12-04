@@ -209,9 +209,14 @@ def patch_static_tables(prg: bytearray):
     prg[0x68000:0x6C000] = b26
 
     # 3. Bank 27: Officers (256 ptrs at $9E00/$9F00, records packed in $A0E0..$C000)
+    #    plus Generic/Event NPC pointers (112 ptrs at $A000/$A070 -> officers or $BD4C..$BDBE 2-byte pairs).
     b27 = bytearray(prg[0x6C000:0x70000])
     officers = json.loads((DATA_DIR / "officers.json").read_text(encoding="utf-8"))
     o_orig = [b27[0x1E00 + i] | (b27[0x1F00 + i] << 8) for i in range(256)]
+    npc_orig = [b27[0x2000 + i] | (b27[0x2070 + i] << 8) for i in range(112)]
+    npc_tail_start, npc_tail_end = 0xBD4C, 0xBDBE
+    npc_tail_blob = bytes(b27[npc_tail_start - 0x8000 : npc_tail_end - 0x8000])
+
     o_map = {}
     o_cursor = 0xA0E0
     for i, o in enumerate(officers):
@@ -230,6 +235,22 @@ def patch_static_tables(prg: bytearray):
         np = o_map[op]
         b27[0x1E00 + i] = np & 0xFF
         b27[0x1F00 + i] = np >> 8
+
+    # Preserve standalone 2-byte generic NPC sprite records ($BD4C..$BDBE) after packed officers,
+    # and remap all 112 $A000/$A070 pointers (officer aliases -> o_map, generic pairs -> npc_tail_base).
+    npc_tail_base = o_cursor
+    assert npc_tail_base + len(npc_tail_blob) <= 0xC000, "Bank 27 overflow preserving NPC sprite table"
+    b27[npc_tail_base - 0x8000 : npc_tail_base - 0x8000 + len(npc_tail_blob)] = npc_tail_blob
+    o_cursor += len(npc_tail_blob)
+    for i, op in enumerate(npc_orig):
+        if op in o_map:
+            np = o_map[op]
+        else:
+            assert npc_tail_start <= op < npc_tail_end - 1, f"Unexpected $A000 ptr[{i}]=${op:04X}"
+            np = npc_tail_base + (op - npc_tail_start)
+        b27[0x2000 + i] = np & 0xFF
+        b27[0x2070 + i] = np >> 8
+
     b27[o_cursor - 0x8000 : 0x4000] = b"\xff" * (0xC000 - o_cursor)
     prg[0x6C000:0x70000] = b27
 
