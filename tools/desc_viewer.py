@@ -441,14 +441,11 @@ def compress_entries():
     }
 
 
-def _build_ram_snippets(b2b_entry: int) -> tuple[bytes, bytes, bytes, bytes]:
+def _build_ram_snippets(b2b_entry: int) -> tuple[bytes, bytes, bytes, bytes, dict]:
     """Assemble position-dependent RAM trampolines using Asm6502 so branch offsets are always exact."""
     t_bin, t_lbl = Asm6502(0x0600).assemble("""
 call_cb4e:
     JSR $CB4E
-    JMP restore_1e
-call_d70d:
-    JSR $D70D
     JMP restore_1e
 call_c37c:
     JSR $C37C
@@ -470,20 +467,26 @@ ram_fetch:
     CMP #$FF
     BNE .rf_lp
     BEQ restore_1e
+call_cf9e_6:
+    JSR .do_cfa9
+    JMP restore_1e
+.do_cfa9:
+    INC $61
+    LDA $87
+    PHA
+    LDA #$00
+    STA $87
+    LDA #$06
+    JMP $CFA9
 """)
-    assert t_lbl["call_cb4e"] == 0x0600
-    assert t_lbl["call_d70d"] == 0x0606
-    assert t_lbl["call_c37c"] == 0x060C
-    assert t_lbl["restore_1e"] == 0x060F
-    assert t_lbl["ram_fetch"] == 0x0614
-    assert len(t_bin) <= 0x40  # fits in $0600..$063F
+    assert len(t_bin) <= 0x40, f"RAM trampoline overflow: {len(t_bin)}B > 64B"
 
     c2b_bin, _ = Asm6502(0x0300).assemble(f"""
 call_2b:
     LDA #$2A
     JSR $C6E5
     JSR ${b2b_entry:04X}
-    JMP $060F
+    JMP ${t_lbl['restore_1e']:04X}
 """)
     assert len(c2b_bin) <= 0x10  # fits in $0300..$030F
 
@@ -491,8 +494,8 @@ call_2b:
 ram_hdr:
     LDA #$34
     JSR $C6E5
-    LDX $067F           ; SV_ORIG_ID
-    LDA $067E           ; 0=item, 1=tactic
+    LDX $0683           ; SV_ORIG_ID
+    LDA $0682           ; SV_TYPE (0=item, 1=tactic)
     BNE .rh_tac
     LDA $8100, X
     STA $00
@@ -525,11 +528,11 @@ ram_hdr:
     CPX #$09
     BCC .rh_lp
 .rh_done:
-    LDA $067E
+    LDA $0682
     BEQ .rh_ret
     LDA #$3C
     JSR $C6E5
-    LDX $067F
+    LDX $0683
     LDA $BB66, X
     STA $0386           ; SV_PW = TP cost
 .rh_ret:
@@ -544,8 +547,8 @@ call_cb4e_close:
     LDA #$1E
     JMP $C6E5
 """)
-    assert len(cclose_bin) == 8  # $03D0..$03D7 (untouched by $CB4E/$C759/$DDDE)
-    return t_bin, c2b_bin, rh_bin, cclose_bin
+    assert len(cclose_bin) == 8  # $03D0..$03D7 (untouched by $CB4E/$C759/$DDDE/$CFA9)
+    return t_bin, c2b_bin, rh_bin, cclose_bin, t_lbl
 
 
 def _build_bank2b_line0_source(rh_bin: bytes) -> str:
@@ -575,9 +578,9 @@ build_line0_2b:
     BPL .cp_hdr
     JSR $0310           ; reads Bank 0x34 name + stats, returns to Bank 0x2B!
 
-    LDA $067E           ; 0=item, 1=tac
+    LDA $0682           ; 0=item, 1=tac
     BNE .hdr_tactic
-    LDA $067F           ; item_id
+    LDA $0683           ; item_id
     CMP #$4E
     BCS .hdr_item_noneq
     LDA $0387           ; eq_type
@@ -726,7 +729,7 @@ item_tag_tbl:
 """
 
 
-def _build_bank1f_source(pack: dict, t_bin: bytes, c2b_bin: bytes, cclose_bin: bytes) -> str:
+def _build_bank1f_source(pack: dict, t_bin: bytes, c2b_bin: bytes, cclose_bin: bytes, t_lbl: dict) -> str:
     pairs = pack["pairs"]
     dict_a = ", ".join(f"${a:02X}" for a, _ in pairs)
     dict_b = ", ".join(f"${b:02X}" for _, b in pairs)
@@ -746,19 +749,19 @@ def _build_bank1f_source(pack: dict, t_bin: bytes, c2b_bin: bytes, cclose_bin: b
     # RAM scratch map (outside $0100..$01FF coroutine stacks and $0700..$07FF sound/OAM):
     #   $0600..$063F (<=64B): trampolines (used before outer-menu CB4E/$C759 runs on .close)
     #   $0640..$066F (48B): fetched compressed desc (<= 48B)
-    #   $0670..$067F (16B): SV_HOOK, SV_ZP[12], SV_SRC_BANK, SV_TYPE (0=item,1=tac), SV_ORIG_ID
+    #   $0670..$0683 (20B): SV_HOOK, SV_ZP[16] ($0671..$0680), SV_SRC_BANK, SV_TYPE, SV_ORIG_ID
     #   $0310..$036B (<=60B): ram_hdr temp routine (before BPE stack uses $0360)
     #   $03D0..$03D7 (8B): call_cb4e_close on .close (Task 0 stack holds SV_HOOK/ZP via TSX)
     #   $0360..$036F (16B): BPE recursion stack
     #   $0370..$0381 (18B): current line char buffer (Line 0, 1, 2)
-    #   $0386..$038F (10B): SV_PW($0386), SV_EQ($0387), SV_COL_LO($038A), SV_COL_HI($038B), src_off($038C), cur_line($038D), SV_ROW_LO($038E), SV_ROW_HI($038F)
+    #   $0386..$038D (8B): SV_PW($0386), SV_EQ($0387), SV_ROW_LO..SV_COL_HI($0388..$038B), src_off($038C), cur_line($038D)
     return f"""
 ; --- Bank 0x1F ($BBCF..$BFFF) Press-SELECT Item/Tactic Description Viewer ---
 ; Input: A = hook_id (0 = Hook A $CF75, 1 = Hook B $8983)
 
 desc_entry:
     STA $0670           ; SV_HOOK
-    LDX #$0B
+    LDX #$0F
 .save_zp:
     LDY .sv_zp_tbl, X
     LDA $00, Y
@@ -783,7 +786,7 @@ desc_entry:
     PHA
     RTS
 .sv_zp_tbl:
-    .byte $50, $54, $56, $58, $5B, $5C, $4A, $6E, $6F, $7B, $96, $55
+    .byte $50, $54, $56, $58, $5B, $5C, $4A, $6E, $6F, $7B, $96, $55, $60, $61, $62, $63
 .disp_ids:
     .byte $07, $08, $1A, $2F, $1C, $31, $32, $36, $37, $38
 .disp_lo:
@@ -855,9 +858,9 @@ desc_entry:
     AND #$7F
     CMP #$08
     BCC .bail_item
-    STA $067F           ; SV_ORIG_ID
+    STA $0683           ; SV_ORIG_ID
     LDX #$00
-    STX $067E           ; SV_TYPE = 0 (Item)
+    STX $0682           ; SV_TYPE = 0 (Item)
     SEC
     SBC #$08
 .got_unified:
@@ -936,9 +939,9 @@ desc_entry:
     BEQ .bail_item
     CMP #$37
     BCS .bail_item
-    STA $067F           ; SV_ORIG_ID
+    STA $0683           ; SV_ORIG_ID
     LDX #$01
-    STX $067E           ; SV_TYPE = 1 (Tactic)
+    STX $0682           ; SV_TYPE = 1 (Tactic)
     CLC
     ADC #$78
     JMP .got_unified
@@ -970,8 +973,8 @@ desc_entry:
     RTS
 
 .open_and_show:
-    STA $067D           ; SV_SRC_BANK
-    STY $038F
+    STA $0681           ; SV_SRC_BANK
+    STY $0388
     LDA #$2C
     JSR $C746
 
@@ -984,9 +987,9 @@ desc_entry:
     BPL .cp_tramp
 
     ; Fetch compressed desc from source bank into $0640..$066F
-    LDY $038F
-    LDA $067D
-    JSR $0614           ; ram_fetch
+    LDY $0388
+    LDA $0681
+    JSR ${t_lbl['ram_fetch']:04X}
 
     ; Open popup box (Menu 0x01 Overworld / Menu 0x15 Battle)
     LDA $73
@@ -1000,9 +1003,9 @@ desc_entry:
     STA $58
     LDX #$15
 .do_box:
-    JSR $0600           ; call_cb4e
+    JSR ${t_lbl['call_cb4e']:04X}
 
-    ; Save left column ($0E, $0F) in $038A/$038B, compute top ($0C, $0D) = base + 2
+    ; Save left column ($0E, $0F) in $038A/$038B, compute top ($0C, $0D) = base + 2 in $0388/$0389
     LDA $0E
     STA $038A
     LDA $0F
@@ -1011,9 +1014,9 @@ desc_entry:
     LDA #$02
     JSR $D7B5
     LDA $0C
-    STA $038E
+    STA $0388
     LDA $0D
-    STA $038F
+    STA $0389
 
     LDA #$00
     STA $038C           ; compressed src offset
@@ -1028,8 +1031,7 @@ desc_entry:
     BPL .clr_lbuf
 
     LDA $038D
-    BEQ .do_line0
-    JMP .decode_desc_line
+    BNE .decode_desc_line
 
 .do_line0:
     ; --- Line 0: Copy call_2b ($0300) and call Bank 0x2B build_line0_2b ---
@@ -1101,14 +1103,12 @@ desc_entry:
     CPY #$12
     BNE .conv_loop
 
-    LDA $038E
-    STA $0C
-    LDA $038F
-    STA $0D
-    LDA $038A
-    STA $0E
-    LDA $038B
-    STA $0F
+    LDX #$03
+.ld_coords:
+    LDA $0388, X
+    STA $0C, X
+    DEX
+    BPL .ld_coords
     LDA $038D
     BEQ .skip_add_y
     JSR $D7B5
@@ -1147,7 +1147,7 @@ desc_entry:
     LDA #$01
     STA $56
     JSR $DDDE
-    JSR $060C           ; call_c37c
+    JSR ${t_lbl['call_c37c']:04X}
 
     INC $038D
     LDA $038D
@@ -1156,15 +1156,15 @@ desc_entry:
     JMP .line_loop
 
 .wait_close:
-    JSR $060C           ; call_c37c
+    JSR ${t_lbl['call_c37c']:04X}
     LDA $F5
     AND #$E0
     BEQ .wait_close
     LDA #$2C
     JSR $C746
 
-    ; Restore ZP while $0671..$067C is still intact (before outer menu $C759)
-    LDX #$0B
+    ; Restore ZP (including $60..$63) while $0671..$0680 is still intact
+    LDX #$0F
 .rz0_lp:
     LDY .sv_zp_tbl, X
     LDA $0671, X
@@ -1174,7 +1174,13 @@ desc_entry:
 
     LDA $73
     BNE .prep_close_stub
-    JSR $0606           ; call_d70d (OW background restore)
+    JSR ${t_lbl['call_cf9e_6']:04X}  ; restore OW map rows 18..29 (never calls $C759)
+    LDX #$03
+.rst_60:
+    LDA $067D, X
+    STA $60, X
+    DEX
+    BPL .rst_60
 
 .prep_close_stub:
     ; Install call_cb4e_close at $03D0..$03D7 (outside $0300..$035F & $0600..$06FF)
@@ -1185,63 +1191,60 @@ desc_entry:
     DEX
     BPL .cp_cclose
 
-    ; Preserve SV_HOOK + SV_ZP[0..11] on Task 0's stack across $CB4E/$C759
-    ; Stack after loop: $010D,X=SV_HOOK, $010C,X=SV_50, $0109,X=SV_58
+    ; Preserve SV_HOOK + SV_ZP[0..15] on Task 0's stack across $CB4E/$C759
+    ; Stack: $0111,X=SV_HOOK, $0110,X=SV_50, $010D,X=SV_58
     LDX #$00
 .psh_sv:
     LDA $0670, X
     PHA
     INX
-    CPX #$0D
+    CPX #$11
     BCC .psh_sv
 
     LDA $73
-    BNE .close_battle
+    BEQ .close_ow
 
     TSX
-    LDA $010D, X        ; SV_HOOK
-    BEQ .close_ow_single
-    LDA $010C, X        ; SV_50
-    CMP #$07
-    BNE .hb_was_08
-    LDY #$08
-    BNE .hb_other
-.hb_was_08:
-    LDY #$07
-.hb_other:
-    LDA $0109, X        ; SV_58
-    STA $58
-    TYA
-    TAX
-    JSR $03D0           ; call_cb4e_close
-.close_ow_single:
-    TSX
-    LDA $0109, X        ; SV_58
-    STA $58
-    LDA $010C, X        ; SV_50
-    TAX
-    JSR $03D0           ; call_cb4e_close
-    JMP .restore_done
-
-.close_battle:
-    TSX
-    LDA $010C, X        ; SV_50
+    LDA $0110, X        ; SV_50
     CMP #$1C
-    BNE .close_btl_single
+    BNE .close_btl_rest
     LDA #$88
     STA $58
     LDX #$15
     JSR $03D0           ; call_cb4e_close
     TSX
-.close_btl_single:
-    LDA $0109, X        ; SV_58
+.close_btl_rest:
+    LDA $010D, X        ; SV_58
     STA $58
-    LDA $010C, X        ; SV_50
+    JMP .close_ow_single
+.close_ow:
+    TSX
+    LDA $0111, X        ; SV_HOOK
+    BEQ .chk_2f
+    LDX #$2E            ; Hook B: redraw Công/Thủ (bottom-right)
+    JSR $03D0
+    TSX
+    LDA $0110, X        ; SV_50 (0x07 or 0x08)
+    EOR #$0F            ; 0x07 <-> 0x08
+    TAX
+    JSR $03D0
+    LDA #$00
+    STA $7B
+    BEQ .close_ow_single
+.chk_2f:
+    LDA $0110, X        ; SV_50
+    CMP #$2F
+    BNE .close_ow_single
+    LDX #$24            ; Storage: redraw Leave/Get (bottom-right)
+    JSR $03D0
+.close_ow_single:
+    TSX
+    LDA $0110, X        ; SV_50
     TAX
     JSR $03D0           ; call_cb4e_close
 
 .restore_done:
-    LDX #$0B
+    LDX #$0F
 .rz_lp:
     LDY .sv_zp_tbl, X
     PLA
@@ -1269,13 +1272,13 @@ dict_b:
 def _assemble_all(pack: dict):
     """Build Bank 0x2B header formatter + RAM snippets + Bank 0x1F core."""
     assert len(pack["blob_2b"]) == 0, "Expected 2D + 0E to fit all 175 entries before Bank 2B!"
-    _, _, rh_bin, _ = _build_ram_snippets(BANK_2B_CPU)
+    _, _, rh_bin, _, _ = _build_ram_snippets(BANK_2B_CPU)
     b2b_bin, b2b_lbl = Asm6502(BANK_2B_CPU).assemble(_build_bank2b_line0_source(rh_bin))
     assert len(b2b_bin) <= BANK_2B_END - BANK_2B_CPU, (
         f"Bank 0x2B overflow: {len(b2b_bin)}B > {BANK_2B_END - BANK_2B_CPU}B"
     )
-    t_bin, c2b_bin, _, cclose_bin = _build_ram_snippets(b2b_lbl["build_line0_2b"])
-    b1f_bin, b1f_lbl = Asm6502(BANK_1F_CPU).assemble(_build_bank1f_source(pack, t_bin, c2b_bin, cclose_bin))
+    t_bin, c2b_bin, _, cclose_bin, t_lbl = _build_ram_snippets(b2b_lbl["build_line0_2b"])
+    b1f_bin, b1f_lbl = Asm6502(BANK_1F_CPU).assemble(_build_bank1f_source(pack, t_bin, c2b_bin, cclose_bin, t_lbl))
     assert len(b1f_bin) <= BANK_1F_END - BANK_1F_CPU, (
         f"Bank 0x1F overflow: {len(b1f_bin)}B > {BANK_1F_END - BANK_1F_CPU}B"
     )
