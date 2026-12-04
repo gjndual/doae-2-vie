@@ -568,8 +568,12 @@ def _build_bank2b_line0_source(rh_bin: bytes) -> str:
     rh_hex_s = ", ".join(f"${b:02X}" for b in rh_bin)
 
     return f"""
-; --- Bank 0x2B Tail: Line 0 Header Formatter (writes $0370..$0381) ---
+; --- Bank 0x2B Tail: Line 0 Header Formatter (writes $0370..$0381) + Battle 20x8 box ---
 build_line0_2b:
+    LDA $038D
+    BPL .do_hdr
+    JMP .box8_2b
+.do_hdr:
     LDX #${len(rh_bin)-1:02X}
 .cp_hdr:
     LDA ram_hdr_bytes, X
@@ -710,6 +714,75 @@ build_line0_2b:
     LDY $04
     RTS
 
+.box8_2b:
+    ; Draw 20x8 popup box in Battle Tactics ($264A..$273D = R18..R25, cols 10..29)
+    ; without touching rows 26..27 (Battle terrain). Uses $0318..$032B ($56=1) so $0300 call_2b stays intact!
+    LDA #$05
+    STA $038A
+    LDA #$01
+    STA $038B
+    STA $56
+    LDA #$09
+    STA $0388
+    LDA #$00
+    STA $0389
+    STA $038D           ; reset for Line 0 after return
+    LDA #$80
+    STA $58
+    LDA #$14
+    STA $55
+    LDA #$4A
+    STA $68
+    LDA #$26
+    STA $69
+    LDX #$00            ; row index 0..7 in $04
+.b8_row:
+    STX $04
+    LDY #$01
+    TXA
+    BEQ .b8_y
+    CMP #$07
+    BNE .b8_fill
+    INY
+    BNE .b8_fill
+.b8_y:
+    DEY
+.b8_fill:
+    LDA .b8_l, Y
+    STA $0318
+    LDA .b8_r, Y
+    STA $032B
+    LDA .b8_m, Y
+    LDX #$11
+.b8_mid:
+    STA $0319, X
+    DEX
+    BPL .b8_mid
+    JSR $DDDE
+    LDA $68
+    CLC
+    ADC #$20
+    STA $68
+    BCC .b8_nc
+    INC $69
+.b8_nc:
+    LDA $04
+    AND #$01
+    BEQ .b8_next
+    JSR $C37C           ; flush NMI every 2 rows (~46B/frame)
+.b8_next:
+    LDX $04
+    INX
+    CPX #$08
+    BCC .b8_row
+    RTS
+.b8_l:
+    .byte $6D, $7D, $0B
+.b8_m:
+    .byte $0C, $0A, $0D
+.b8_r:
+    .byte $6E, $7E, $6F
+
 ram_hdr_bytes:
     .byte {rh_hex_s}
 lbl_cong:
@@ -807,13 +880,7 @@ desc_entry:
     LDA $4A
     ASL A
     ASL A
-    STA $00
-    LDA $5B
-    ASL A
-    CLC
-    ADC $5C
-    ADC $00
-    TAX
+    JSR .add_5bc
     LDA $6174, X
     JMP .got_item_mask
 
@@ -963,6 +1030,7 @@ desc_entry:
     ASL A
     CLC
     ADC $6E
+.add_5bc:
     STA $00
     LDA $5B
     ASL A
@@ -973,8 +1041,9 @@ desc_entry:
     RTS
 
 .open_and_show:
-    STA $0681           ; SV_SRC_BANK
-    STY $0388
+    PHA
+    TYA
+    PHA
     LDA #$2C
     JSR $C746
 
@@ -987,11 +1056,15 @@ desc_entry:
     BPL .cp_tramp
 
     ; Fetch compressed desc from source bank into $0640..$066F
-    LDY $0388
-    LDA $0681
+    PLA
+    TAY
+    PLA
     JSR ${t_lbl['ram_fetch']:04X}
 
-    ; Open popup box (Menu 0x01 Overworld / Menu 0x15 Battle)
+    ; Open popup box:
+    ; - Overworld: Menu 0x01 ($58=0)
+    ; - Battle Items (0x1C): Menu 0x15 ($58=$88, rows 18..27)
+    ; - Battle Tactics (0x36/0x37/0x38): Bank 0x2B 20x8 box (rows 18..25), preserving rows 26..27
     LDA $73
     BNE .box_battle
     LDA #$00
@@ -999,6 +1072,14 @@ desc_entry:
     LDX #$01
     BNE .do_box         ; LDX #$01 clears Z, so BNE branches unconditionally!
 .box_battle:
+    LDA $50
+    CMP #$1C
+    BEQ .box_15
+    LDA #$80
+    STA $038D
+    JSR .run_2b
+    BEQ .start_lines    ; Bank 0x2B clears $038D=0 and $C6E5 returns with A=0 (Z=1)
+.box_15:
     LDA #$88
     STA $58
     LDX #$15
@@ -1018,6 +1099,7 @@ desc_entry:
     LDA $0D
     STA $0389
 
+.start_lines:
     LDA #$00
     STA $038C           ; compressed src offset
     STA $038D           ; current line (0, 1, 2)
@@ -1034,15 +1116,16 @@ desc_entry:
     BNE .decode_desc_line
 
 .do_line0:
-    ; --- Line 0: Copy call_2b ($0300) and call Bank 0x2B build_line0_2b ---
+    JSR .run_2b         ; maps $2A -> calls build_line0_2b -> restores $1E!
+    JMP .prep_2row
+.run_2b:
     LDX #${len(c2b_bin)-1:02X}
 .cp_c2b:
     LDA call_2b_tpl, X
     STA $0300, X
     DEX
     BPL .cp_c2b
-    JSR $0300           ; maps $2A -> calls build_line0_2b -> restores $1E!
-    JMP .prep_2row
+    JMP $0300
 
     ; --- Lines 1 & 2: Decode compressed BPE description into $0370..$0381 ---
 .decode_desc_line:
@@ -1201,10 +1284,10 @@ desc_entry:
     CPX #$11
     BCC .psh_sv
 
+    TSX
     LDA $73
     BEQ .close_ow
 
-    TSX
     LDA $0110, X        ; SV_50
     CMP #$1C
     BNE .close_btl_rest
@@ -1218,7 +1301,6 @@ desc_entry:
     STA $58
     JMP .close_ow_single
 .close_ow:
-    TSX
     LDA $0111, X        ; SV_HOOK
     BEQ .chk_2f
     LDX #$2E            ; Hook B: redraw Công/Thủ (bottom-right)
@@ -1228,9 +1310,7 @@ desc_entry:
     EOR #$0F            ; 0x07 <-> 0x08
     TAX
     JSR $03D0
-    LDA #$00
-    STA $7B
-    BEQ .close_ow_single
+    JMP .close_ow_single
 .chk_2f:
     LDA $0110, X        ; SV_50
     CMP #$2F
@@ -1238,6 +1318,8 @@ desc_entry:
     LDX #$24            ; Storage: redraw Leave/Get (bottom-right)
     JSR $03D0
 .close_ow_single:
+    LDA #$00
+    STA $7B             ; Battle Tactics ($36/$37/$38) & Hook B index from $7B=0 during CB4E
     TSX
     LDA $0110, X        ; SV_50
     TAX
