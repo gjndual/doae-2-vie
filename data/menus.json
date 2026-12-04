@@ -93,7 +93,7 @@
     "hdr_hex": "fff908",
     "raw_hex": "fff9080afbf809c0fe01f9070afbf88987fefafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": " <FB><F8>9<C0><FE>1<F9>7 <FB><F8><89><87><FE><FA><FD>E <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "fff9080afbf809c0fe01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "fff9080afbf809c0fe01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   },
   {
     "id": 12,
@@ -101,7 +101,7 @@
     "hdr_hex": "01f907",
     "raw_hex": "01f9070afbf88987fefafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": " <FB><F8><89><87><FE><FA><FD>E <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "01f9070afbf88987fefafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   },
   {
     "id": 13,
@@ -109,7 +109,7 @@
     "hdr_hex": "fafd14",
     "raw_hex": "fafd140afb224341630af8ca86fb183d43630af8ca86fb103638630af8ca86fb10631f630af8ca86fb106312630af8ca86fb231f0af8ca86fb263f3d640af8a287fb1b303d3364f8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": " <FB>Str. <F8><CA><86><FB>Int. <F8><CA><86><FB>Agi. <F8><CA><86><FB>A.P. <F8><CA><86><FB>A.C. <F8><CA><86><FB>TP <F8><CA><86><FB>Wpn: <F8><A2><87><FB>Land:<F8><C0><87><FE>3<FA>G<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "fafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "fafd140afb256a0a0a0af8ca86fb2341500a0af8ca86fb1d37303d37f8ca86fb12593d360af8ca86fb2337690a0af8ca86fb1a4b0af8ca86fb1a3750640af8a287fb0f5430640af8c087fe03fa16faf8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   },
   {
     "id": 14,
@@ -189,7 +189,7 @@
     "hdr_hex": "02fd14",
     "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   },
   {
     "id": 24,
@@ -373,7 +373,7 @@
     "hdr_hex": "010406",
     "raw_hex": "010406fb10631f63fbf8128dfb10631263fbf81c8dff",
     "en": "<FB>A.P.<FB><F8>C<8D><FB>A.C.<FB><F8>M<8D>",
-    "vi_raw_hex": "010406fb12593d36fbf8438dfb2337690afbf84d8dff"
+    "vi_raw_hex": "010406fb12593d36fbf8128dfb2337690afbf81c8dff"
   },
   {
     "id": 47,
@@ -437,7 +437,7 @@
     "hdr_hex": "02fd14",
     "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28fa10414130480a0a0a0a223f34325f7fff",
     "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA>Array    Specially",
-    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59fa2341463d0a0a0a0a0a0f2d3211384f43ff"
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28fa2341463d0a0a0a0a0a0f2d3211384f43ff"
   },
   {
     "id": 55,
@@ -445,7 +445,7 @@
     "hdr_hex": "02fd14",
     "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   },
   {
     "id": 56,
@@ -453,6 +453,6 @@
     "hdr_hex": "02fd14",
     "raw_hex": "02fd146d0c231f0a1b343543640a0a0a0a0c0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff",
     "en": "<6D><0C>TP Left:    <0C><0C><0C><0C><0C><6E><FA><F8><E9><93><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y<FA><F8><DC>Y<F8><DC>Y",
-    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc59f8dc59faf8dc59f8dc59faf8dc59f8dc59ff"
+    "vi_raw_hex": "02fd146d0c0f384d3c1a4b640a0a0a0a0a0c0c0c0c6efaf8e993f8dc28f8dc28faf8dc28f8dc28faf8dc28f8dc28ff"
   }
 ]
