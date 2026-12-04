@@ -994,7 +994,7 @@ desc_entry:
     LDA #$00
     STA $58
     LDX #$01
-    BEQ .do_box
+    BNE .do_box         ; LDX #$01 clears Z, so BNE branches unconditionally!
 .box_battle:
     LDA #$88
     STA $58
