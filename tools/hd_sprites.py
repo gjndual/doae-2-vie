@@ -166,7 +166,8 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
     pal_hexs = []
     t_hexs_all = []
     for fidx, (t4, pal) in enumerate(frames_with_pals):
-        p_hex = "".join(f"{b:02X}" for b in pal)
+        # Mesen 2.x OAM sprite PaletteColors uses 0xFF for transparent color index 0
+        p_hex = "FF" + "".join(f"{b:02X}" for b in pal[1:])
         pal_hexs.append(p_hex)
         thexs = [t.hex().upper() for t in t4]
         t_hexs_all.append(thexs)
@@ -221,7 +222,7 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
                 cname = f"{prefix}_{fidx}_{sk}_{p_hex}"
                 if cname not in emitted_conds:
                     emitted_conds.add(cname)
-                    conds.append(f"<condition>{cname},tileNearby,{dx},{dy},{nth},{p_hex}")
+                    conds.append(f"<condition>{cname},spriteNearby,{dx},{dy},{nth},{p_hex}")
                 cond_specs.append((f"[{cname}]", sh, th, p_hex, px, py))
                 if (th, p_hex) not in fallback_seen:
                     fallback_seen.add((th, p_hex))

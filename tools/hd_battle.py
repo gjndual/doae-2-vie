@@ -56,8 +56,10 @@ def generate_battle(out_dir: Path) -> dict:
             hd32 = hd_common.upscale4x_tile_rgba(grid8, p4, transparent_zero=True, bevel=False)
             for yy in range(32):
                 canvas[py + yy][px : px + 32] = hd32[yy]
-            p_hex = "".join(f"{b:02X}" for b in p4)
-            tile_specs.append(("", sheet_name, t16.hex().upper(), p_hex, px, py))
+            p_bg = "".join(f"{b:02X}" for b in p4)
+            p_spr = "FF" + p_bg[2:]
+            tile_specs.append(("", sheet_name, t16.hex().upper(), p_bg, px, py))
+            tile_specs.append(("", sheet_name, t16.hex().upper(), p_spr, px, py))
         png_jobs.append((out_dir / sheet_name, sw, sh, hd_common.pack_rgba_grid_to_bgra(canvas)))
 
     hd_common.save_rgba_pngs_ps(png_jobs)
