@@ -274,6 +274,201 @@ def xbr4x_tile_rgba(grid, pal_bytes: tuple, transparent_zero: bool = True, smoot
     return out
 
 
+# Hand-tuned 4-tone 16-bit SNES/GBA color ramps (highlight, base, shadow, deep_shadow)
+# matching Destiny of an Emperor I HD Pack aesthetic.
+HAND_RAMPS = {
+    # 0F 30 36 15: Shu Liu Bei (Ivory/Silver, Warm Skin, Royal Crimson)
+    (0x0F, 0x30, 0x36, 0x15): {
+        1: ((255, 255, 255), (238, 240, 246), (196, 202, 218), (92, 98, 124)),
+        2: ((255, 232, 216), (248, 204, 182), (218, 162, 142), (132, 82, 74)),
+        3: ((232, 84, 128),  (186, 32, 82),   (136, 18, 56),   (72, 10, 32)),
+    },
+    # 0F 27 36 01: Wei / Quan Vu (Burnished Gold, Warm Skin, Royal Indigo/Navy)
+    (0x0F, 0x27, 0x36, 0x01): {
+        1: ((255, 216, 104), (238, 164, 42),  (190, 114, 20),  (108, 56, 10)),
+        2: ((255, 232, 216), (248, 204, 182), (218, 162, 142), (132, 82, 74)),
+        3: ((74, 120, 224),  (28, 66, 168),   (14, 38, 118),   (8, 20, 64)),
+    },
+    # 0F 2B 36 07: Wu / Truong Phi (Emerald Jade, Warm Skin, Rich Chestnut)
+    (0x0F, 0x2B, 0x36, 0x07): {
+        1: ((136, 244, 174), (66, 206, 120),  (36, 152, 82),   (16, 78, 42)),
+        2: ((255, 232, 216), (248, 204, 182), (218, 162, 142), (132, 82, 74)),
+        3: ((164, 90, 48),   (114, 52, 20),   (78, 32, 10),    (42, 16, 6)),
+    },
+    # 0F 27 36 0F: Overworld NPC Brown/Black (Burnished Gold, Warm Skin, Charcoal)
+    (0x0F, 0x27, 0x36, 0x0F): {
+        1: ((255, 216, 104), (238, 164, 42),  (190, 114, 20),  (108, 56, 10)),
+        2: ((255, 232, 216), (248, 204, 182), (218, 162, 142), (132, 82, 74)),
+        3: ((64, 64, 74),    (32, 32, 40),    (16, 16, 22),    (8, 8, 12)),
+    },
+    # 0F 20 26 21: Imperial Red/Blue (Silver-White, Crimson Red, Royal Blue)
+    (0x0F, 0x20, 0x26, 0x21): {
+        1: ((255, 255, 255), (238, 240, 246), (196, 202, 218), (92, 98, 124)),
+        2: ((255, 134, 116), (238, 76, 62),   (182, 42, 34),   (98, 20, 16)),
+        3: ((112, 168, 255), (56, 106, 220),  (32, 68, 164),   (16, 36, 94)),
+    },
+}
+
+_RAMP_CACHE = {}
+
+
+def get_sprite_ramps(pal_bytes: tuple) -> dict:
+    """Return {1: (hi, base, sh, deep), 2: ..., 3: ...} 4-tone 16-bit Pixel HD ramps."""
+    cached = _RAMP_CACHE.get(pal_bytes)
+    if cached is not None:
+        return cached
+    if pal_bytes in HAND_RAMPS:
+        ramps = HAND_RAMPS[pal_bytes]
+    else:
+        ramps = {}
+        for idx in (1, 2, 3):
+            nes_idx = pal_bytes[idx] & 0x3F
+            if nes_idx in (0x36, 0x37):
+                ramps[idx] = ((255, 232, 216), (248, 204, 182), (218, 162, 142), (132, 82, 74))
+            elif nes_idx in (0x20, 0x30):
+                ramps[idx] = ((255, 255, 255), (238, 240, 246), (196, 202, 218), (92, 98, 124))
+            else:
+                r, g, b = nes_rgb(nes_idx)
+                if r == 0 and g == 0 and b == 0:
+                    ramps[idx] = ((64, 64, 74), (32, 32, 40), (16, 16, 22), (8, 8, 12))
+                else:
+                    hi = (
+                        min(255, int(r + (255 - r) * 0.35)),
+                        min(255, int(g + (255 - g) * 0.35)),
+                        min(255, int(b + (255 - b) * 0.30)),
+                    )
+                    sh = (max(0, int(r * 0.72)), max(0, int(g * 0.68)), max(0, int(b * 0.74)))
+                    deep = (max(0, int(r * 0.42)), max(0, int(g * 0.38)), max(0, int(b * 0.46)))
+                    ramps[idx] = (hi, (r, g, b), sh, deep)
+    _RAMP_CACHE[pal_bytes] = ramps
+    return ramps
+
+
+def xbr4x_index_grid(grid, pal_bytes: tuple, transparent_zero: bool = True) -> list:
+    """Upscale a 2bpp index grid (0..3) 4x using crisp Hyllian 4xBR edge-directed curves."""
+    key = (pal_bytes, transparent_zero, False)
+    cached = _XBR_LUT_CACHE.get(key)
+    if cached is None:
+        cached = _build_xbr_luts(pal_bytes, transparent_zero, False)
+        _XBR_LUT_CACHE[key] = cached
+    _, dist, _ = cached
+
+    h = len(grid)
+    w = len(grid[0])
+    pw = w + 4
+    pad = [0] * (pw * (h + 4))
+    for py in range(h + 4):
+        sy = min(h - 1, max(0, py - 2)) if not transparent_zero else (py - 2)
+        if not (0 <= sy < h):
+            continue
+        row_off = py * pw
+        src = grid[sy]
+        for px in range(w + 4):
+            sx = min(w - 1, max(0, px - 2)) if not transparent_zero else (px - 2)
+            if 0 <= sx < w:
+                pad[row_off + px] = src[sx]
+
+    out = [[0] * (w * 4) for _ in range(h * 4)]
+    pw2 = pw * 2
+    corners = (
+        (-pw, -pw + 1, -1, 1, pw - 1, pw, pw + 1, 2, pw + 2, pw2, pw2 + 1, 15, 14, 13, 12, 11, 10, 7),
+        (1, pw + 1, -pw, pw, -pw - 1, -1, pw - 1, pw2, pw2 - 1, -2, pw - 2, 12, 8, 4, 0, 13, 9, 14),
+        (pw, pw - 1, 1, -1, -pw + 1, -pw, -pw - 1, -2, -pw - 2, -pw2, -pw2 - 1, 0, 1, 2, 3, 4, 5, 8),
+        (-1, -pw - 1, pw, -pw, pw + 1, 1, -pw + 1, -pw2, -pw2 + 1, 2, -pw + 2, 3, 7, 11, 15, 2, 6, 1),
+    )
+
+    for y in range(h):
+        cbase = (y + 2) * pw + 2
+        y4 = y * 4
+        r0, r1, r2, r3 = out[y4], out[y4 + 1], out[y4 + 2], out[y4 + 3]
+        for x in range(w):
+            p = cbase + x
+            E = pad[p]
+            ep = [E] * 16
+            dE = dist[E]
+            for bo, co, do, fo, go, ho, io, f4o, i4o, h5o, i5o, e15, e14, e13, e12, e11, e10, e7 in corners:
+                h_ = pad[p + ho]
+                f = pad[p + fo]
+                if E == h_ or E == f:
+                    continue
+                b = pad[p + bo]
+                c = pad[p + co]
+                d = pad[p + do]
+                g_ = pad[p + go]
+                i = pad[p + io]
+                di = dist[i]
+                dh = dist[h_]
+                df = dist[f]
+                if (
+                    dE[c] + dE[g_] + di[pad[p + h5o]] + di[pad[p + f4o]] + 4 * dh[f]
+                    >= dh[d] + dh[pad[p + i5o]] + df[b] + df[pad[p + i4o]] + 4 * dE[i]
+                ):
+                    continue
+                px_idx = f if dE[f] <= dE[h_] else h_
+                ke = df[g_]
+                ki = dh[c]
+                lw = (2 * ke <= ki) and (E != g_) and (d != g_)
+                uw = (ke >= 2 * ki) and (E != c) and (b != c)
+                if lw and uw:
+                    ep[e15] = ep[e14] = ep[e11] = ep[e13] = ep[e10] = ep[e7] = px_idx
+                elif lw:
+                    ep[e15] = ep[e14] = ep[e13] = ep[e11] = px_idx
+                elif uw:
+                    ep[e15] = ep[e11] = ep[e7] = ep[e14] = px_idx
+                else:
+                    ep[e15] = ep[e14] = ep[e11] = px_idx
+            x4 = x * 4
+            r0[x4 : x4 + 4] = ep[0:4]
+            r1[x4 : x4 + 4] = ep[4:8]
+            r2[x4 : x4 + 4] = ep[8:12]
+            r3[x4 : x4 + 4] = ep[12:16]
+    return out
+
+
+def shade_sprite_ramps_64(g64: list, pal_bytes: tuple) -> list:
+    """Apply 4-tone 16-bit Pixel HD rim lighting & seam ambient occlusion to a 64x64 sprite index grid."""
+    ramps = get_sprite_ramps(pal_bytes)
+    rgba = [[(0, 0, 0, 0)] * 64 for _ in range(64)]
+    for y in range(64):
+        row_y = g64[y]
+        ym1 = g64[y - 1] if y > 0 else None
+        yp1 = g64[y + 1] if y < 63 else None
+        ym2 = g64[y - 2] if y > 1 else None
+        yp2 = g64[y + 2] if y < 62 else None
+        out_row = rgba[y]
+        for x in range(64):
+            v = row_y[x]
+            if v == 0:
+                continue
+            n = ym1[x] if ym1 else 0
+            s = yp1[x] if yp1 else 0
+            w = row_y[x - 1] if x > 0 else 0
+            e = row_y[x + 1] if x < 63 else 0
+            n2 = ym2[x] if ym2 else 0
+            s2 = yp2[x] if yp2 else 0
+            w2 = row_y[x - 2] if x > 1 else 0
+            e2 = row_y[x + 2] if x < 62 else 0
+            hi, base, sh, _deep = ramps[v]
+            is_tl = n == 0 or w == 0 or n2 == 0 or w2 == 0
+            is_br = s == 0 or e == 0 or s2 == 0 or e2 == 0
+            is_seam_br = (s != 0 and s != v) or (e != 0 and e != v)
+            is_seam_tl = (n != 0 and n != v) or (w != 0 and w != v)
+            if is_br and not is_tl:
+                col = sh
+            elif (s == 0 or e == 0) and is_tl:
+                col = base
+            elif is_tl and y < 44:
+                col = hi if (n == 0 or w == 0) else base
+            elif is_seam_br:
+                col = sh
+            elif is_seam_tl and y < 48:
+                col = hi if (n != v and w != v) else base
+            else:
+                col = hi if y < 14 else (sh if y > 52 else base)
+            out_row[x] = (col[0], col[1], col[2], 255)
+    return rgba
+
+
 def upscale4x_tile_rgba(grid, pal_bytes: tuple, transparent_zero: bool = True, bevel: bool = True) -> list:
     """Upscale a 2bpp index grid 4x using clean Hyllian 4xBR edge-directed pixel art."""
     return xbr4x_tile_rgba(grid, pal_bytes, transparent_zero=transparent_zero, smooth=True)

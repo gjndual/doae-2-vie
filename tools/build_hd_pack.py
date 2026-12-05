@@ -367,6 +367,9 @@ def main():
     print(f"Building 4x Mesen HD Pack from {rom_path.name}...")
     rom = rom_path.read_bytes()[16:]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for pat in ("sprites_battle_*.png", "sprites_overworld_*.png", "bg_*.png", "battle_*.png"):
+        for old_png in OUT_DIR.glob(pat):
+            old_png.unlink()
 
     sections = [
         generate_font_hd(rom, OUT_DIR),

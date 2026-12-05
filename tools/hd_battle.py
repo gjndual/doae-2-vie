@@ -35,24 +35,30 @@ def generate_battle(out_dir: Path) -> dict:
                 tiles[t16] = True
 
     pairs = [(t16, p4) for t16 in tiles for p4 in VFX_PALETTES]
-    per_sheet = 256  # 16 x 16 = 512 x 512
+    sheet_cols = 60
+    sheet_rows = 60
+    per_sheet = sheet_cols * sheet_rows  # 3600 tiles per 1920x1920 sheet
     imgs, tile_specs, png_jobs = [], [], []
 
     for s_start in range(0, len(pairs), per_sheet):
         batch = pairs[s_start : s_start + per_sheet]
         sheet_name = f"battle_{s_start // per_sheet}.png"
         imgs.append(sheet_name)
-        canvas = [[(0, 0, 0, 0)] * 512 for _ in range(512)]
+        rows_needed = (len(batch) + sheet_cols - 1) // sheet_cols
+        cols_needed = sheet_cols if len(batch) >= sheet_cols else len(batch)
+        sw = cols_needed * 32
+        sh = rows_needed * 32
+        canvas = [[(0, 0, 0, 0)] * sw for _ in range(sh)]
         for i, (t16, p4) in enumerate(batch):
-            px = (i % 16) * 32
-            py = (i // 16) * 32
+            px = (i % sheet_cols) * 32
+            py = (i // sheet_cols) * 32
             grid8 = hd_common.decode_tile_2bpp(t16)
             hd32 = hd_common.upscale4x_tile_rgba(grid8, p4, transparent_zero=True, bevel=False)
             for yy in range(32):
                 canvas[py + yy][px : px + 32] = hd32[yy]
             p_hex = "".join(f"{b:02X}" for b in p4)
             tile_specs.append(("", sheet_name, t16.hex().upper(), p_hex, px, py))
-        png_jobs.append((out_dir / sheet_name, 512, 512, hd_common.pack_rgba_grid_to_bgra(canvas)))
+        png_jobs.append((out_dir / sheet_name, sw, sh, hd_common.pack_rgba_grid_to_bgra(canvas)))
 
     hd_common.save_rgba_pngs_ps(png_jobs)
     print(f"HD Battle VFX/UI: {len(tiles)} unique tiles x {len(VFX_PALETTES)} pals -> {len(imgs)} sheets")

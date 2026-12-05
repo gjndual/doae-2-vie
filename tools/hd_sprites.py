@@ -116,35 +116,53 @@ def _extract_overworld_frames(rom: bytes) -> list:
 
 
 def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, imgs: list, conds: list, tile_specs: list):
-    """Upscale (t4, pal) frames into 512x512 (8x8 frames of 64x64) PNG sheets and emit rules.
+    """Upscale (t4, pal) frames into 1920x1920 (30x30 frames of 64x64) 16-bit Pixel HD PNG sheets.
     Each frame's 4 tiles sit inside its 64x64 cell at:
       TL: (bx+0, by+0), BL: (bx+0, by+32), TR: (bx+32, by+0), BR: (bx+32, by+32).
     """
-    per_sheet = 64  # 8 x 8 frames = 512 x 512 px
+    sheet_cols = 30
+    sheet_rows = 30
+    per_sheet = sheet_cols * sheet_rows  # 900 frames per 1920x1920 sheet
     png_jobs = []
     frame_locs = []  # parallel to frames_with_pals -> (sheet_name, bx, by)
+
+    grid16_cache = {}
+    xbr_cache = {}
 
     for s_start in range(0, len(frames_with_pals), per_sheet):
         batch = frames_with_pals[s_start : s_start + per_sheet]
         sheet_name = f"{prefix}_{s_start // per_sheet}.png"
         imgs.append(sheet_name)
-        canvas = [[(0, 0, 0, 0)] * 512 for _ in range(512)]
+        rows_needed = (len(batch) + sheet_cols - 1) // sheet_cols
+        cols_needed = sheet_cols if len(batch) >= sheet_cols else len(batch)
+        sw = cols_needed * 64
+        sh = rows_needed * 64
+        canvas = [[(0, 0, 0, 0)] * sw for _ in range(sh)]
         for i, (t4, pal) in enumerate(batch):
-            bx = (i % 8) * 64
-            by = (i // 8) * 64
+            bx = (i % sheet_cols) * 64
+            by = (i // sheet_cols) * 64
             frame_locs.append((sheet_name, bx, by))
-            grid16 = _decode_colmajor_16x16(t4)
-            hd64 = hd_common.upscale4x_tile_rgba(grid16, pal, transparent_zero=True, bevel=True)
+            sig = b"".join(t4)
+            grid16 = grid16_cache.get(sig)
+            if grid16 is None:
+                grid16 = _decode_colmajor_16x16(t4)
+                grid16_cache[sig] = grid16
+            xkey = (sig, pal)
+            g64 = xbr_cache.get(xkey)
+            if g64 is None:
+                g64 = hd_common.xbr4x_index_grid(grid16, pal, transparent_zero=True)
+                xbr_cache[xkey] = g64
+            hd64 = hd_common.shade_sprite_ramps_64(g64, pal)
             for yy in range(64):
                 canvas[by + yy][bx : bx + 64] = hd64[yy]
-        png_jobs.append((out_dir / sheet_name, 512, 512, hd_common.pack_rgba_grid_to_bgra(canvas)))
+        png_jobs.append((out_dir / sheet_name, sw, sh, hd_common.pack_rgba_grid_to_bgra(canvas)))
 
     hd_common.save_rgba_pngs_ps(png_jobs)
 
     # Disambiguate shared tiles across frames for the same palette using tileNearby within 16x16 cell
     # Offsets of [TL, BL, TR, BR] in NES pixel coords: (0,0), (0,8), (8,0), (8,8)
     slot_xy = [(0, 0), (0, 8), (8, 0), (8, 8)]
-    occ = defaultdict(list)  # (tile_hex, pal_hex) -> [(fidx, slot_k, tile_hex_list_4)]
+    occ = defaultdict(list)  # (tile_hex, pal_hex) -> [(fidx, slot_k)]
     pal_hexs = []
     t_hexs_all = []
     for fidx, (t4, pal) in enumerate(frames_with_pals):
@@ -157,6 +175,11 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
                 occ[(thexs[sk], p_hex)].append((fidx, sk))
 
     emitted_conds = set()
+    cond_specs = []
+    fallback_specs = []
+    uncond_specs = []
+    fallback_seen = set()
+
     for fidx, (t4, pal) in enumerate(frames_with_pals):
         sh, bx, by = frame_locs[fidx]
         p_hex = pal_hexs[fidx]
@@ -169,9 +192,8 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
             px, py = bx + sx * 4, by + sy * 4
             confs = [x for x in occ[(th, p_hex)] if x[0] != fidx]
             if not confs:
-                tile_specs.append(("", sh, th, p_hex, px, py))
+                uncond_specs.append(("", sh, th, p_hex, px, py))
                 continue
-            # Find sibling slot ok_k in this 2x2 sprite that separates from confs
             nbr = None
             for nk in range(4):
                 if nk == sk:
@@ -185,7 +207,6 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
                 for cf_idx, cf_sk in confs:
                     csx, csy = slot_xy[cf_sk]
                     tnx, tny = csx + dx, csy + dy
-                    # Check if matching (tnx, tny) exists inside cf's 2x2
                     for m_k, (mx, my) in enumerate(slot_xy):
                         if mx == tnx and my == tny and t_hexs_all[cf_idx][m_k] == nth:
                             ok = False
@@ -201,10 +222,16 @@ def _build_sprite_sheets(out_dir: Path, frames_with_pals: list, prefix: str, img
                 if cname not in emitted_conds:
                     emitted_conds.add(cname)
                     conds.append(f"<condition>{cname},tileNearby,{dx},{dy},{nth},{p_hex}")
-                tile_specs.append((f"[{cname}]", sh, th, p_hex, px, py))
+                cond_specs.append((f"[{cname}]", sh, th, p_hex, px, py))
+                if (th, p_hex) not in fallback_seen:
+                    fallback_seen.add((th, p_hex))
+                    fallback_specs.append(("", sh, th, p_hex, px, py))
             else:
-                # Fallback unconditional if truly indistinguishable by single neighbor
-                tile_specs.append(("", sh, th, p_hex, px, py))
+                uncond_specs.append(("", sh, th, p_hex, px, py))
+
+    tile_specs.extend(cond_specs)
+    tile_specs.extend(fallback_specs)
+    tile_specs.extend(uncond_specs)
 
 
 def generate_sprites(out_dir: Path) -> dict:
