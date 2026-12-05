@@ -118,11 +118,165 @@ def shade_16bit(img4x: list) -> list:
     return out
 
 
+def _build_xbr_luts(pal_bytes: tuple, transparent_zero: bool, smooth: bool):
+    """Build perceptual YUV distance & subpixel blend tables for a 4-color NES palette."""
+    cols = tuple(
+        (0, 0, 0, 0) if (transparent_zero and i == 0) else (*nes_rgb(pal_bytes[i]), 255)
+        for i in range(4)
+    )
+    dist = [[0] * 4 for _ in range(4)]
+    for i in range(4):
+        for j in range(4):
+            if i == j:
+                continue
+            r1, g1, b1, a1 = cols[i]
+            r2, g2, b2, a2 = cols[j]
+            if a1 != a2:
+                dist[i][j] = 100000
+            else:
+                dr, dg, db = r1 - r2, g1 - g2, b1 - b2
+                y = abs(299 * dr + 587 * dg + 114 * db)
+                u = abs(-169 * dr - 331 * dg + 500 * db)
+                v = abs(500 * dr - 419 * dg - 81 * db)
+                dist[i][j] = (48 * y + 7 * u + 6 * v) // 10
+
+    blut = {}
+    for i in range(4):
+        ci = cols[i]
+        for j in range(4):
+            cj = cols[j]
+            for wt in (25, 50, 75, 100):
+                if i == j:
+                    blut[(i, j, wt)] = ci
+                elif wt == 100:
+                    blut[(i, j, wt)] = cj
+                elif ci[3] == 0 and cj[3] == 0:
+                    blut[(i, j, wt)] = (0, 0, 0, 0)
+                elif ci[3] == 0:
+                    blut[(i, j, wt)] = cj if wt >= 50 else (0, 0, 0, 0)
+                elif cj[3] == 0:
+                    blut[(i, j, wt)] = ci if wt < 50 else (0, 0, 0, 0)
+                elif not smooth:
+                    blut[(i, j, wt)] = cj if wt >= 50 else ci
+                else:
+                    blut[(i, j, wt)] = (
+                        (ci[0] * (100 - wt) + cj[0] * wt + 50) // 100,
+                        (ci[1] * (100 - wt) + cj[1] * wt + 50) // 100,
+                        (ci[2] * (100 - wt) + cj[2] * wt + 50) // 100,
+                        255,
+                    )
+    return cols, dist, blut
+
+
+_XBR_LUT_CACHE = {}
+
+
+def xbr4x_tile_rgba(grid, pal_bytes: tuple, transparent_zero: bool = True, smooth: bool = True) -> list:
+    """Upscale a 2bpp index grid (0..3) 4x using Hyllian 4xBR edge-directed interpolation."""
+    key = (pal_bytes, transparent_zero, smooth)
+    cached = _XBR_LUT_CACHE.get(key)
+    if cached is None:
+        cached = _build_xbr_luts(pal_bytes, transparent_zero, smooth)
+        _XBR_LUT_CACHE[key] = cached
+    cols, dist, blut = cached
+
+    h = len(grid)
+    w = len(grid[0])
+    # Pad by 2 pixels on all sides once (0 for transparent sprites, edge-clamp for opaque tiles)
+    pw = w + 4
+    pad = [0] * (pw * (h + 4))
+    for py in range(h + 4):
+        sy = min(h - 1, max(0, py - 2)) if not transparent_zero else (py - 2)
+        if not (0 <= sy < h):
+            continue
+        row_off = py * pw
+        src = grid[sy]
+        for px in range(w + 4):
+            sx = min(w - 1, max(0, px - 2)) if not transparent_zero else (px - 2)
+            if 0 <= sx < w:
+                pad[row_off + px] = src[sx]
+
+    out = [[None] * (w * 4) for _ in range(h * 4)]
+    pw2 = pw * 2
+    corners = (
+        # (b_off, c_off, d_off, f_off, g_off, h_off, i_off, f4_off, i4_off, h5_off, i5_off, e15..e3)
+        (-pw, -pw + 1, -1, 1, pw - 1, pw, pw + 1, 2, pw + 2, pw2, pw2 + 1, 15, 14, 13, 12, 11, 10, 7, 3),
+        (1, pw + 1, -pw, pw, -pw - 1, -1, pw - 1, pw2, pw2 - 1, -2, pw - 2, 12, 8, 4, 0, 13, 9, 14, 15),
+        (pw, pw - 1, 1, -1, -pw + 1, -pw, -pw - 1, -2, -pw - 2, -pw2, -pw2 - 1, 0, 1, 2, 3, 4, 5, 8, 12),
+        (-1, -pw - 1, pw, -pw, pw + 1, 1, -pw + 1, -pw2, -pw2 + 1, 2, -pw + 2, 3, 7, 11, 15, 2, 6, 1, 0),
+    )
+
+    for y in range(h):
+        cbase = (y + 2) * pw + 2
+        y4 = y * 4
+        r0, r1, r2, r3 = out[y4], out[y4 + 1], out[y4 + 2], out[y4 + 3]
+        for x in range(w):
+            p = cbase + x
+            E = pad[p]
+            ep = [cols[E]] * 16
+            dE = dist[E]
+            for bo, co, do, fo, go, ho, io, f4o, i4o, h5o, i5o, e15, e14, e13, e12, e11, e10, e7, e3 in corners:
+                h_ = pad[p + ho]
+                f = pad[p + fo]
+                if E == h_ or E == f:
+                    continue
+                b = pad[p + bo]
+                c = pad[p + co]
+                d = pad[p + do]
+                g_ = pad[p + go]
+                i = pad[p + io]
+                di = dist[i]
+                dh = dist[h_]
+                df = dist[f]
+                if (
+                    dE[c] + dE[g_] + di[pad[p + h5o]] + di[pad[p + f4o]] + 4 * dh[f]
+                    >= dh[d] + dh[pad[p + i5o]] + df[b] + df[pad[p + i4o]] + 4 * dE[i]
+                ):
+                    continue
+                px_idx = f if dE[f] <= dE[h_] else h_
+                ke = df[g_]
+                ki = dh[c]
+                lw = (2 * ke <= ki) and (E != g_) and (d != g_)
+                uw = (ke >= 2 * ki) and (E != c) and (b != c)
+                if lw and uw:
+                    ep[e15] = blut[(E, px_idx, 100)]
+                    ep[e14] = blut[(E, px_idx, 100)]
+                    ep[e11] = blut[(E, px_idx, 100)]
+                    ep[e13] = blut[(E, px_idx, 75)]
+                    ep[e10] = blut[(E, px_idx, 75)]
+                    ep[e7] = blut[(E, px_idx, 75)]
+                    ep[e12] = blut[(E, px_idx, 25)]
+                    ep[e3] = blut[(E, px_idx, 25)]
+                elif lw:
+                    ep[e15] = blut[(E, px_idx, 100)]
+                    ep[e14] = blut[(E, px_idx, 100)]
+                    ep[e13] = blut[(E, px_idx, 75)]
+                    ep[e11] = blut[(E, px_idx, 75)]
+                    ep[e12] = blut[(E, px_idx, 25)]
+                    ep[e10] = blut[(E, px_idx, 25)]
+                elif uw:
+                    ep[e15] = blut[(E, px_idx, 100)]
+                    ep[e11] = blut[(E, px_idx, 100)]
+                    ep[e7] = blut[(E, px_idx, 75)]
+                    ep[e14] = blut[(E, px_idx, 75)]
+                    ep[e3] = blut[(E, px_idx, 25)]
+                    ep[e10] = blut[(E, px_idx, 25)]
+                else:
+                    ep[e15] = blut[(E, px_idx, 100)]
+                    ep[e14] = blut[(E, px_idx, 50)]
+                    ep[e11] = blut[(E, px_idx, 50)]
+
+            x4 = x * 4
+            r0[x4 : x4 + 4] = ep[0:4]
+            r1[x4 : x4 + 4] = ep[4:8]
+            r2[x4 : x4 + 4] = ep[8:12]
+            r3[x4 : x4 + 4] = ep[12:16]
+    return out
+
+
 def upscale4x_tile_rgba(grid, pal_bytes: tuple, transparent_zero: bool = True, bevel: bool = True) -> list:
-    rgba = tile_to_rgba(grid, pal_bytes, transparent_zero=transparent_zero)
-    s2 = scale2x_rgba(rgba)
-    s4 = scale2x_rgba(s2)
-    return shade_16bit(s4) if bevel else s4
+    """Upscale a 2bpp index grid 4x using clean Hyllian 4xBR edge-directed pixel art."""
+    return xbr4x_tile_rgba(grid, pal_bytes, transparent_zero=transparent_zero, smooth=True)
 
 
 def save_rgba_pngs_ps(jobs: list):
