@@ -30,6 +30,10 @@ BATTLE_SPR_PALETTES = [
     (0x0F, 0x18, 0x37, 0x26),  # Ochre/Brown skin
     (0x0F, 0x00, 0x10, 0x20),  # Grey/Silver steel
     (0x0F, 0x28, 0x37, 0x26),  # Yellow/Gold Yellow Scarves
+    (0x0F, 0x16, 0x27, 0x38),  # Battle Fire/Torch/Soldier (pal[160..168], $AD51)
+    (0x0F, 0x02, 0x21, 0x20),  # Battle Navy/Water (pal[170])
+    (0x0F, 0x17, 0x28, 0x38),  # Battle Straw/Gold (pal[171])
+    (0x0F, 0x27, 0x38, 0x20),  # Battle Gold/White (pal[172])
 ]
 
 OVERWORLD_SPR_PALETTES = [
@@ -41,6 +45,10 @@ OVERWORLD_SPR_PALETTES = [
     (0x0F, 0x17, 0x28, 0x38),  # Straw / Yellow Scarves
     (0x0F, 0x02, 0x21, 0x20),  # Navy / Water Sailor
     (0x0F, 0x16, 0x27, 0x38),  # Torch / Fire / Soldier
+    (0x0F, 0x00, 0x10, 0x20),  # Wind / Rock / Smoke VFX (pal[169])
+    (0x0F, 0x27, 0x38, 0x20),  # Gold / White VFX (pal[172])
+    (0x0F, 0x20, 0x37, 0x26),  # Red / Cream VFX (pal[193])
+    (0x0F, 0x20, 0x21, 0x01),  # Blue Accent VFX
 ]
 
 
@@ -93,6 +101,18 @@ def _extract_battle_frames(rom: bytes) -> list:
             fsig = b"".join(ft4)
             if fsig not in seen:
                 seen[fsig] = ft4
+    # Also include 16x16 col-major battle frames in Banks 0x0C..0x0D (0x18000..0x1BFFF)
+    for foff in range(0x18000, 0x1C000, 0x40):
+        t4 = [rom[foff + k * 16 : foff + (k + 1) * 16] for k in range(4)]
+        if not any(any(x) for x in t4):
+            continue
+        sig = b"".join(t4)
+        if sig not in seen:
+            seen[sig] = t4
+        ft4 = _hflip_colmajor_4(t4)
+        fsig = b"".join(ft4)
+        if fsig not in seen:
+            seen[fsig] = ft4
     return list(seen.values())
 
 

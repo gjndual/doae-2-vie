@@ -164,22 +164,35 @@ def render_portrait_sheets_ps(out_dir: Path, portraits: list, flipped: bool):
     return sheet_map
 
 
-def _emit_rules_for_orientation(portraits, grids, sheet_map, tag_prefix: str, cond_lines: list, tile_specs: list, imgs: list):
-    # Add <img> declarations for all sheets used
-    used_sheets = sorted({v[0] for v in sheet_map.values()})
-    for sh in used_sheets:
-        imgs.append(sh)
+def _emit_portrait_rules(norm_grids, norm_map, flip_grids, flip_map, cond_lines: list, tile_specs: list, imgs: list):
+    """Emit Mesen HD tile rules for both normal and flipped portraits using a unified conflict table."""
+    orientations = [
+        ("pn", norm_grids, norm_map),
+        ("pf", flip_grids, flip_map),
+    ]
+    for _, _, smap in orientations:
+        for sh in sorted({v[0] for v in smap.values()}):
+            imgs.append(sh)
 
-    # Index where each tile_hex appears: tile_hex -> list of (pidx, r, c)
+    ZERO_TILE = "0" * 32
+    SOLID_TILE = "FFFFFFFFFFFFFFFF0000000000000000"
+
+    # Unified list of all grids across both orientations so a tile unique in one
+    # orientation is never emitted unconditionally if it also appears in the other.
+    all_entries = []  # (tag_prefix, pidx, grid, sheet_map)
+    for tag_prefix, grids, smap in orientations:
+        for pidx, g in enumerate(grids):
+            all_entries.append((tag_prefix, pidx, g, smap))
+
+    all_grids = [e[2] for e in all_entries]
     occ = defaultdict(list)
-    for pidx, g in enumerate(grids):
+    for gidx, g in enumerate(all_grids):
         for r in range(6):
             for c in range(6):
                 th = g[r][c]
-                if any(c2 != "0" for c2 in th):
-                    occ[th].append((pidx, r, c))
+                if th != ZERO_TILE:
+                    occ[th].append((gidx, r, c))
 
-    ZERO_TILE = "0" * 32
     emitted_conds = set()
 
     # Deterministic neighbor search order: orthogonal & nearby offsets first
@@ -190,22 +203,24 @@ def _emit_rules_for_orientation(portraits, grids, sheet_map, tag_prefix: str, co
                 if (dr != 0 or dc != 0) and (abs(dr) + abs(dc) == dist):
                     nbr_offsets.append((dr, dc))
 
-    for pidx, g in enumerate(grids):
-        sh, bx, by = sheet_map[pidx]
+    missing_count = 0
+    for gidx, (tag_prefix, pidx, g, smap) in enumerate(all_entries):
+        sh, bx, by = smap[pidx]
         for r in range(6):
             for c in range(6):
                 th = g[r][c]
                 if th == ZERO_TILE:
                     continue
-                conflicts = [x for x in occ[th] if x[0] != pidx]
+                px, py = bx + c * 32, by + r * 32
+                conflicts = [x for x in occ[th] if x[0] != gidx]
                 if not conflicts:
-                    # Strictly unique tile -> direct replacement across palettes
-                    px, py = bx + c * 32, by + r * 32
                     for pal in PORTRAIT_PALETTES:
                         tile_specs.append(("", sh, th, pal, px, py))
                     continue
 
-                # Find single distinguishing neighbor (dr, dc)
+                # Collect candidate neighbors across the full 6x6 portrait grid
+                valid_singles = []
+                solid_singles = []
                 chosen_nbr = None
                 for dr, dc in nbr_offsets:
                     nr, nc = r + dr, c + dc
@@ -214,40 +229,63 @@ def _emit_rules_for_orientation(portraits, grids, sheet_map, tag_prefix: str, co
                     nth = g[nr][nc]
                     if nth == ZERO_TILE:
                         continue
-                    ok = True
-                    for opidx, orr, occ_c in conflicts:
-                        onr, onc = orr + dr, occ_c + dc
-                        if 0 <= onr < 6 and 0 <= onc < 6 and grids[opidx][onr][onc] == nth:
-                            ok = False
+                    rem = {
+                        (ogidx, orr, occ_c)
+                        for (ogidx, orr, occ_c) in conflicts
+                        if 0 <= orr + dr < 6 and 0 <= occ_c + dc < 6 and all_grids[ogidx][orr + dr][occ_c + dc] == nth
+                    }
+                    if not rem:
+                        if nth != SOLID_TILE:
+                            chosen_nbr = [(dr, dc, nth)]
                             break
-                    if ok:
-                        chosen_nbr = [(dr, dc, nth)]
-                        break
+                        if not solid_singles:
+                            solid_singles.append((dr, dc, nth, rem))
+                        continue
+                    if len(rem) < len(conflicts):
+                        entry = (dr, dc, nth, rem)
+                        if nth == SOLID_TILE:
+                            solid_singles.append(entry)
+                        else:
+                            valid_singles.append(entry)
 
+                if chosen_nbr is None and solid_singles and not solid_singles[0][3]:
+                    d0, c0, t0, _ = solid_singles[0]
+                    chosen_nbr = [(d0, c0, t0)]
+
+                candidates = valid_singles + solid_singles
                 if chosen_nbr is None:
-                    # Try pair of distinguishing neighbors
-                    valid_singles = []
-                    for dr, dc in nbr_offsets[:24]:
-                        nr, nc = r + dr, c + dc
-                        if 0 <= nr < 6 and 0 <= nc < 6 and g[nr][nc] != ZERO_TILE:
-                            rem = {
-                                (opidx, orr, occ_c)
-                                for (opidx, orr, occ_c) in conflicts
-                                if 0 <= orr + dr < 6 and 0 <= occ_c + dc < 6 and grids[opidx][orr + dr][occ_c + dc] == g[nr][nc]
-                            }
-                            if len(rem) < len(conflicts):
-                                valid_singles.append((dr, dc, g[nr][nc], rem))
-                    for i1 in range(len(valid_singles)):
-                        d1, c1, t1, rem1 = valid_singles[i1]
-                        for i2 in range(i1 + 1, len(valid_singles)):
-                            d2, c2, t2, rem2 = valid_singles[i2]
+                    # Try pair of distinguishing neighbors (prefer fewest remaining conflicts)
+                    ordered = sorted(candidates, key=lambda x: (x[2] == SOLID_TILE, len(x[3])))
+                    for i1 in range(len(ordered)):
+                        d1, c1, t1, rem1 = ordered[i1]
+                        for i2 in range(i1 + 1, len(ordered)):
+                            d2, c2, t2, rem2 = ordered[i2]
                             if not (rem1 & rem2):
                                 chosen_nbr = [(d1, c1, t1), (d2, c2, t2)]
                                 break
                         if chosen_nbr is not None:
                             break
 
-                px, py = bx + c * 32, by + r * 32
+                if chosen_nbr is None:
+                    # Try triple of distinguishing neighbors for deeply shared bottom/edge rows
+                    ordered = sorted(candidates, key=lambda x: (x[2] == SOLID_TILE, len(x[3])))
+                    for i1 in range(min(24, len(ordered))):
+                        d1, c1, t1, rem1 = ordered[i1]
+                        for i2 in range(i1 + 1, len(ordered)):
+                            d2, c2, t2, rem2 = ordered[i2]
+                            rem12 = rem1 & rem2
+                            if len(rem12) == len(rem1):
+                                continue
+                            for i3 in range(i2 + 1, len(ordered)):
+                                d3, c3, t3, rem3 = ordered[i3]
+                                if not (rem12 & rem3):
+                                    chosen_nbr = [(d1, c1, t1), (d2, c2, t2), (d3, c3, t3)]
+                                    break
+                            if chosen_nbr is not None:
+                                break
+                        if chosen_nbr is not None:
+                            break
+
                 if chosen_nbr:
                     for pal in PORTRAIT_PALETTES:
                         cnames = []
@@ -259,6 +297,11 @@ def _emit_rules_for_orientation(portraits, grids, sheet_map, tag_prefix: str, co
                             cnames.append(cname)
                         prefix_cond = "[" + "&".join(cnames) + "]"
                         tile_specs.append((prefix_cond, sh, th, pal, px, py))
+                else:
+                    missing_count += 1
+
+    if missing_count:
+        print(f"WARNING: {missing_count} portrait tile(s) could not be disambiguated!")
 
 
 def generate_portraits(out_dir: Path) -> dict:
@@ -273,7 +316,6 @@ def generate_portraits(out_dir: Path) -> dict:
     flip_map = render_portrait_sheets_ps(out_dir, portraits, flipped=True)
 
     imgs, conds, tile_specs = [], [], []
-    _emit_rules_for_orientation(portraits, norm_grids, norm_map, "pn", conds, tile_specs, imgs)
-    _emit_rules_for_orientation(portraits, flip_grids, flip_map, "pf", conds, tile_specs, imgs)
+    _emit_portrait_rules(norm_grids, norm_map, flip_grids, flip_map, conds, tile_specs, imgs)
     print(f"HD Portraits: {len(portraits)} portraits -> {len(imgs)} sheets, {len(conds)} conditions, {len(tile_specs)} rules")
     return {"imgs": imgs, "conditions": conds, "tile_specs": tile_specs}

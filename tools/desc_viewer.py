@@ -434,14 +434,17 @@ def compress_entries():
         "blob_0e": blob_0e,
         "blob_2b": blob_2b,
         "chunks": [
-            (0x2C, BANK_2D_CPU, n_2d, 0, s1),
-            (0x0E, BANK_0E_CPU, n_0e, s1, s2),
-            (0x2A, BANK_2B_CPU, n_2b, s2, 175),
+            c for c in (
+                (0x2C, BANK_2D_CPU, n_2d, 0, s1),
+                (0x0E, BANK_0E_CPU, n_0e, s1, s2),
+                (0x2A, BANK_2B_CPU, n_2b, s2, 175),
+            )
+            if c[2] > 0
         ],
     }
 
 
-def _build_ram_snippets(b2b_entry: int) -> tuple[bytes, bytes, bytes, bytes, dict]:
+def _build_ram_snippets(b2b_entry: int) -> tuple[bytes, bytes, bytes, bytes, bytes, dict]:
     """Assemble position-dependent RAM trampolines using Asm6502 so branch offsets are always exact."""
     t_bin, t_lbl = Asm6502(0x0600).assemble("""
 call_cb4e:
@@ -486,9 +489,23 @@ call_2b:
     LDA #$2A
     JSR $C6E5
     JSR ${b2b_entry:04X}
-    JMP ${t_lbl['restore_1e']:04X}
+    LDA #$1E
+    JMP $C6E5
 """)
     assert len(c2b_bin) <= 0x10  # fits in $0300..$030F
+
+    sr_bin, _ = Asm6502(0x0310).assemble("""
+shop_rd:
+    LDA #$34
+    JSR $C6E5           ; map Bank 0x34/0x35 without clobbering $43 (preserves Y)
+    LDY $5B
+    LDA ($6E), Y        ; read shop item ID from Bank 0x35
+    STA $04
+    LDX #$00
+    STX $038D
+    RTS
+""")
+    assert len(sr_bin) <= 0x20  # fits in $0310..$032F
 
     rh_bin, _ = Asm6502(0x0310).assemble("""
 ram_hdr:
@@ -548,10 +565,10 @@ call_cb4e_close:
     JMP $C6E5
 """)
     assert len(cclose_bin) == 8  # $03D0..$03D7 (untouched by $CB4E/$C759/$DDDE/$CFA9)
-    return t_bin, c2b_bin, rh_bin, cclose_bin, t_lbl
+    return t_bin, c2b_bin, rh_bin, sr_bin, cclose_bin, t_lbl
 
 
-def _build_bank2b_line0_source(rh_bin: bytes) -> str:
+def _build_bank2b_line0_source(rh_bin: bytes, sr_bin: bytes) -> str:
     lbl_cong = ", ".join(f"${b:02X}" for b in font_vi.encode_2row("Công:"))
     lbl_thu = ", ".join(f"${b:02X}" for b in font_vi.encode_2row("Thủ:"))
     lbl_muu = ", ".join(f"${b:02X}" for b in font_vi.encode_2row("Mưu:"))
@@ -566,13 +583,23 @@ def _build_bank2b_line0_source(rh_bin: bytes) -> str:
     tag_offs_s = ", ".join(f"${o:02X}" for o in tag_offs)
     item_tags_s = ", ".join(f"${item_tag_index(i):02X}" for i in range(0x54, 0x80))
     rh_hex_s = ", ".join(f"${b:02X}" for b in rh_bin)
+    sr_hex_s = ", ".join(f"${b:02X}" for b in sr_bin)
 
     return f"""
-; --- Bank 0x2B Tail: Line 0 Header Formatter (writes $0370..$0381) + Battle 20x8 box ---
+; --- Bank 0x2B Tail: Line 0 Header Formatter (writes $0370..$0381) + Battle 20x8 box + Shop reader ---
 build_line0_2b:
-    LDA $038D
-    BPL .do_hdr
+    BIT $038D
+    BPL .chk_shop_2b
     JMP .box8_2b
+.chk_shop_2b:
+    BVC .do_hdr
+    LDX #${len(sr_bin)-1:02X}
+.cp_sr:
+    LDA shop_rd_bytes, X
+    STA $0310, X
+    DEX
+    BPL .cp_sr
+    JMP $0310
 .do_hdr:
     LDX #${len(rh_bin)-1:02X}
 .cp_hdr:
@@ -785,6 +812,8 @@ build_line0_2b:
 
 ram_hdr_bytes:
     .byte {rh_hex_s}
+shop_rd_bytes:
+    .byte {sr_hex_s}
 lbl_cong:
     .byte {lbl_cong}
 lbl_thu:
@@ -885,8 +914,10 @@ desc_entry:
     JMP .got_item_mask
 
 .menu_1a:
-    LDY $5B
-    LDA ($6E), Y
+    LDA #$40            ; $6E/$6F points into Bank 0x35 ($A000..$BFFF), so read via Bank 0x2B -> RAM stub
+    STA $038D
+    JSR .run_2b
+    LDA $04
     JMP .got_item_mask
 
 .menu_2f:
@@ -1284,6 +1315,8 @@ desc_entry:
     CPX #$11
     BCC .psh_sv
 
+    LDA #$00
+    STA $7B             ; Battle Tactics ($36/$37/$38) & Hook B (0x08/0x07) index from $7B=0 during CB4E
     TSX
     LDA $73
     BEQ .close_ow
@@ -1318,8 +1351,6 @@ desc_entry:
     LDX #$24            ; Storage: redraw Leave/Get (bottom-right)
     JSR $03D0
 .close_ow_single:
-    LDA #$00
-    STA $7B             ; Battle Tactics ($36/$37/$38) & Hook B index from $7B=0 during CB4E
     TSX
     LDA $0110, X        ; SV_50
     TAX
@@ -1354,12 +1385,12 @@ dict_b:
 def _assemble_all(pack: dict):
     """Build Bank 0x2B header formatter + RAM snippets + Bank 0x1F core."""
     assert len(pack["blob_2b"]) == 0, "Expected 2D + 0E to fit all 175 entries before Bank 2B!"
-    _, _, rh_bin, _, _ = _build_ram_snippets(BANK_2B_CPU)
-    b2b_bin, b2b_lbl = Asm6502(BANK_2B_CPU).assemble(_build_bank2b_line0_source(rh_bin))
+    _, _, rh_bin, sr_bin, _, _ = _build_ram_snippets(BANK_2B_CPU)
+    b2b_bin, b2b_lbl = Asm6502(BANK_2B_CPU).assemble(_build_bank2b_line0_source(rh_bin, sr_bin))
     assert len(b2b_bin) <= BANK_2B_END - BANK_2B_CPU, (
         f"Bank 0x2B overflow: {len(b2b_bin)}B > {BANK_2B_END - BANK_2B_CPU}B"
     )
-    t_bin, c2b_bin, _, cclose_bin, t_lbl = _build_ram_snippets(b2b_lbl["build_line0_2b"])
+    t_bin, c2b_bin, _, _, cclose_bin, t_lbl = _build_ram_snippets(b2b_lbl["build_line0_2b"])
     b1f_bin, b1f_lbl = Asm6502(BANK_1F_CPU).assemble(_build_bank1f_source(pack, t_bin, c2b_bin, cclose_bin, t_lbl))
     assert len(b1f_bin) <= BANK_1F_END - BANK_1F_CPU, (
         f"Bank 0x1F overflow: {len(b1f_bin)}B > {BANK_1F_END - BANK_1F_CPU}B"

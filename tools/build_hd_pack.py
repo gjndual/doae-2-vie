@@ -64,6 +64,162 @@ BORDER_AND_ICON_TILES = {
     0x7D, 0x7E,
 }
 
+# Font tiles loaded into OAM Sprite PPU $0000 in battle (0x7957A: '0'..'9' + space) + HUD cursor/icons
+SPRITE_FONT_TIDS = set(range(0x00, 0x0B)) | {0x0E, 0x4E, 0x53, 0x70, 0x71}
+SPRITE_FONT_PALETTES = [
+    "FF" + p[2:]
+    for p in dict.fromkeys(
+        TEXT_PALETTES_MODE1
+        + [
+            "0F202020",
+            "0F302020",
+            "0F200010",
+            "0F202515",
+            "0F202516",
+            "0F202828",
+            "0F202101",
+            "0F302818",
+            "0F162738",
+            "0F022120",
+            "0F172838",
+            "0F273820",
+            "0F273601",
+            "0F2B3607",
+            "0F123720",
+            "0F123726",
+            "0F183726",
+            "0F001020",
+            "0F372026",
+            "0F372226",
+        ]
+    )
+]
+
+
+def _smooth_hi_mask(mask: list, passes: int = 2) -> list:
+    """Smooth a 128x128 binary mask with a strided neighborhood filter."""
+    s = len(mask)
+    cur = mask
+    for _ in range(passes):
+        nxt = [[0.0] * s for _ in range(s)]
+        for y in range(s):
+            for x in range(s):
+                acc, cnt = 0.0, 0.0
+                for dy in (-3, -1, 1, 3):
+                    yy = max(0, min(s - 1, y + dy))
+                    row = cur[yy]
+                    for dx in (-3, -1, 1, 3):
+                        xx = max(0, min(s - 1, x + dx))
+                        acc += row[xx]
+                        cnt += 1.0
+                nxt[y][x] = 1.0 if acc / cnt >= 0.5 else 0.0
+        cur = nxt
+    return cur
+
+
+def _render_border_or_icon_32(tid: int, patched_font: bytes) -> list:
+    """Render crisp 32x32 anti-aliased HD UI borders, symmetric corners, and battle/menu icons."""
+    S = 128
+    mask = [[0.0] * S for _ in range(S)]
+
+    def fill_rect(x0, y0, x1, y1):
+        for y in range(max(0, int(y0)), min(S, int(y1))):
+            row = mask[y]
+            for x in range(max(0, int(x0)), min(S, int(x1))):
+                row[x] = 1.0
+
+    def fill_poly(pts):
+        n = len(pts)
+        ys = [p[1] for p in pts]
+        for y in range(max(0, int(min(ys))), min(S, int(max(ys)) + 1)):
+            py = y + 0.5
+            xs = []
+            for i in range(n):
+                x1, y1 = pts[i]
+                x2, y2 = pts[(i + 1) % n]
+                if (y1 <= py < y2) or (y2 <= py < y1):
+                    xs.append(x1 + (py - y1) * (x2 - x1) / (y2 - y1))
+            xs.sort()
+            for i in range(0, len(xs) - 1, 2):
+                for x in range(max(0, int(round(xs[i]))), min(S, int(round(xs[i + 1])))):
+                    mask[y][x] = 1.0
+
+    def _xbr_smoothed_128(tile_id: int) -> list:
+        t8 = patched_font[tile_id * 8 : (tile_id + 1) * 8]
+        grid = [[(1 if (row >> (7 - x)) & 1 else 0) for x in range(8)] for row in t8]
+        ig32 = hd_common.xbr4x_index_grid(grid, (0x0F, 0x20, 0x20, 0x20))
+        tmp = [[1.0 if ig32[y // 4][x // 4] else 0.0 for x in range(S)] for y in range(S)]
+        return _smooth_hi_mask(tmp, passes=2)
+
+    if tid == 0x0C:
+        fill_rect(0, 0, S, 16)
+        fill_rect(0, 32, S, 48)
+    elif tid == 0x0D:
+        fill_rect(0, 80, S, 96)
+        fill_rect(0, 112, S, 128)
+    elif tid == 0x7D:
+        fill_rect(0, 0, 16, S)
+        fill_rect(32, 0, 48, S)
+    elif tid == 0x7E:
+        fill_rect(80, 0, 96, S)
+        fill_rect(112, 0, 128, S)
+    elif tid == 0x70:
+        fill_poly([(26.0, 14.0), (108.0, 64.0), (26.0, 114.0)])
+    elif tid == 0x71:
+        fill_poly([(14.0, 40.0), (114.0, 40.0), (64.0, 112.0)])
+    elif tid == 0x0E:
+        fill_poly([(64, 12), (76, 52), (116, 64), (76, 76), (64, 116), (52, 76), (12, 64), (52, 52)])
+        fill_poly([(30, 30), (64, 48), (98, 30), (80, 64), (98, 98), (64, 80), (30, 98), (48, 64)])
+    elif tid in (0x0B, 0x6D, 0x6E, 0x6F):
+        # Symmetrical smoothed base from 0x0B (top-left), mirrored to match 0x6F/0x6D/0x6E
+        base = _xbr_smoothed_128(0x0B)
+        hflip = tid in (0x6E, 0x6F)
+        vflip = tid in (0x6D, 0x6E)
+        for y in range(S):
+            sy = (S - 1 - y) if vflip else y
+            for x in range(S):
+                sx = (S - 1 - x) if hflip else x
+                mask[y][x] = base[sy][sx]
+    else:
+        mask = _xbr_smoothed_128(tid)
+
+    # Downsample 128x128 -> 32x32 alpha coverage
+    cov = [[0.0] * 32 for _ in range(32)]
+    for y in range(32):
+        for x in range(32):
+            acc = 0.0
+            for sy in range(4):
+                row = mask[y * 4 + sy]
+                for sx in range(4):
+                    acc += row[x * 4 + sx]
+            cov[y][x] = acc / 16.0
+
+    rgba = [[(0, 0, 0, 0)] * 32 for _ in range(32)]
+    for y in range(32):
+        for x in range(32):
+            fg = cov[y][x]
+            if tid in (0x0C, 0x0D):
+                sh = cov[y - 1][x] if y > 0 else 0.0
+            elif tid in (0x7D, 0x7E):
+                sh = cov[y][x - 1] if x > 0 else 0.0
+            else:
+                sh = cov[y - 1][x - 1] if (y > 0 and x > 0) else 0.0
+            if fg <= 0.01 and sh <= 0.01:
+                continue
+            shade = 255 if y < 14 else (246 if y < 24 else 238)
+            if fg >= 0.99:
+                rgba[y][x] = (shade, shade, min(255, shade + 2), 255)
+            else:
+                sh_a = sh * (215.0 / 255.0) * (1.0 - fg)
+                out_a = fg + sh_a
+                if out_a <= 0.01:
+                    continue
+                r = (fg * shade + sh_a * 16.0) / out_a
+                g = (fg * shade + sh_a * 16.0) / out_a
+                b = (fg * min(255, shade + 2) + sh_a * 20.0) / out_a
+                rgba[y][x] = (int(round(r)), int(round(g)), int(round(b)), int(round(out_a * 255.0)))
+    return rgba
+
 
 def generate_font_hd(rom: bytes, out_dir: Path) -> dict:
     """Render 512x384 PNG (16x12 grid of 32x32 glyphs) + emit HD font & 2-row merged rules."""
@@ -114,13 +270,10 @@ def generate_font_hd(rom: bytes, out_dir: Path) -> dict:
         spec_p = td_p / "font_spec.json"
         spec_p.write_text(json.dumps({"chars": spec_items, "tones": tone_items}, ensure_ascii=False), encoding="utf-8")
 
-        # Also pre-render Scale2x pixel art for borders & icons (clean 32x32 RGBA)
+        # Pre-render seamless supersampled 32x32 pixel art for borders & icons
         icon_jobs = []
         for tid in sorted(BORDER_AND_ICON_TILES):
-            t8 = patched_font[tid * 8 : (tid + 1) * 8]
-            grid = [[(1 if (row >> (7 - x)) & 1 else 0) for x in range(8)] for row in t8]
-            pal_w = (0x0F, 0x20, 0x20, 0x20)
-            hd32 = hd_common.upscale4x_tile_rgba(grid, pal_w, transparent_zero=True, bevel=(tid in (0x0E, 0x4E, 0x53, 0x70, 0x71)))
+            hd32 = _render_border_or_icon_32(tid, patched_font)
             raw_icon = td_p / f"icon_{tid:02X}.raw"
             raw_icon.write_bytes(hd_common.pack_rgba_grid_to_bgra(hd32))
             icon_jobs.append(((tid % 16) * 32, (tid // 16) * 32, str(raw_icon)))
@@ -340,6 +493,9 @@ def generate_font_hd(rom: bytes, out_dir: Path) -> dict:
         h3 = hash_mode3(t8)
         for pal in all_mode3_pals:
             tile_specs.append(("", "font_hd.png", h3, pal, px, py, "Y" if pal == "0F200F20" else "N"))
+        if tid in SPRITE_FONT_TIDS:
+            for pal in SPRITE_FONT_PALETTES:
+                tile_specs.append(("", "font_hd.png", h1, pal, px, py, "Y" if pal == "FF200F20" else "N"))
 
     # 3. Extended 1bpp 0x80..0xBF (Mode 1, Mode 2 & Mode 3 b8+b8 for $C033/$9A23 6x2 status/battle officer names)
     for tid in range(0x80, 0xC0):
@@ -357,6 +513,9 @@ def generate_font_hd(rom: bytes, out_dir: Path) -> dict:
         h3 = hash_mode3(t8)
         for pal in all_mode3_pals:
             tile_specs.append(("", "font_hd.png", h3, pal, px, py, "Y" if pal == "0F200F20" else "N"))
+        if tid in SPRITE_FONT_TIDS:
+            for pal in SPRITE_FONT_PALETTES:
+                tile_specs.append(("", "font_hd.png", h1, pal, px, py, "Y" if pal == "FF200F20" else "N"))
 
     print(f"HD Font: 128 base + 64 merged glyphs -> {len(conds)} conditions, {len(tile_specs)} rules")
     return {"imgs": ["font_hd.png"], "conditions": conds, "tile_specs": tile_specs}

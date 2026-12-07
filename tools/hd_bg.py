@@ -20,6 +20,7 @@ def _collect_bg_pairs(rom: bytes) -> list:
 
     # 1. All 160 Map entries in Bank 26 ($B760 -> tileset 0..23, $B820/$B900 -> 4 BG palettes)
     ts_pals = set()
+    mode3_ts_pals = set()
     for mid in range(160):
         ts = b26[0x3760 + mid] & 0x1F
         if ts >= 24:
@@ -44,6 +45,41 @@ def _collect_bg_pairs(rom: bytes) -> list:
         for p4 in pals4:
             ts_pals.add((ts, p4))
 
+        # Map animation modes from Bank 20 $92BF (0x512BF)
+        b_anim = rom[0x512BF + (mid >> 1)]
+        anim_mode = (b_anim & 0x0F) if (mid & 1) else (b_anim >> 4)
+        if anim_mode == 1 and len(pals4) >= 2:
+            # $91D7: Overworld / map water BG Pal 1 cycling ($03E5/$03E6)
+            c3 = pals4[1][3]
+            ts_pals.add((ts, (0x0F, 0x00, 0x21, c3)))
+            ts_pals.add((ts, (0x0F, 0x21, 0x11, c3)))
+        elif anim_mode == 2 and len(pals4) >= 3:
+            # $91EF: Castle/interior BG Pal 2 cycling ($03EA/$03EB)
+            c1 = pals4[2][1]
+            ts_pals.add((ts, (0x0F, c1, 0x15, 0x27)))
+            ts_pals.add((ts, (0x0F, c1, 0x27, 0x15)))
+        elif anim_mode == 3:
+            # $9207: Town/Castle animated water tiles $FC..$FF (16 rotation steps)
+            for p4 in pals4:
+                mode3_ts_pals.add((ts, p4))
+        elif anim_mode == 4:
+            # $9271: Waterfall BG Pal 2 cycling ($03E9..$03EB)
+            ts_pals.add((ts, (0x0F, 0x20, 0x2C, 0x1C)))
+            ts_pals.add((ts, (0x0F, 0x2C, 0x1C, 0x20)))
+            ts_pals.add((ts, (0x0F, 0x1C, 0x20, 0x2C)))
+        elif anim_mode == 5 and len(pals4) >= 1:
+            # $9292: Fire/lava BG Pal 0 & 1 cycling
+            ts_pals.add((ts, (0x0F, pals4[0][1], 0x16, 0x26)))
+            ts_pals.add((ts, (0x0F, 0x06, 0x16, 0x27)))
+            ts_pals.add((ts, (0x0F, 0x16, 0x27, 0x06)))
+            ts_pals.add((ts, (0x0F, 0x27, 0x06, 0x16)))
+
+        # Bank 31 $E489: mid==5 cycles BG Pal 1 through 06/16/27
+        if mid == 5:
+            ts_pals.add((ts, (0x0F, 0x06, 0x16, 0x27)))
+            ts_pals.add((ts, (0x0F, 0x16, 0x27, 0x06)))
+            ts_pals.add((ts, (0x0F, 0x27, 0x06, 0x16)))
+
     for ts, p4 in sorted(ts_pals):
         ts_off = 0x20000 + ts * 0x800
         for tid in range(128):
@@ -52,34 +88,69 @@ def _collect_bg_pairs(rom: bytes) -> list:
             if any(t16):
                 pairs.add((t16, p4))
 
-    # 2. Battleground Arenas (Bank 0x18 $8000..$BFFF, loaded via $DFCD -> 54 tiles per arena)
-    lo_tbl = rom[0x7DFEF : 0x7DFEF + 25]
-    hi_tbl = rom[0x7E006 : 0x7E006 + 25]
-    for aidx in range(25):
+    # Runtime rotated water tiles (CHR-RAM $1FC8/$1FD8/$1FE8/$1FF8 = tiles 0x7C..0x7F plane 1)
+    wave_p1 = rom[0x51312:0x5131A]
+    wave_p2 = rom[0x5131A:0x51322]
+    for ts, p4 in sorted(mode3_ts_pals):
+        ts_off = 0x20000 + ts * 0x800
+        for a7 in range(16):
+            p1_rot = bytearray(8)
+            p2_rot = bytearray(8)
+            for y in range(8):
+                w = (wave_p2[y] << 8) | wave_p1[y]
+                for _ in range(a7):
+                    w = (w >> 1) | ((w & 1) << 15)
+                p1_rot[y] = w & 0xFF
+                p2_rot[y] = (w >> 8) & 0xFF
+            for tid, prot in ((0x7C, p1_rot), (0x7D, p2_rot), (0x7E, p1_rot), (0x7F, p2_rot)):
+                t_orig = rom[ts_off + tid * 16 : ts_off + (tid + 1) * 16]
+                t_rt = t_orig[:8] + bytes(prot)
+                if any(t_rt):
+                    pairs.add((t_rt, p4))
+
+    # 2. Battleground Arenas (Bank 0x18 $8000..$BFFF, loaded via $DFCA -> 54 tiles per arena)
+    # ROM $DFDF uses ADC #$C4 -> pal[196 + aidx] for 23 arenas (aidx 0..22), plus pal[193] BG0/2/3
+    lo_tbl = rom[0x7DFEF : 0x7DFEF + 23]
+    hi_tbl = rom[0x7E006 : 0x7E006 + 23]
+    battle_shared_bg_pals = [
+        (0x0F, 0x20, 0x37, 0x26),  # pal[193] BG0
+        (0x0F, 0x20, 0x25, 0x21),  # pal[193] BG2
+        (0x0F, 0x20, 0x28, 0x28),  # pal[193] BG3
+    ]
+    for aidx in range(23):
         addr = lo_tbl[aidx] | (hi_tbl[aidx] << 8)
         if addr < 0x8000 or addr >= 0xC000:
             continue
         bg_off = 0x30000 + (addr - 0x8000)
-        p_idx = 194 + aidx
+        p_idx = 196 + aidx
         paddr = b26[0x3820 + p_idx] | (b26[0x3900 + p_idx] << 8)
         if not (0xB900 <= paddr < 0xBFC0):
             continue
         poff = paddr - 0x8000
         pd = b26[poff : b26.find(0xFF, poff)]
         if len(pd) >= 4:
-            p4 = (0x0F, pd[1], pd[2], pd[3])
+            arena_pals = [(0x0F, pd[1], pd[2], pd[3])] + battle_shared_bg_pals
             for k in range(54):
                 if bg_off + (k + 1) * 16 <= 0x34000:
                     t16 = rom[bg_off + k * 16 : bg_off + (k + 1) * 16]
                     if any(t16):
-                        pairs.add((t16, p4))
+                        for p4 in arena_pals:
+                            pairs.add((t16, p4))
 
-    # 3. Title/Intro/Palace BG Tiles (Bank 0x1A = 0x34000..0x37FFF with pal[192]/Title pals)
+    # 3. Title/Intro/Palace BG Tiles (Bank 0x1A = 0x34000..0x37FFF with pal[183,187,192,219]/Title pals)
     extra_bg_pals = [
         (0x0F, 0x20, 0x0F, 0x20),
         (0x0F, 0x27, 0x15, 0x20),
         (0x0F, 0x2C, 0x1C, 0x20),
         (0x0F, 0x06, 0x16, 0x27),
+        (0x0F, 0x27, 0x38, 0x02),
+        (0x0F, 0x17, 0x27, 0x02),
+        (0x0F, 0x20, 0x32, 0x22),
+        (0x0F, 0x00, 0x10, 0x20),
+        (0x0F, 0x17, 0x2C, 0x20),
+        (0x0F, 0x15, 0x27, 0x38),
+        (0x0F, 0x27, 0x37, 0x2C),
+        (0x0F, 0x37, 0x27, 0x2C),
     ]
     for off in range(0x34000, 0x38000, 16):
         t16 = rom[off : off + 16]
