@@ -338,6 +338,11 @@
       "hex": "20442e3d64"
     },
     {
+      "name": "Status Wpn ($87A2) + Land ($87C0) + 4-tile Wpn names",
+      "offset": "0x787A2",
+      "hex": "a90c20dfe429070a0aa8a9fc48b9dd8720add5c868186901d0f260eaeaeaa90b20dfe429e04a4a4a186918a84cac87eaeaeaeaeaeaeaeaeaeaeaea0a0a0a0a1a384b3c2151440a1c2e440a12443d360f303e0a"
+    },
+    {
       "name": "Terrain (Đồng/Núi/Rừng/Biển)",
       "offset": "0x787F9",
       "hex": "0f5b3d361d68380a21773d3611384d3d"

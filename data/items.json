@@ -60,216 +60,216 @@
     "addr": "$8207",
     "hdr_hex": "6400",
     "en": "<4E>Short",
-    "vi": "<4E>ĐoảnĐao",
-    "desc_header": "Đoản Đao   Công:10",
-    "desc": "Vũ khí hệ Đao."
+    "vi": "<4E>ĐoảnKiếm",
+    "desc_header": "Đoản Kiếm  Công:10",
+    "desc": "Vũ khí hệ Kiếm."
   },
   {
     "id": "0x09",
     "addr": "$8210",
     "hdr_hex": "2c01",
     "en": "<4E>Copper",
-    "vi": "<4E>Đao Đồng",
-    "desc_header": "Đao Đồng   Công:20",
-    "desc": "Vũ khí hệ Đao."
+    "vi": "<4E>KiếmĐồng",
+    "desc_header": "Kiếm Đồng  Công:20",
+    "desc": "Vũ khí hệ Kiếm."
   },
   {
     "id": "0x0A",
     "addr": "$821A",
     "hdr_hex": "2003",
     "en": "<4E>Iron",
-    "vi": "<4E>Đao Sắt",
-    "desc_header": "Đao Sắt    Công:40",
-    "desc": "Vũ khí hệ Đao."
+    "vi": "<4E>Kiếm Sắt",
+    "desc_header": "Kiếm Sắt   Công:40",
+    "desc": "Vũ khí hệ Kiếm."
   },
   {
     "id": "0x0B",
     "addr": "$8222",
     "hdr_hex": "d007",
     "en": "<4E>Thunder",
-    "vi": "<4E>Đao Sấm",
-    "desc_header": "Đao Sấm    Công:80",
-    "desc": "Vũ khí hệ Đao."
+    "vi": "<4E>Kiếm Sấm",
+    "desc_header": "Kiếm Sấm   Công:80",
+    "desc": "Vũ khí hệ Kiếm."
   },
   {
     "id": "0x0C",
     "addr": "$822D",
     "hdr_hex": "8813",
     "en": "<4E>Dragon",
-    "vi": "<4E>Long Đao",
-    "desc_header": "Long Đao  Công:120",
-    "desc": "Thanh Long Yển Đao\nuy lực cực mạnh."
+    "vi": "<4E>LongKiếm",
+    "desc_header": "Long Kiếm Công:120",
+    "desc": "Vũ khí hệ Kiếm."
   },
   {
     "id": "0x0D",
     "addr": "$8237",
     "hdr_hex": "5000",
     "en": "<4F>Stone",
-    "vi": "<4E>ThươngĐá",
-    "desc_header": "Thương Đá  Công:10",
-    "desc": "Vũ khí hệ Thương."
+    "vi": "<4E>Phủ Đá",
+    "desc_header": "Phủ Đá     Công:10",
+    "desc": "Vũ khí hệ Rìu."
   },
   {
     "id": "0x0E",
     "addr": "$8240",
     "hdr_hex": "c800",
     "en": "<4F>Copper",
-    "vi": "<4E>Th.Đồng",
-    "desc_header": "Th.Đồng    Công:20",
-    "desc": "Vũ khí hệ Thương."
+    "vi": "<4E>Phủ Đồng",
+    "desc_header": "Phủ Đồng   Công:20",
+    "desc": "Vũ khí hệ Rìu."
   },
   {
     "id": "0x0F",
     "addr": "$824A",
     "hdr_hex": "f401",
     "en": "<4F>Iron",
-    "vi": "<4E>Th.Sắt",
-    "desc_header": "Thương Sắt Công:40",
-    "desc": "Vũ khí hệ Thương."
+    "vi": "<4E>Phủ Sắt",
+    "desc_header": "Phủ Sắt    Công:40",
+    "desc": "Vũ khí hệ Rìu."
   },
   {
     "id": "0x10",
     "addr": "$8252",
     "hdr_hex": "dc05",
     "en": "<4F>Steel",
-    "vi": "<4E>Th.Cương",
-    "desc_header": "Th.Cương   Công:80",
-    "desc": "Vũ khí hệ Thương."
+    "vi": "<4E>PhủCương",
+    "desc_header": "Phủ Cương  Công:80",
+    "desc": "Vũ khí hệ Rìu."
   },
   {
     "id": "0x11",
     "addr": "$825B",
     "hdr_hex": "7017",
     "en": "<4F>Fire",
-    "vi": "<4E>HỏaKích",
-    "desc_header": "Hỏa Kích  Công:120",
-    "desc": "Vũ khí hệ Thương."
+    "vi": "<4E>Hỏa Phủ",
+    "desc_header": "Hỏa Phủ   Công:120",
+    "desc": "Vũ khí hệ Rìu."
   },
   {
     "id": "0x12",
     "addr": "$8263",
     "hdr_hex": "5000",
     "en": "<50>Wood",
-    "vi": "<4E>Cung Gỗ",
-    "desc_header": "Cung Gỗ    Công:10",
-    "desc": "Vũ khí hệ Cung."
+    "vi": "<4E>ThươngGỗ",
+    "desc_header": "Thương Gỗ  Công:10",
+    "desc": "Vũ khí hệ Thương."
   },
   {
     "id": "0x13",
     "addr": "$826B",
     "hdr_hex": "c800",
     "en": "<50>Copper",
-    "vi": "<4E>CungĐồng",
-    "desc_header": "Cung Đồng  Công:20",
-    "desc": "Vũ khí hệ Cung."
+    "vi": "<4E>Th.Đồng",
+    "desc_header": "Th.Đồng    Công:20",
+    "desc": "Vũ khí hệ Thương."
   },
   {
     "id": "0x14",
     "addr": "$8275",
     "hdr_hex": "f401",
     "en": "<50>Iron",
-    "vi": "<4E>Cung Sắt",
-    "desc_header": "Cung Sắt   Công:40",
-    "desc": "Vũ khí hệ Cung."
+    "vi": "<4E>Th.Sắt",
+    "desc_header": "Thương Sắt Công:40",
+    "desc": "Vũ khí hệ Thương."
   },
   {
     "id": "0x15",
     "addr": "$827D",
     "hdr_hex": "dc05",
     "en": "<50>Steel",
-    "vi": "<4E>CugCương",
-    "desc_header": "Cung Cương Công:80",
-    "desc": "Vũ khí hệ Cung."
+    "vi": "<4E>Th.Cương",
+    "desc_header": "Th.Cương   Công:80",
+    "desc": "Vũ khí hệ Thương."
   },
   {
     "id": "0x16",
     "addr": "$8286",
     "hdr_hex": "8813",
     "en": "<50>Ice",
-    "vi": "<4E>Hàn Cung",
-    "desc_header": "Hàn Cung  Công:120",
-    "desc": "Vũ khí hệ Cung."
+    "vi": "<4E>Hàn Mâu",
+    "desc_header": "Hàn Mâu   Công:120",
+    "desc": "Vũ khí hệ Thương."
   },
   {
     "id": "0x17",
     "addr": "$828D",
     "hdr_hex": "7800",
     "en": "<51>Stone",
-    "vi": "<4E>Phủ Đá",
-    "desc_header": "Phủ Đá      Công:6",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>Cung Đá",
+    "desc_header": "Cung Đá     Công:6",
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x18",
     "addr": "$8296",
     "hdr_hex": "9001",
     "en": "<51>Copper",
-    "vi": "<4E>Phủ Đồng",
-    "desc_header": "Phủ Đồng   Công:12",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>CungĐồng",
+    "desc_header": "Cung Đồng  Công:12",
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x19",
     "addr": "$82A0",
     "hdr_hex": "e803",
     "en": "<51>Iron",
-    "vi": "<4E>Phủ Sắt",
-    "desc_header": "Phủ Sắt    Công:24",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>Cung Sắt",
+    "desc_header": "Cung Sắt   Công:24",
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x1A",
     "addr": "$82A8",
     "hdr_hex": "b80b",
     "en": "<51>Steel",
-    "vi": "<4E>PhủCương",
-    "desc_header": "Phủ Cương  Công:50",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>CugCương",
+    "desc_header": "Cung Cương Công:50",
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x1B",
     "addr": "$82B1",
     "hdr_hex": "7017",
     "en": "<51>Flame",
-    "vi": "<4E>Hỏa Phủ",
-    "desc_header": "Hỏa Phủ    Công:70",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>Hỏa Cung",
+    "desc_header": "Hỏa Cung   Công:70",
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x1C",
     "addr": "$82BA",
     "hdr_hex": "5000",
     "en": "<52>Stone",
-    "vi": "<4E>Kiếm Đá",
-    "desc_header": "Kiếm Đá    Công:10",
-    "desc": "Vũ khí hệ Kiếm."
+    "vi": "<4E>Đao Đá",
+    "desc_header": "Đao Đá     Công:10",
+    "desc": "Vũ khí hệ Đao."
   },
   {
     "id": "0x1D",
     "addr": "$82C3",
     "hdr_hex": "9600",
     "en": "<52>Copper",
-    "vi": "<4E>KiếmĐồng",
-    "desc_header": "Kiếm Đồng  Công:20",
-    "desc": "Vũ khí hệ Kiếm."
+    "vi": "<4E>Đao Đồng",
+    "desc_header": "Đao Đồng   Công:20",
+    "desc": "Vũ khí hệ Đao."
   },
   {
     "id": "0x1E",
     "addr": "$82CD",
     "hdr_hex": "9001",
     "en": "<52>Iron",
-    "vi": "<4E>Kiếm Sắt",
-    "desc_header": "Kiếm Sắt   Công:40",
-    "desc": "Vũ khí hệ Kiếm."
+    "vi": "<4E>Đao Sắt",
+    "desc_header": "Đao Sắt    Công:40",
+    "desc": "Vũ khí hệ Đao."
   },
   {
     "id": "0x1F",
     "addr": "$82D5",
     "hdr_hex": "e803",
     "en": "<52>Steel",
-    "vi": "<4E>K.Cương",
-    "desc_header": "Kiếm Cương Công:80",
-    "desc": "Vũ khí hệ Kiếm."
+    "vi": "<4E>ĐaoCương",
+    "desc_header": "Đao Cương  Công:80",
+    "desc": "Vũ khí hệ Đao."
   },
   {
     "id": "0x20",
@@ -278,7 +278,7 @@
     "en": "<52>QingLong",
     "vi": "<4E>ThanhLg",
     "desc_header": "Thanh Long   C:120",
-    "desc": "Vũ khí hệ Kiếm."
+    "desc": "Thanh Long Yển Đao\nuy lực cực mạnh."
   },
   {
     "id": "0x21",
@@ -294,9 +294,9 @@
     "addr": "$82F6",
     "hdr_hex": "e02e",
     "en": "<52>Emperor",
-    "vi": "<4E>Đế Kiếm",
-    "desc_header": "Đế Kiếm   Công:150",
-    "desc": "Vũ khí hệ Kiếm."
+    "vi": "<4E>Đế Đao",
+    "desc_header": "Đế Đao    Công:150",
+    "desc": "Vũ khí hệ Đao."
   },
   {
     "id": "0x23",
@@ -305,7 +305,7 @@
     "en": "<52>CunYu",
     "vi": "<4E>Thôn Vũ",
     "desc_header": "Thôn Vũ   Công:200",
-    "desc": "Thần kiếm cực mạnh"
+    "desc": "Thần đao cực mạnh."
   },
   {
     "id": "0x24",
@@ -494,7 +494,7 @@
     "en": "<4E>NuLong",
     "vi": "<4E>Nộ Long",
     "desc_header": "Nộ Long   Công:200",
-    "desc": "Thần đao cực mạnh."
+    "desc": "Thần kiếm cực mạnh"
   },
   {
     "id": "0x39",
@@ -510,18 +510,18 @@
     "addr": "$83DD",
     "hdr_hex": "1027",
     "en": "<4F>Tiger",
-    "vi": "<4E>HổThương",
-    "desc_header": "Hổ Thương Công:150",
-    "desc": "Thần kích cực mạnh"
+    "vi": "<4E>Hổ Phủ",
+    "desc_header": "Hổ Phủ    Công:150",
+    "desc": "Thần phủ cực mạnh."
   },
   {
     "id": "0x3B",
     "addr": "$83E6",
     "hdr_hex": "1027",
     "en": "<4E>Barrage",
-    "vi": "<4E>LiênĐao",
-    "desc_header": "Liên Đao   Công:90",
-    "desc": "Đao liên hoàn\nđánh 2 lần 1 lượt."
+    "vi": "<4E>LiênKiếm",
+    "desc_header": "Liên Kiếm  Công:90",
+    "desc": "Kiếm liên hoàn\nđánh 2 lần 1 lượt."
   },
   {
     "id": "0x3C",
@@ -530,25 +530,25 @@
     "en": "<52>ZengZong",
     "vi": "<4E>ChTông",
     "desc_header": "Chính Tông   C:235",
-    "desc": "Thần kiếm cực mạnh"
+    "desc": "Thần đao cực mạnh."
   },
   {
     "id": "0x3D",
     "addr": "$83FD",
     "hdr_hex": "1027",
     "en": "<4F>Double",
-    "vi": "<4E>SongKích",
-    "desc_header": "Song Kích Công:120",
-    "desc": "Song kích cực mạnh\nđánh 2 lần 1 lượt."
+    "vi": "<4E>Song Phủ",
+    "desc_header": "Song Phủ  Công:120",
+    "desc": "Song phủ cực mạnh\nđánh 2 lần 1 lượt."
   },
   {
     "id": "0x3E",
     "addr": "$8407",
     "hdr_hex": "0000",
     "en": "<4F>Thunder",
-    "vi": "<4E>LôiKích",
-    "desc_header": "Lôi Kích  Công:235",
-    "desc": "Thần kích cực mạnh"
+    "vi": "<4E>Lôi Phủ",
+    "desc_header": "Lôi Phủ   Công:235",
+    "desc": "Thần phủ cực mạnh."
   },
   {
     "id": "0x3F",
@@ -564,36 +564,36 @@
     "addr": "$841E",
     "hdr_hex": "0000",
     "en": "<50>Dragon",
-    "vi": "<4E>LongCung",
-    "desc_header": "Long Cung Công:220",
-    "desc": "Thần cung cực mạnh"
+    "vi": "<4E>Long Mâu",
+    "desc_header": "Long Mâu  Công:220",
+    "desc": "Thần mâu cực mạnh."
   },
   {
     "id": "0x41",
     "addr": "$8428",
     "hdr_hex": "b888",
     "en": "<50>Void",
-    "vi": "<4E>LạcCung",
-    "desc_header": "Lạc Cung  Công:150",
-    "desc": "Thần cung cực mạnh"
+    "vi": "<4E>Lạc Mâu",
+    "desc_header": "Lạc Mâu   Công:150",
+    "desc": "Thần mâu cực mạnh."
   },
   {
     "id": "0x42",
     "addr": "$8430",
     "hdr_hex": "409c",
     "en": "<50>Power",
-    "vi": "<4E>CườngNỏ",
-    "desc_header": "Cường Nỏ  Công:200",
-    "desc": "Thần cung cực mạnh"
+    "vi": "<4E>CườngMâu",
+    "desc_header": "Cường Mâu Công:200",
+    "desc": "Thần mâu cực mạnh."
   },
   {
     "id": "0x43",
     "addr": "$8439",
     "hdr_hex": "0000",
     "en": "<50>Snake",
-    "vi": "<4E>Xà Cung",
-    "desc_header": "Xà Cung   Công:235",
-    "desc": "Thần cung cực mạnh"
+    "vi": "<4E>Xà Mâu",
+    "desc_header": "Xà Mâu    Công:235",
+    "desc": "Bát Xà Mâu\nuy lực cực mạnh."
   },
   {
     "id": "0x44",
@@ -609,9 +609,9 @@
     "addr": "$844A",
     "hdr_hex": "983a",
     "en": "<51>Ice",
-    "vi": "<4E>BăngPhủ",
-    "desc_header": "Băng Phủ   Công:90",
-    "desc": "Vũ khí hệ Rìu."
+    "vi": "<4E>Hàn Cung",
+    "desc_header": "Hàn Cung   Công:90",
+    "desc": "Thần cung cực mạnh"
   },
   {
     "id": "0x46",
@@ -672,18 +672,18 @@
     "addr": "$848B",
     "hdr_hex": "b888",
     "en": "<51>Halfmoon",
-    "vi": "<4E>BánNg",
+    "vi": "<4E>BánNg.",
     "desc_header": "Bán Nguyệt   C:120",
-    "desc": "Vũ khí hệ Rìu."
+    "desc": "Vũ khí hệ Cung."
   },
   {
     "id": "0x4D",
     "addr": "$8497",
     "hdr_hex": "0000",
     "en": "<4F>Thin",
-    "vi": "<4E>TếThương",
-    "desc_header": "Tế Thương Công:220",
-    "desc": "Thần kích cực mạnh"
+    "vi": "<4E>Tế Phủ",
+    "desc_header": "Tế Phủ    Công:220",
+    "desc": "Thần phủ cực mạnh."
   },
   {
     "id": "0x4E",

@@ -280,6 +280,21 @@ def build_intro_and_hud():
     terr_b = font_vi.encode_1tile("ĐồngNúi RừngBiển")
     assert len(terr_b) == 16
 
+    # Status screen "Khí:" ($87A2) & "Địa:" ($87C0) shared 4-tile printer + 6x4B weapon table at $87DD..$87F4
+    wpn_tbl = font_vi.encode_1tile("    KiếmRìu Mâu CungĐao ")
+    assert len(wpn_tbl) == 24
+    wpn_status_code = (
+        bytes.fromhex(
+            "A9 0C 20 DF E4 29 07 0A 0A A8"          # $87A2: officer wpn (0..5)*4 -> Y
+            "A9 FC 48 B9 DD 87 20 AD D5 C8 68 18 69 01 D0 F2 60"  # $87AC: print 4 tiles from $87DD,Y
+            "EA EA EA"                                # $87BD..$87BF
+            "A9 0B 20 DF E4 29 E0 4A 4A 4A 18 69 18 A8 4C AC 87"  # $87C0: terrain -> offset+24 -> JMP $87AC
+        )
+        + (b"\xea" * 12)                              # $87D1..$87DC
+        + wpn_tbl                                     # $87DD..$87F4
+    )
+    assert len(wpn_status_code) == 0x787F5 - 0x787A2
+
     # Formations: 6 x 8-byte slots at 0x794DA..0x79509 (each byte & 0x7F = base, bit7 = tone 0x72?
     # Note: bit7 only supports tone $72! So only words whose accented char takes acute/dot-less diacritic or uppercase/tilde/acute?
     # Wait: let's check $72 in font_vi: $72 = ACUTE (sắc)! So ONLY unaccented or acute-accented ('á','é','í','ó','ú','ý') work natively via bit7 -> $72!
@@ -336,6 +351,7 @@ def build_intro_and_hud():
         "intro_blocks": intro_blocks,
         "hud_patches": [
             {"name": "Army:", "offset": "0x78765", "hex": army_b.hex()},
+            {"name": "Status Wpn ($87A2) + Land ($87C0) + 4-tile Wpn names", "offset": "0x787A2", "hex": wpn_status_code.hex()},
             {"name": "Terrain (Đồng/Núi/Rừng/Biển)", "offset": "0x787F9", "hex": terr_b.hex()},
             {"name": "Exp. HUD inline ASM chars (K.N. )", "offsets": ["0x78FC4", "0x78FC9", "0x78FCE", "0x78FD3", "0x78FD8"], "hex": exp_b.hex()},
             {"name": "Exp. Status PPU (K.N. )", "offset": "0x794C3", "hex": exp_b.hex()},
