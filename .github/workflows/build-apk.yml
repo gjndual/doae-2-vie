@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
     inputs:
       rom_url:
-        description: 'Optional override URL to Destiny of an Emperor II (VI).nes (defaults to secret ROM_URL).'
+        description: 'Optional override URL to Destiny of an Emperor II (VI).nes (defaults to secret ROM_URL)'
         required: false
         default: ''
 
