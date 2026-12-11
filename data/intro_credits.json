@@ -350,11 +350,11 @@
     {
       "name": "Exp. HUD inline ASM chars (K.N. )",
       "offsets": [
-        "0x78FC4",
-        "0x78FC9",
-        "0x78FCE",
-        "0x78FD3",
-        "0x78FD8"
+        "0x78FBE",
+        "0x78FC3",
+        "0x78FC8",
+        "0x78FCD",
+        "0x78FD2"
       ],
       "hex": "1a631d630a"
     },
@@ -365,7 +365,7 @@
     },
     {
       "name": "Gold icon 0x6C->'V' HUD",
-      "offset": "0x78FAD",
+      "offset": "0x78FB5",
       "hex": "25"
     },
     {
