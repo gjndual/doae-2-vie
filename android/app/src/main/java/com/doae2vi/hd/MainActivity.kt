@@ -10,6 +10,8 @@ import android.view.View
 import android.widget.Button
 import android.widget.FrameLayout
 import android.widget.LinearLayout
+import android.widget.ProgressBar
+import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
@@ -31,7 +33,10 @@ import com.swordfish.radialgamepad.library.config.RadialGamePadConfig
 import com.swordfish.radialgamepad.library.config.SecondaryDialConfig
 import com.swordfish.radialgamepad.library.event.Event
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.merge
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
@@ -46,23 +51,38 @@ class MainActivity : AppCompatActivity() {
         private const val ASSET_MARKER = "assets_sync_version.txt"
         private const val SRAM_FILE = "doae2_vi.srm"
         private const val STATE_FILE = "quick_slot0.bin"
+        private const val HD_PROGRESS_FILE = ".load_progress"
         private const val TAG_SYNC = "Doae2Sync"
     }
+
+    private data class AssetCopyEntry(
+        val assetPath: String,
+        val destFile: File,
+        val byteSize: Long
+    )
 
     private lateinit var gameContainer: FrameLayout
     private lateinit var leftPadContainer: FrameLayout
     private lateinit var rightPadContainer: FrameLayout
     private lateinit var hudBar: LinearLayout
-    private lateinit var loadingOverlay: LinearLayout
+    private lateinit var loadingOverlay: View
+    private lateinit var loadingText: TextView
+    private lateinit var loadingProgressBar: ProgressBar
+    private lateinit var loadingPercentText: TextView
+    private lateinit var loadingDetailText: TextView
     private lateinit var romPickerOverlay: LinearLayout
     private lateinit var btnSpeed: Button
 
     private var retroView: GLRetroView? = null
     private var leftPad: RadialGamePad? = null
     private var rightPad: RadialGamePad? = null
+    private var progressMonitorJob: Job? = null
 
     @Volatile
     private var isEmulationReady = false
+
+    @Volatile
+    private var hasFirstFrameRendered = false
 
     @Volatile
     private var hasCoreError = false
@@ -100,6 +120,10 @@ class MainActivity : AppCompatActivity() {
         rightPadContainer = findViewById(R.id.rightPadContainer)
         hudBar = findViewById(R.id.hudBar)
         loadingOverlay = findViewById(R.id.loadingOverlay)
+        loadingText = findViewById(R.id.loadingText)
+        loadingProgressBar = findViewById(R.id.loadingProgressBar)
+        loadingPercentText = findViewById(R.id.loadingPercentText)
+        loadingDetailText = findViewById(R.id.loadingDetailText)
         romPickerOverlay = findViewById(R.id.romPickerOverlay)
         btnSpeed = findViewById(R.id.btnSpeed)
 
@@ -112,11 +136,12 @@ class MainActivity : AppCompatActivity() {
             pickRomLauncher.launch(arrayOf("*/*"))
         }
 
+        showLoading(getString(R.string.loading_core), 0, getString(R.string.loading_hint))
+
         lifecycleScope.launch {
             val syncError = withContext(Dispatchers.IO) {
                 syncBundledAssetsIfNeeded()
             }
-            loadingOverlay.visibility = View.GONE
             if (syncError != null) {
                 Toast.makeText(
                     this@MainActivity,
@@ -127,6 +152,7 @@ class MainActivity : AppCompatActivity() {
             if (romFile.exists() && romFile.length() > 16) {
                 startEmulator()
             } else {
+                hideLoadingImmediately()
                 romPickerOverlay.visibility = View.VISIBLE
             }
         }
@@ -164,16 +190,61 @@ class MainActivity : AppCompatActivity() {
             if (!needsSync) return null
 
             val hdAssets = assets.list("HdPacks/$HD_PACK_DIR_NAME")
+            val entries = mutableListOf<AssetCopyEntry>()
             if (!hdAssets.isNullOrEmpty()) {
                 hdDestDir.deleteRecursively()
-                copyAssetTree("HdPacks/$HD_PACK_DIR_NAME", hdDestDir)
+                collectAssetFiles("HdPacks/$HD_PACK_DIR_NAME", hdDestDir, entries)
             } else {
                 Log.w(TAG_SYNC, "HD pack không có trong APK")
             }
 
             val romAssets = assets.list("rom")
             if (!romAssets.isNullOrEmpty() && romAssets.contains(ROM_NAME)) {
-                copyAssetFile("rom/$ROM_NAME", romFile)
+                entries.add(
+                    AssetCopyEntry(
+                        assetPath = "rom/$ROM_NAME",
+                        destFile = romFile,
+                        byteSize = getAssetSize("rom/$ROM_NAME")
+                    )
+                )
+            }
+
+            if (entries.isNotEmpty()) {
+                runOnUiThread {
+                    showLoading(
+                        getString(R.string.loading_assets),
+                        0,
+                        getString(R.string.loading_hint_first_run)
+                    )
+                }
+                val totalBytes = entries.sumOf { it.byteSize }.coerceAtLeast(1L)
+                var copiedBytes = 0L
+                var lastPct = -1
+                val buffer = ByteArray(65536)
+
+                for (entry in entries) {
+                    entry.destFile.parentFile?.mkdirs()
+                    assets.open(entry.assetPath).use { input ->
+                        FileOutputStream(entry.destFile).use { output ->
+                            var entryRead = 0L
+                            while (true) {
+                                val count = input.read(buffer)
+                                if (count < 0) break
+                                output.write(buffer, 0, count)
+                                entryRead += count
+                                val pct = (((copiedBytes + entryRead) * 100L) / totalBytes)
+                                    .toInt()
+                                    .coerceIn(0, 100)
+                                if (pct > lastPct) {
+                                    lastPct = pct
+                                    runOnUiThread { updateLoadingProgress(pct) }
+                                }
+                            }
+                        }
+                    }
+                    copiedBytes += entry.byteSize
+                }
+                runOnUiThread { updateLoadingProgress(100) }
             }
 
             markerFile.writeText(versionStamp)
@@ -186,29 +257,75 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun copyAssetTree(assetPath: String, destDir: File) {
+    private fun collectAssetFiles(
+        assetPath: String,
+        destDir: File,
+        out: MutableList<AssetCopyEntry>
+    ) {
         val entries = assets.list(assetPath) ?: return
         if (entries.isEmpty()) {
-            copyAssetFile(assetPath, destDir)
+            out.add(AssetCopyEntry(assetPath, destDir, getAssetSize(assetPath)))
             return
         }
         destDir.mkdirs()
         for (name in entries) {
-            copyAssetTree("$assetPath/$name", File(destDir, name))
+            collectAssetFiles("$assetPath/$name", File(destDir, name), out)
         }
     }
 
-    private fun copyAssetFile(assetPath: String, destFile: File) {
-        destFile.parentFile?.mkdirs()
-        assets.open(assetPath).use { input ->
-            FileOutputStream(destFile).use { output ->
-                input.copyTo(output, bufferSize = 65536)
-            }
+    private fun getAssetSize(assetPath: String): Long {
+        return runCatching {
+            assets.openFd(assetPath).use { it.length.coerceAtLeast(1L) }
+        }.getOrDefault(1L)
+    }
+
+    private fun showLoading(statusText: String, percent: Int?, detailText: String) {
+        loadingOverlay.animate().cancel()
+        loadingOverlay.alpha = 1f
+        loadingOverlay.visibility = View.VISIBLE
+        loadingText.text = statusText
+        loadingDetailText.text = detailText
+        updateLoadingProgress(percent)
+    }
+
+    private fun updateLoadingProgress(percent: Int?) {
+        if (percent != null) {
+            val clamped = percent.coerceIn(0, 100)
+            loadingProgressBar.isIndeterminate = false
+            loadingProgressBar.progress = clamped
+            loadingPercentText.visibility = View.VISIBLE
+            loadingPercentText.text = "$clamped%"
+        } else {
+            loadingProgressBar.isIndeterminate = true
+            loadingPercentText.visibility = View.GONE
         }
+    }
+
+    private fun hideLoadingImmediately() {
+        loadingOverlay.animate().cancel()
+        loadingOverlay.visibility = View.GONE
+        loadingOverlay.alpha = 1f
+    }
+
+    private fun hideLoadingWithCompletion() {
+        loadingText.text = getString(R.string.loading_starting)
+        updateLoadingProgress(100)
+        loadingOverlay.animate()
+            .alpha(0f)
+            .setDuration(180L)
+            .withEndAction {
+                loadingOverlay.visibility = View.GONE
+                loadingOverlay.alpha = 1f
+            }
+            .start()
     }
 
     private fun importRomFromUri(uri: Uri) {
-        loadingOverlay.visibility = View.VISIBLE
+        showLoading(
+            getString(R.string.loading_rom_import),
+            null,
+            getString(R.string.loading_hint)
+        )
         romPickerOverlay.visibility = View.GONE
         lifecycleScope.launch {
             val valid = withContext(Dispatchers.IO) {
@@ -235,10 +352,10 @@ class MainActivity : AppCompatActivity() {
                 tmp.renameTo(romFile)
             }
 
-            loadingOverlay.visibility = View.GONE
             if (valid) {
                 startEmulator()
             } else {
+                hideLoadingImmediately()
                 romPickerOverlay.visibility = View.VISIBLE
                 Toast.makeText(
                     this@MainActivity,
@@ -251,6 +368,18 @@ class MainActivity : AppCompatActivity() {
 
     private fun startEmulator() {
         if (retroView != null) return
+
+        isEmulationReady = false
+        hasFirstFrameRendered = false
+        hasCoreError = false
+
+        val hdPackDir = File(systemDir, "HdPacks/$HD_PACK_DIR_NAME")
+        val hdProgressFile = File(hdPackDir, HD_PROGRESS_FILE)
+        val hdProgressTmpFile = File(hdPackDir, "$HD_PROGRESS_FILE.tmp")
+        hdProgressFile.delete()
+        hdProgressTmpFile.delete()
+
+        showLoading(getString(R.string.loading_core), 0, getString(R.string.loading_hint))
 
         val savedSram = if (sramFile.exists()) sramFile.readBytes() else null
         val data = GLRetroViewData(this).apply {
@@ -287,12 +416,67 @@ class MainActivity : AppCompatActivity() {
         hudBar.visibility = View.VISIBLE
         setupVirtualGamePad(view)
 
+        progressMonitorJob?.cancel()
+        progressMonitorJob = lifecycleScope.launch(Dispatchers.IO) {
+            var lastPct = 0
+            var sawProgressFile = false
+            var switchedToIndeterminate = false
+            val startTimeMs = System.currentTimeMillis()
+
+            while (isActive && !hasFirstFrameRendered && !hasCoreError) {
+                val pct = if (hdProgressFile.exists()) {
+                    runCatching { hdProgressFile.readText().trim().toIntOrNull() }.getOrNull()
+                } else {
+                    null
+                }
+                if (pct != null && pct in 0..99) {
+                    sawProgressFile = true
+                    if (pct > lastPct || switchedToIndeterminate) {
+                        switchedToIndeterminate = false
+                        lastPct = maxOf(lastPct, pct)
+                        withContext(Dispatchers.Main) {
+                            if (!hasFirstFrameRendered && !hasCoreError) {
+                                updateLoadingProgress(lastPct)
+                            }
+                        }
+                    }
+                } else if (
+                    !sawProgressFile &&
+                    !switchedToIndeterminate &&
+                    !isEmulationReady &&
+                    System.currentTimeMillis() - startTimeMs > 2500L
+                ) {
+                    switchedToIndeterminate = true
+                    withContext(Dispatchers.Main) {
+                        if (!hasFirstFrameRendered && !hasCoreError) {
+                            updateLoadingProgress(null)
+                        }
+                    }
+                }
+                delay(80L)
+            }
+        }
+
         lifecycleScope.launch {
             view.getGLRetroEvents()
                 .flowWithLifecycle(lifecycle, Lifecycle.State.CREATED)
                 .collect { event ->
-                    if (event is GLRetroView.GLRetroEvents.SurfaceCreated) {
-                        isEmulationReady = true
+                    when (event) {
+                        is GLRetroView.GLRetroEvents.SurfaceCreated -> {
+                            isEmulationReady = true
+                            if (!hasFirstFrameRendered && !hasCoreError) {
+                                loadingText.text = getString(R.string.loading_starting)
+                                updateLoadingProgress(99)
+                            }
+                        }
+                        is GLRetroView.GLRetroEvents.FrameRendered -> {
+                            if (!hasFirstFrameRendered) {
+                                hasFirstFrameRendered = true
+                                progressMonitorJob?.cancel()
+                                runCatching { hdProgressFile.delete() }
+                                hideLoadingWithCompletion()
+                            }
+                        }
                     }
                 }
         }
@@ -302,6 +486,8 @@ class MainActivity : AppCompatActivity() {
                 .flowWithLifecycle(lifecycle, Lifecycle.State.CREATED)
                 .collect { errorCode ->
                     hasCoreError = true
+                    progressMonitorJob?.cancel()
+                    hideLoadingImmediately()
                     Toast.makeText(
                         this@MainActivity,
                         "Lỗi khởi tạo core Mesen (mã $errorCode)",

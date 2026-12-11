@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Destiny of an Emperor II - VIE - HD</string>
-    <string name="loading_assets">Đang giải nén HD Pack…</string>
+    <string name="loading_title">Tam Quốc Chí II • Gia Cát Lượng</string>
+    <string name="loading_subtitle">Phiên bản Việt Hóa • HD Pack</string>
+    <string name="loading_assets">Đang giải nén dữ liệu HD Pack…</string>
+    <string name="loading_rom_import">Đang kiểm tra &amp; chép file ROM…</string>
+    <string name="loading_core">Đang nạp tài nguyên game &amp; HD Pack…</string>
+    <string name="loading_starting">Đang khởi động trò chơi…</string>
+    <string name="loading_hint_first_run">Lần đầu khởi chạy, vui lòng giữ màn hình sáng</string>
+    <string name="loading_hint">Bộ đồ họa HD dung lượng lớn, vui lòng chờ giây lát</string>
     <string name="rom_missing_title">Chưa có file ROM (.nes)</string>
     <string name="rom_missing_desc">APK đã tích hợp sẵn bộ đồ họa HD Pack và lõi Mesen.\nHãy chọn file Destiny of an Emperor II (VI).nes trên máy để bắt đầu chơi (chỉ cần chọn 1 lần).</string>
     <string name="pick_rom_btn">Chọn file .nes</string>
